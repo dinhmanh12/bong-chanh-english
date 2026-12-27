@@ -1,4 +1,4 @@
-# Nam Giang Teacher
+# Nam Giang English
 
 Trang dạy và học tiếng Anh THCS (lớp 6 đến 9). Trang tĩnh, không cần cài đặt: mở `index.html` là chạy.
 

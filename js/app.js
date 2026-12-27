@@ -8,7 +8,7 @@ const App = {
     if (!keep) { el = document.createElement('main'); el.id = 'app'; el.tabIndex = -1; old.replaceWith(el); }
     let stay = false; if (!a) Student.home(el); else if (a === 'lop' && GRADES[b]) Student.grade(el, +b); else if (a === 'bai') stay = Student.unit(el, b, c); else if (a === 'giao') Student.assign(el, b); else if (a === 'gv') Teacher.view(el, p.slice(1)); else App.lost(el, 'Trang này không có.');
     $$('.nav a').forEach(x => { const h = x.getAttribute('href').slice(2), g = a === 'lop' ? b : a === 'bai' ? DB.get(b)?.grade : 0, on = h === 'gv' ? a === 'gv' : h === 'lop/' + g; x.classList.toggle('on', on); on ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'); });
-    const h = $('h1', el); document.title = (h && a ? h.textContent + ' | ' : '') + 'Nam Giang Teacher'; if (!stay) { scrollTo(0, 0); if (App.ready) el.focus({ preventScroll: true }); } if (!keep) el.classList.add('view'); App.ready = true; $$('.steps .on,.side .on', el).forEach(x => { const w = x.parentElement; w.scrollLeft = x.offsetLeft - w.offsetLeft - 40; });
+    const h = $('h1', el); document.title = (h && a ? h.textContent + ' | ' : '') + 'Nam Giang English'; if (!stay) { scrollTo(0, 0); if (App.ready) el.focus({ preventScroll: true }); } if (!keep) el.classList.add('view'); App.ready = true; $$('.steps .on,.side .on', el).forEach(x => { const w = x.parentElement; w.scrollLeft = x.offsetLeft - w.offsetLeft - 40; });
   }
 };
 $('.brand').insertAdjacentHTML('afterbegin', Art.bird());
