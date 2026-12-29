@@ -1,0 +1,72 @@
+T 我的一天 | Một ngày của mình
+D 我叫小兰，是学生。我早上六点起床，七点去学校。中午我在学校吃饭。下午五点我回家。晚上我看书，十点睡觉。
+V Mình tên Lan, là học sinh. Sáu giờ sáng mình dậy, bảy giờ đến trường. Buổi trưa mình ăn ở trường. Năm giờ chiều mình về nhà. Buổi tối mình đọc sách, mười giờ đi ngủ.
+S 小兰几点去学校？ / 七点 / 六点 / 五点 / 十点 | 七点去学校.
+S 中午她在哪儿吃饭？ / 学校 / 家 / 饭店 / 朋友家 | 中午我在学校吃饭.
+S 晚上她做什么？ / 看书 / 看电影 / 买东西 / 喝茶 | 晚上我看书.
+T 我的家 | Nhà mình
+D 这是我家。我家有四口人：爸爸、妈妈、哥哥和我。爸爸是医生，妈妈是老师。哥哥二十岁，在北京上大学。我很爱我的家。
+V Đây là nhà mình. Nhà mình có bốn người: bố, mẹ, anh trai và mình. Bố là bác sĩ, mẹ là giáo viên. Anh trai hai mươi tuổi, học đại học ở Bắc Kinh. Mình rất yêu gia đình mình.
+S 他家有几口人？ / 四口 / 三口 / 五口 / 六口 | 我家有四口人.
+S 妈妈做什么工作？ / 老师 / 医生 / 学生 / 服务员 | 妈妈是老师.
+S 哥哥在哪儿？ / 北京 / 家 / 医院 / 上海 | 在北京上大学.
+T 在商店 | Ở cửa hàng
+D 今天下午我和妈妈去商店。妈妈买了一件衣服，一百块钱。我买了三个苹果和一本书。苹果十块，书二十块。衣服很漂亮，妈妈很高兴。
+V Chiều nay mình và mẹ đến cửa hàng. Mẹ mua một chiếc áo, một trăm tệ. Mình mua ba quả táo và một quyển sách. Táo mười tệ, sách hai mươi tệ. Áo rất đẹp, mẹ rất vui.
+S 妈妈买了什么？ / 衣服 / 苹果 / 书 / 杯子 | 妈妈买了一件衣服.
+S 书多少钱？ / 二十块 / 十块 / 一百块 / 三块 | 书二十块.
+S 他们什么时候去商店？ / 下午 / 上午 / 晚上 / 昨天 | 今天下午.
+T 今天的天气 | Thời tiết hôm nay
+D 今天是星期六，天气很冷，下雨了。我们不去学校，也不去朋友家。爸爸在家做饭，妈妈喝茶，我和妹妹看电视。
+V Hôm nay là thứ bảy, trời rất lạnh, mưa rồi. Bọn mình không đến trường, cũng không đến nhà bạn. Bố ở nhà nấu cơm, mẹ uống trà, mình và em gái xem ti vi.
+S 今天天气怎么样？ / 很冷，下雨 / 很热 / 不冷 / 很好 | 天气很冷，下雨了.
+S 谁做饭？ / 爸爸 / 妈妈 / 妹妹 / 我 | 爸爸在家做饭.
+S 今天星期几？ / 星期六 / 星期天 / 星期五 / 星期一 | 今天是星期六.
+T 我的朋友大卫 | Bạn David của mình
+D 大卫是我的同学。他是美国人，今年十九岁。他会说英语，也会说一点儿汉语。他喜欢吃中国菜，喜欢看中国电影。他想明年去中国。
+V David là bạn học của mình. Bạn ấy là người Mỹ, năm nay mười chín tuổi. Bạn ấy biết nói tiếng Anh, cũng biết một ít tiếng Trung. Bạn ấy thích ăn món Trung Quốc, thích xem phim Trung Quốc. Sang năm bạn ấy muốn đi Trung Quốc.
+S 大卫是哪国人？ / 美国人 / 中国人 / 越南人 / 英国人 | 他是美国人.
+S 大卫会说汉语吗？ / 会一点儿 / 不会 / 说得很好 / 不想学 | 会说一点儿汉语.
+S 他想什么时候去中国？ / 明年 / 今年 / 明天 / 这个月 | 他想明年去中国.
+T 去医院 | Đi bệnh viện
+D 昨天小明没来学校，他生病了。上午妈妈和他去医院看医生。医生说："没关系，多喝水，多睡觉。"今天小明好了，他来上课了。
+V Hôm qua Minh không đến trường, bạn ấy ốm. Buổi sáng mẹ đưa bạn ấy đến bệnh viện khám. Bác sĩ nói: "Không sao, uống nhiều nước, ngủ nhiều vào." Hôm nay Minh khoẻ rồi, bạn ấy đã đi học.
+S 小明昨天为什么没来学校？ / 他生病了 / 他去商店了 / 下雨了 / 他不想来 | 他生病了.
+S 医生说什么？ / 多喝水，多睡觉 / 多吃饭 / 不能喝水 / 去学校 | 多喝水，多睡觉.
+S 今天小明在哪儿？ / 学校 / 医院 / 家 / 商店 | 他来上课了.
+T 我的房间 | Phòng của mình
+D 这是我的房间。房间不大，很漂亮。桌子上有一个电脑和三本书。椅子在桌子前面。我的小猫在椅子上睡觉。小狗在哪儿？它在桌子下面！
+V Đây là phòng của mình. Phòng không to nhưng rất đẹp. Trên bàn có một máy tính và ba quyển sách. Ghế ở trước bàn. Con mèo nhỏ của mình ngủ trên ghế. Cún ở đâu? Nó ở dưới bàn!
+S 桌子上有几本书？ / 三本 / 一本 / 两本 / 四本 | 三本书.
+S 小猫在哪儿？ / 椅子上 / 桌子上 / 桌子下面 / 电脑后面 | 小猫在椅子上睡觉.
+S 桌子下面有什么？ / 小狗 / 小猫 / 书 / 椅子 | 小狗在桌子下面.
+T 打电话 | Gọi điện thoại
+D 小兰给妈妈打电话："妈妈，我在火车站。火车八点开，我现在很饿，想吃面条儿。"妈妈说："火车站前面有一个饭店，你去那儿吃吧。"
+V Lan gọi điện cho mẹ: "Mẹ ơi, con ở ga tàu. Tám giờ tàu chạy, bây giờ con đói lắm, muốn ăn mì." Mẹ nói: "Trước ga có một quán ăn, con ra đó ăn đi."
+S 小兰在哪儿？ / 火车站 / 学校 / 家 / 医院 | 我在火车站.
+S 小兰想吃什么？ / 面条儿 / 米饭 / 苹果 / 鸡蛋 | 想吃面条儿.
+S 饭店在哪儿？ / 火车站前面 / 学校前面 / 火车上 / 家后面 | 火车站前面有一个饭店.
+G 今天几月几___？ / 号 / 年 / 点 / 岁 | Hỏi ngày trong tháng dùng 号.
+G 现在八___半。 / 点 / 分 / 号 / 岁 | Tám rưỡi: 八点半.
+G 我想喝一___茶。 / 杯 / 本 / 口 / 岁 | Lượng từ của trà: 杯.
+G 这___书是我的。 / 本 / 个人 / 杯 / 口 | Lượng từ của sách: 本.
+G 你家有几___人？ / 口 / 本 / 杯 / 点 | Đếm người trong nhà: 口.
+G 我___说汉语。(biết, nhờ học) / 会 / 是 / 在 / 有 | Kỹ năng học được dùng 会.
+G 爸爸不___家。 / 在 / 有 / 是 / 会 | Không có nhà: 不在家.
+G 桌子上___一个苹果。 / 有 / 在 / 是 / 去 | Nơi chốn + 有 + vật.
+G 苹果___桌子上。 / 在 / 有 / 是 / 吗 | Vật + 在 + nơi chốn.
+G 你___吃什么？ / 想 / 很 / 吗 / 呢 | Muốn ăn gì: 想吃什么.
+G 我们坐出租车去___。 / 吧 / 吗 / 呢 / 的 | Lời rủ có 吧 ở cuối câu.
+G 他在做___呢？ / 什么 / 谁 / 哪 / 几 | Đang làm gì: 在做什么呢.
+G 我昨天买___一件衣服。 / 了 / 吗 / 呢 / 很 | Việc đã xong có 了 sau động từ.
+G 这件衣服___漂亮了！ / 太 / 很 / 不 / 也 | Khung khen: 太…了.
+G Câu nào đúng? / 我在学校学习汉语。 / 我学习汉语在学校。 / 学习汉语我在学校。 / 我在学习学校汉语。 | Nơi chốn đứng trước động từ.
+G Câu nào đúng? / 我明天去北京。 / 我去北京明天。 / 去北京我明天。 / 我去明天北京。 | Thời gian đứng trước động từ.
+G Câu nào đúng? / 我爸爸是医生。 / 我爸爸医生是。 / 是我爸爸医生。 / 医生爸爸我是。 | Chủ ngữ + 是 + danh từ.
+G "Bao nhiêu tiền?" nói thế nào? / 多少钱？ / 几点了？ / 多大了？ / 怎么了？ | Hỏi giá: 多少钱.
+G "Con trai bạn mấy tuổi?" nói thế nào? / 你儿子几岁了？ / 你儿子几点了？ / 你儿子几个了？ / 你儿子多少钱？ | Hỏi tuổi trẻ nhỏ: 几岁.
+G Có người nói 谢谢, em đáp: / 不客气 / 对不起 / 没有 / 再见 | Đáp lời cảm ơn: 不客气.
+G 你___去学校？我坐出租车去。 / 怎么 / 什么 / 谁 / 哪儿 | Hỏi cách thức: 怎么.
+G 你去___？我去商店。 / 哪儿 / 谁 / 几 / 怎么 | Hỏi nơi chốn: 哪儿.
+G 他___哥哥，有一个妹妹。 / 没有 / 不有 / 不是 / 不在 | 有 phủ định là 没有.
+G 我和他___是学生。 / 都 / 吗 / 呢 / 的 | Cả hai đều: 都 đứng trước động từ.

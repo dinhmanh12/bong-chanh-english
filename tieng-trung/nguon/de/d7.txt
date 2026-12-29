@@ -1,0 +1,72 @@
+T 信息茧房 | Kén thông tin
+D 算法推荐使人们得以高效获取感兴趣的内容，却也在无形中筑起一道围墙。久而久之，人们所见皆为所好，所闻皆为所信，异见愈发刺耳，偏见愈发牢固，学者将此现象称为"信息茧房"。破茧之道，未必在于抛弃技术，而在于保持自觉：主动阅读与己相左的观点，追问信息的来源，给复杂的问题以足够的耐心。毕竟，真正困住人的，从来不是算法，而是懒于思考的习惯。
+V Thuật toán gợi ý giúp người ta tiếp cận hiệu quả nội dung mình quan tâm, nhưng cũng vô hình dựng lên một bức tường. Lâu dần, thấy gì cũng là thứ mình thích, nghe gì cũng là thứ mình tin, ý kiến khác càng chói tai, định kiến càng bền chặt; học giả gọi hiện tượng này là "kén thông tin". Cách phá kén chưa hẳn ở chỗ vứt bỏ công nghệ, mà ở chỗ giữ sự tự giác: chủ động đọc quan điểm trái với mình, truy hỏi nguồn tin, kiên nhẫn đủ với vấn đề phức tạp. Rốt cuộc, thứ thật sự giam con người xưa nay không phải thuật toán mà là thói lười suy nghĩ.
+S "信息茧房"指的是什么现象？ / 只接触自己认同的信息 / 信息太多看不完 / 技术发展太慢 / 网络经常出问题 | 所见皆为所好，所闻皆为所信.
+S 作者认为应该怎样"破茧"？ / 主动接触不同观点 / 完全不用网络 / 相信算法 / 减少阅读 | 主动阅读与己相左的观点.
+S "与己相左"的意思是： / 跟自己不一致 / 在自己左边 / 跟自己相同 / 对自己有利 | 相左: trái nhau.
+T 量力而行 | Lượng sức mà làm
+D 近来，"说走就走的旅行"备受追捧。然而，据救援部门统计，去年某山区接到的求助电话中，近七成来自准备不足的徒步新手。有人穿着凉鞋登山，有人连地图都未携带便深入无人区。救援不仅耗费大量公共资源，更令救援人员身处险境。有鉴于此，多地出台规定：擅自进入未开放区域者，须自行承担救援费用。自由诚可贵，但不应以他人的安危为代价。
+V Gần đây "chuyến đi nói đi là đi" rất được săn đón. Nhưng theo thống kê của cơ quan cứu hộ, trong số cuộc gọi cầu cứu năm ngoái ở một vùng núi, gần 70% đến từ người mới đi bộ đường dài chuẩn bị không đủ. Có người đi dép quai hậu leo núi, có người đến bản đồ cũng không mang đã vào sâu vùng không người. Cứu hộ không chỉ tốn nhiều nguồn lực công mà còn đẩy nhân viên cứu hộ vào hiểm cảnh. Vì vậy, nhiều nơi ra quy định: ai tự ý vào khu chưa mở cửa phải tự chịu phí cứu hộ. Tự do thật đáng quý, nhưng không nên đánh đổi bằng an nguy của người khác.
+S 求助者大多是什么人？ / 准备不足的新手 / 专业登山者 / 当地居民 / 救援人员 | 近七成来自准备不足的徒步新手.
+S 新规定的内容是什么？ / 擅自进入者自付救援费 / 禁止所有人登山 / 救援全部免费 / 必须买地图 | 须自行承担救援费用.
+S 作者对"说走就走的旅行"持什么态度？ / 应负责任，不能只顾自由 / 完全支持 / 毫不关心 / 认为应全面禁止 | 不应以他人的安危为代价.
+T 庄子与惠子 | Trang Tử và Huệ Tử
+D 庄子与惠子在桥上散步。庄子说："鱼儿从容出游，这是鱼的快乐啊。"惠子反驳："你不是鱼，怎么知道鱼的快乐？"庄子答道："你不是我，怎么知道我不知道鱼的快乐？"这段两千多年前的对话，至今仍为人津津乐道。惠子讲的是逻辑，庄子谈的是心境。前者求真，后者求美，二者本不必争个高下。只是在凡事讲求证据的今天，我们或许更缺少那份与万物共情的能力。
+V Trang Tử và Huệ Tử dạo trên cầu. Trang Tử nói: "Cá thong dong bơi ra, đó là niềm vui của cá." Huệ Tử bẻ lại: "Ông không phải cá, sao biết niềm vui của cá?" Trang Tử đáp: "Ông không phải tôi, sao biết tôi không biết niềm vui của cá?" Cuộc đối thoại hơn hai nghìn năm trước này đến nay vẫn được người ta thích thú nhắc lại. Huệ Tử nói về logic, Trang Tử nói về tâm cảnh. Người trước tìm cái thật, người sau tìm cái đẹp, vốn không cần tranh cao thấp. Chỉ là trong thời nay việc gì cũng đòi chứng cứ, có lẽ ta thiếu hơn cái khả năng đồng cảm với vạn vật.
+S 惠子关注的是什么？ / 逻辑 / 心境 / 鱼的数量 / 风景 | 惠子讲的是逻辑.
+S "津津乐道"的意思是： / 很有兴趣地谈论 / 感到难过 / 早已忘记 / 激烈反对 | Thích thú nhắc đến.
+S 作者认为今天的人缺少什么？ / 与万物共情的能力 / 寻找证据的能力 / 辩论的技巧 / 散步的时间 | 更缺少那份与万物共情的能力.
+T 高铁上的方言广播 | Phát thanh tiếng địa phương trên tàu cao tốc
+D 某趟列车近日试行方言报站，引发热议。赞成者称，乡音一响，归乡之情油然而生，老年旅客亦倍感亲切；质疑者则担忧，外地乘客难以听懂，反而增添不便。铁路部门回应称，方言广播仅作为普通话、英语之外的补充，并将根据反馈适时调整。由此观之，公共服务的温度，往往体现在细节之中；而兼顾多数与少数的需求，正是对管理智慧的考验。
+V Một chuyến tàu gần đây thử báo ga bằng tiếng địa phương, gây bàn luận sôi nổi. Người tán thành nói tiếng quê vừa vang lên, tình về quê tự dâng trào, hành khách cao tuổi cũng thấy thân thương hơn; người nghi ngại lo khách nơi khác khó nghe hiểu, lại thêm bất tiện. Ngành đường sắt đáp rằng phát thanh tiếng địa phương chỉ bổ sung bên cạnh tiếng phổ thông và tiếng Anh, sẽ điều chỉnh theo phản hồi. Từ đó thấy hơi ấm của dịch vụ công thường nằm trong chi tiết; và dung hoà nhu cầu của số đông với số ít chính là phép thử trí tuệ quản lý.
+S 质疑者担心什么？ / 外地乘客听不懂 / 老人不喜欢 / 广播声音太大 / 列车会晚点 | 外地乘客难以听懂.
+S 方言广播是否取代了普通话？ / 没有，只是补充 / 已经取代 / 只取代英语 / 文中没有提到 | 仅作为普通话、英语之外的补充.
+S "油然而生"在文中的意思是： / 自然地产生 / 慢慢消失 / 被迫出现 / 令人反感 | Tự nhiên dâng lên.
+T 二十四节气 | Hai mươi bốn tiết khí
+D 二十四节气是古人观察太阳周年运动而形成的时间知识体系，2016年被列入联合国教科文组织人类非物质文化遗产代表作名录。"清明前后，种瓜点豆"，短短八字，便将天时与农事紧密相连。如今，虽然多数人不再耕作，节气却以另一种方式融入生活：立春吃春饼，冬至吃饺子。与其说人们在意的是食物本身，不如说是在忙碌之中，借一个日子停下来，感受自然的呼吸。
+V Hai mươi bốn tiết khí là hệ thống tri thức thời gian hình thành từ việc người xưa quan sát chuyển động hằng năm của mặt trời, năm 2016 được đưa vào danh sách đại diện di sản văn hoá phi vật thể của nhân loại của UNESCO. "Trước sau Thanh minh, trồng dưa tra đậu", vỏn vẹn tám chữ đã gắn chặt thiên thời với việc nông. Nay tuy phần lớn không còn cày cấy, tiết khí vẫn hoà vào đời sống theo cách khác: Lập xuân ăn bánh xuân, Đông chí ăn sủi cảo. Nói người ta để tâm đến món ăn không đúng bằng nói giữa bận rộn, họ mượn một ngày để dừng lại, cảm nhận hơi thở thiên nhiên.
+S 二十四节气是根据什么形成的？ / 太阳的周年运动 / 月亮的变化 / 动物的活动 / 皇帝的命令 | 观察太阳周年运动.
+S "种瓜点豆"说的是哪方面的事？ / 农业 / 饮食 / 建筑 / 旅行 | 天时与农事.
+S 作者认为今天人们过节气的意义在哪儿？ / 停下来感受自然 / 只是为了吃 / 为了种地 / 为了放假 | 借一个日子停下来，感受自然的呼吸.
+T 译者的困境 | Tình thế khó của người dịch
+D 翻译历来被喻为"戴着镣铐跳舞"。直译忠于原文，却可能令读者不知所云；意译流畅自然，又难免失却原作的韵味。以谐音笑话为例，笑点全系于发音，一经翻译便荡然无存。译者或加注说明，或另创一个笑话，无论如何取舍，都将招致批评。然而，正是这些不完美的译本，使不同语言的读者得以共读一部《红楼梦》。遗憾是翻译的宿命，搭桥则是翻译的荣光。
+V Dịch thuật xưa nay được ví như "đeo xiềng nhảy múa". Dịch sát trung thành với nguyên văn nhưng có thể khiến độc giả không hiểu gì; dịch thoát trôi chảy tự nhiên, lại khó tránh mất phong vị nguyên tác. Lấy chuyện cười chơi chữ đồng âm làm ví dụ: cái buồn cười nằm hết ở phát âm, dịch ra là mất sạch. Người dịch hoặc chú thích, hoặc sáng tác chuyện cười khác, chọn cách nào cũng bị chê. Nhưng chính những bản dịch không hoàn hảo ấy giúp độc giả các ngôn ngữ cùng đọc một bộ "Hồng lâu mộng". Nuối tiếc là số phận của dịch thuật, bắc cầu là vinh quang của dịch thuật.
+S "戴着镣铐跳舞"比喻什么？ / 在限制中创作 / 自由地表演 / 没有办法工作 / 喜欢跳舞 | Sáng tạo trong sự ràng buộc.
+S 谐音笑话为什么难翻译？ / 笑点在发音上 / 内容太长 / 没有人看 / 用词太难 | 笑点全系于发音.
+S 作者如何评价翻译？ / 虽有遗憾，但意义重大 / 毫无价值 / 应该全部直译 / 完全可以做到完美 | 搭桥则是翻译的荣光.
+T 城市里的麦田 | Ruộng lúa mì giữa thành phố
+D 某中学将闲置多年的操场一角改造为麦田，由学生轮流照料。起初，家长颇有微词，认为有碍学业。不料一年下来，学生的缺勤率下降了四成，生物课成绩亦有显著提升。更出人意料的是，几名沉默寡言的学生在田间打开了心扉。校长坦言，建这片麦田，本意不在收成，而在于让孩子们懂得：有些东西急不得，须待时节；有些努力看不见，却在土里生根。
+V Một trường trung học cải tạo góc sân bỏ không nhiều năm thành ruộng lúa mì, học sinh thay phiên chăm sóc. Ban đầu phụ huynh khá phàn nàn, cho rằng cản trở việc học. Không ngờ sau một năm, tỉ lệ vắng học giảm bốn phần mười, điểm sinh học cũng tăng rõ. Bất ngờ hơn, vài học sinh ít nói đã mở lòng giữa ruộng. Hiệu trưởng thẳng thắn: làm ruộng này vốn không nhằm thu hoạch, mà để các em hiểu có những thứ không vội được, phải đợi thời vụ; có những nỗ lực không nhìn thấy, nhưng đang bén rễ trong đất.
+S 家长起初的态度是什么？ / 不满 / 非常支持 / 无所谓 / 主动帮忙 | 颇有微词: có lời chê trách.
+S 一年后有什么变化？ / 缺勤率下降 / 成绩变差 / 学生更沉默 / 麦田荒废 | 缺勤率下降了四成.
+S 校长建麦田的目的是什么？ / 让学生懂得等待和努力 / 卖粮食赚钱 / 美化校园 / 减少作业 | 让孩子们懂得：有些东西急不得.
+T 数据背后 | Phía sau con số
+D 某报告称，甲城居民平均月收入较上年增长一成，达八千元。然而细究数据便会发现，收入排在前百分之十的群体增幅高达三成，而过半数居民的收入基本持平。平均数固然真实，却掩盖了差距。倘若一位富翁走进小酒馆，馆内所有人的"平均财富"瞬间翻番，但谁也没有因此变得更富有。解读数据，与其只看平均数，不如同时关注中位数与分布。
+V Một báo cáo nói thu nhập bình quân tháng của cư dân thành phố Giáp tăng một phần mười so với năm trước, đạt tám nghìn tệ. Nhưng xem kỹ số liệu sẽ thấy nhóm 10% thu nhập cao nhất tăng tới 30%, còn hơn nửa cư dân thu nhập gần như giữ nguyên. Số bình quân cố nhiên là thật, nhưng che đi chênh lệch. Nếu một phú ông bước vào quán rượu nhỏ, "tài sản bình quân" của mọi người trong quán tức khắc tăng gấp bội, nhưng chẳng ai nhờ thế mà giàu hơn. Đọc số liệu, thay vì chỉ xem số bình quân, nên đồng thời chú ý trung vị và phân bố.
+S 甲城超过一半居民的收入怎么样？ / 基本没有变化 / 增长了三成 / 下降了一成 / 翻了一番 | 过半数居民的收入基本持平.
+S 作者用富翁的例子说明什么？ / 平均数可能误导人 / 富翁很慷慨 / 酒馆生意很好 / 数据都是假的 | 平均数掩盖了差距.
+S 作者建议怎样解读数据？ / 同时看中位数和分布 / 只看平均数 / 不要相信数据 / 只看最高收入 | 同时关注中位数与分布.
+G 资源日益紧张。___，政府出台了新政策。 / 有鉴于此 / 诸如此类 / 与此相反 / 除此之外还 | Vì tình hình trên: 有鉴于此.
+G 我们需要的是合作，___对抗。 / 而非 / 而且 / 从而 / 进而 | Chứ không phải: 而非.
+G 他的表现___人刮目相看。 / 令 / 把 / 由 / 以 | Khiến: 令.
+G ___为了一点儿小利而放弃原则？ / 岂能 / 何必须 / 不至于 / 无非 | Há có thể: 岂能.
+G 以牺牲环境为___的发展不可取。 / 代价 / 价格 / 价值 / 代表 | 以…为代价.
+G 早点儿准备，就___这么狼狈了。 / 不至于 / 岂不是 / 无异于 / 以至于 | Không đến nỗi: 不至于.
+G 不复习就参加考试，___碰运气。 / 无异于 / 不至于 / 无不 / 致力于 | Chẳng khác nào: 无异于.
+G 在场的观众___为之感动。 / 无不 / 无非 / 毫不 / 并非 | Ai cũng: 无不.
+G 连专家都答不出，___题目之难。 / 可见 / 可是 / 以便 / 固然 | Đủ thấy: 可见.
+G 游客人数___逐年上升的趋势。 / 呈 / 占 / 达 / 较 | 呈…趋势.
+G 产量从十万吨增长___二十万吨。 / 到 / 了 / 过 / 着 | 增长到 + số cuối.
+G 比例由10%升至15%，上升了5个___。 / 百分点 / 百分之 / 成 / 倍 | Chênh lệch tỉ lệ: 百分点.
+G 这正是我们___担心的问题。 / 所 / 被 / 之 / 其 | 所 + động từ + 的.
+G 环境污染问题___严重。 / 日益 / 往往 / 逐个 / 历来 | Ngày càng: 日益.
+G 湖面平静得___一面镜子。 / 仿佛 / 好比说 / 至于 / 恰好是在 | Như thể: 仿佛.
+G 已经画好了还要加几笔，真是___。 / 画蛇添足 / 井底之蛙 / 守株待兔 / 掩耳盗铃 | Vẽ rắn thêm chân: làm việc thừa.
+G 学外语最忌___。 / 半途而废 / 水滴石穿 / 一举两得 / 破釜沉舟 | Bỏ cuộc giữa chừng: 半途而废.
+G 发现错误及时改正，___，为时未晚。 / 亡羊补牢 / 拔苗助长 / 对牛弹琴 / 自相矛盾 | Mất bò mới lo làm chuồng: 亡羊补牢.
+G 他的话前后不一，___。 / 自相矛盾 / 一举两得 / 水滴石穿 / 守株待兔 | Tự mâu thuẫn: 自相矛盾.
+G 骑车上班既环保又健身，可谓___。 / 一举两得 / 半途而废 / 画蛇添足 / 井底之蛙 | Một công đôi việc: 一举两得.
+G 诗人___落花抒发惜春之情。 / 借 / 靠着给 / 被 / 令 | 借 A + động từ: mượn cảnh tả tình.
+G Câu nào đúng? / 墙上挂着一幅画。 / 在墙上挂着一幅画了吗。 / 一幅画挂着墙上。 / 墙上一幅画着挂。 | Câu tồn tại: nơi chốn + động từ + 着 + danh từ.
+G Câu nào đúng? / 退一步说，即使成本增加，也应保证安全。 / 退一步说，即使成本增加，却应保证安全。 / 退一步说，因为成本增加，也应保证安全。 / 退一步说，无论成本增加，也应保证安全。 | 即使…也….
+G 这两种方案各有利弊，需要仔细___。 / 权衡 / 平衡木 / 衡量器 / 均衡 | Cân nhắc: 权衡.

@@ -27,6 +27,9 @@ Tên và thứ tự Unit theo khung sách Tiếng Anh 6–9 Global Success. Từ
 Nằm riêng trong `tieng-trung/`: 64 bài từ HSK 1 đến HSK 7-9, 11.079 từ, dữ liệu nét chữ, trò chơi và đề luyện.
 - Bài học soạn trong `tieng-trung/nguon/hsk1.txt` đến `hsk7.txt`, từ vựng trong `nguon/tu-vung/`. Sửa xong, chạy `python3 nguon/build.py` trong `tieng-trung/` để tạo lại `data/`.
 - Phần chi tiết của từng bài (câu ví dụ cho từ mới, bài thứ hai, ngữ pháp thêm, lỗi hay mắc, mẫu câu, chuyện văn hoá, bài viết mẫu) nằm trong `nguon/them/m1.txt` đến `m7.txt`; cú pháp ghi ở đầu `nguon/build.py`.
+- Ngữ pháp bổ sung theo cấp nằm trong `nguon/np/g1.txt` đến `g7.txt` (đối chiếu với đề cương HSK mới, ví dụ tự soạn). Trang ngữ pháp gộp phần này với ngữ pháp trong bài.
+- Bài đọc và câu ngữ pháp cho đề đánh số nằm trong `nguon/de/d1.txt` đến `d7.txt`: mỗi cấp 8 bài đọc và 24 câu.
+- `zh-luyen.js`: 8 đề đánh số mỗi cấp, bản in kèm đáp án, luyện theo kỹ năng, trang ngữ pháp. Đề và bộ luyện tạo từ hạt giống cố định nên máy nào cũng ra cùng một đề; đổi dữ liệu hoặc cách rút câu thì đề cũng đổi theo. Điểm lưu ở `best["3.d2"]`, sao bộ luyện ở `sets["3.nghe.1"]`.
 - Đổi js hoặc css thì tăng số `?v=` trong `tieng-trung/index.html`; đổi dữ liệu thì tăng cả số trong `zh-core.js`.
 - Trang dùng chung `css/style.css`, `css/fonts.css`, `js/art.js` với phần tiếng Anh.
 - Nguồn: danh sách từ HSK-3.0 và CC-CEDICT (CC BY-SA 4.0), Hán Việt hanviet-pinyin-words (MIT), Hanzi Writer (MIT), nét chữ Make Me a Hanzi (Arphic PL).

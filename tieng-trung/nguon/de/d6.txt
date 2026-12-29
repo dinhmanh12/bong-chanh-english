@@ -1,0 +1,72 @@
+T 空白的价值 | Giá trị của khoảng trống
+D 中国画讲究"留白"，即有意在画面上留出空白，不着一笔。画鱼不画水，观者却觉得满纸是水；画远山不画云，云雾自在其中。空白并非没有内容，而是把想象的空间让给了观众。生活又何尝不是如此？日程排得密不透风的人，看似充实，实则难以思考；适当地留出一段什么都不做的时间，往往正是灵感到来之时。
+V Hội hoạ Trung Quốc chú trọng "để trắng", tức cố ý chừa khoảng trống trên tranh, không vẽ nét nào. Vẽ cá không vẽ nước, người xem vẫn thấy cả trang là nước; vẽ núi xa không vẽ mây, mây mù tự ở trong đó. Khoảng trống không phải không có nội dung, mà nhường không gian tưởng tượng cho người xem. Cuộc sống nào khác gì? Người kín lịch trông thì đầy đặn, thực ra khó suy ngẫm; chừa ra chút thời gian không làm gì thường lại là lúc cảm hứng đến.
+S "留白"是什么意思？ / 有意留出空白 / 忘了画完 / 用白色画画 / 纸太大了 | 有意在画面上留出空白.
+S 空白的作用是什么？ / 给观众想象的空间 / 节省颜料 / 让画更便宜 / 说明画家很累 | 把想象的空间让给了观众.
+S 作者用留白来说明什么？ / 生活也需要空闲时间 / 应该学画画 / 日程越满越好 / 灵感不重要 | 适当地留出一段什么都不做的时间.
+T 善意的谎言 | Lời nói dối thiện ý
+D 祖母患病时，医生把真实情况告诉了家人，却建议暂时不要告诉她本人。父亲犹豫再三，还是选择了隐瞒。祖母临终前对父亲说："其实我早就知道了，只是怕你们难过，才没有说破。"原来，双方都在小心翼翼地保护着对方。诚实固然是美德，但有时，沉默里也藏着深情。
+V Khi bà nội bệnh, bác sĩ nói sự thật cho gia đình nhưng khuyên tạm thời đừng cho bà biết. Bố do dự mãi, cuối cùng chọn giấu. Trước lúc mất, bà nói với bố: "Thật ra mẹ biết từ lâu rồi, chỉ sợ các con buồn nên không nói ra." Hoá ra cả hai bên đều đang cẩn thận bảo vệ nhau. Thành thật cố nhiên là đức tính tốt, nhưng đôi khi trong im lặng cũng ẩn chứa tình sâu.
+S 父亲隐瞒了什么？ / 祖母的病情 / 自己的病 / 医生的名字 / 家里的钱 | 暂时不要告诉她本人.
+S 祖母为什么没有说破？ / 怕家人难过 / 不知道真相 / 不相信医生 / 生父亲的气 | 只是怕你们难过，才没有说破.
+S 文章的主题是什么？ / 沉默里也有爱 / 人不应该说谎 / 医生应该诚实 / 生病要早治疗 | 沉默里也藏着深情.
+T 城市的夜间经济 | Kinh tế đêm của thành phố
+D 近年来，"夜间经济"成为许多城市的新名片。夜市、夜游、二十四小时书店，不仅延长了消费时间，也创造了大量就业岗位。然而，热闹的另一面是噪音、垃圾和交通压力，周边居民苦不堪言。某市的做法值得借鉴：在划定的区域内允许经营至凌晨，商户须承担清洁责任，并设立居民投诉热线。发展与安宁之间，并非只能二选一。
+V Mấy năm gần đây "kinh tế đêm" thành tấm danh thiếp mới của nhiều thành phố. Chợ đêm, du lịch đêm, hiệu sách 24 giờ không chỉ kéo dài thời gian tiêu dùng mà còn tạo nhiều việc làm. Nhưng mặt kia của sự náo nhiệt là tiếng ồn, rác và áp lực giao thông, cư dân xung quanh khổ không kể xiết. Cách làm của một thành phố đáng tham khảo: cho kinh doanh đến rạng sáng trong khu vực quy định, cửa hàng phải chịu trách nhiệm vệ sinh, và lập đường dây nóng cho dân khiếu nại. Giữa phát triển và yên bình, không phải chỉ được chọn một.
+S 夜间经济带来的好处不包括什么？ / 减少噪音 / 增加就业 / 延长消费时间 / 成为城市名片 | Tiếng ồn là mặt hại.
+S "苦不堪言"形容居民怎么样？ / 非常痛苦 / 很高兴 / 不爱说话 / 很忙 | Khổ không nói hết.
+S 作者认为发展与安宁的关系是什么？ / 可以兼顾 / 只能选一个 / 发展更重要 / 安宁更重要 | 并非只能二选一.
+T 笨鸟先飞 | Chim vụng bay trước
+D 数学家华罗庚小时候并不出众，初中时数学还曾不及格。后来他因家境贫寒而辍学，一边在小店帮忙，一边自学，别人一小时弄懂的问题，他宁愿花三小时反复推敲。他说过："勤能补拙是良训，一分辛苦一分才。"所谓天才，不过是把别人喝咖啡的时间都用在了钻研上。与其羡慕他人的天赋，不如从今天起，做一只先飞的笨鸟。
+V Nhà toán học Hoa La Canh hồi nhỏ không nổi bật, cấp hai còn từng không đạt môn toán. Sau vì nhà nghèo phải bỏ học, ông vừa phụ cửa hàng nhỏ vừa tự học, vấn đề người khác một tiếng hiểu ra, ông thà bỏ ba tiếng nghiền ngẫm. Ông từng nói: "Cần cù bù thông minh là lời dạy hay, một phần vất vả một phần tài." Gọi là thiên tài chẳng qua là dùng thời gian người khác uống cà phê vào việc nghiên cứu. Thay vì ghen tị thiên phú của người khác, chi bằng từ hôm nay làm con chim vụng bay trước.
+S 华罗庚为什么辍学？ / 家里穷 / 不喜欢数学 / 成绩太差 / 生病了 | 因家境贫寒而辍学.
+S "勤能补拙"是什么意思？ / 努力可以弥补不足 / 聪明最重要 / 休息很重要 / 笨人不能成功 | Cần cù bù thông minh.
+S 作者希望读者怎么做？ / 早点儿开始努力 / 羡慕天才 / 多喝咖啡 / 放弃数学 | 做一只先飞的笨鸟.
+T 退休后的第二课堂 | Lớp học thứ hai sau khi nghỉ hưu
+D 每逢开学季，老年大学的报名处总是人山人海，热门课程往往几分钟内便告满员。六十八岁的周阿姨连续三年没能报上钢琴班，今年终于如愿以偿。她说："年轻时为了家庭四处奔波，哪有资格谈爱好？如今总算轮到自己了。"专家指出，老年人需要的不仅是照顾，更是被社会需要的感觉。一位学员学会摄影后，义务为社区老人拍照，自己也从孤独中走了出来。
+V Cứ đến mùa khai giảng, chỗ đăng ký của đại học người cao tuổi luôn đông như kiến, lớp hot thường vài phút là đầy. Cô Chu 68 tuổi ba năm liền không đăng ký được lớp piano, năm nay cuối cùng được toại nguyện. Cô nói: "Hồi trẻ bôn ba vì gia đình, đâu có tư cách nói đến sở thích? Nay cuối cùng cũng đến lượt mình." Chuyên gia chỉ ra người già không chỉ cần chăm sóc mà còn cần cảm giác được xã hội cần đến. Một học viên học chụp ảnh xong đã tình nguyện chụp cho người già trong khu, bản thân cũng thoát khỏi cô đơn.
+S 周阿姨今年怎么样？ / 终于报上了钢琴班 / 又没报上 / 不想学了 / 当了老师 | 今年终于如愿以偿.
+S 专家认为老年人还需要什么？ / 被社会需要的感觉 / 更多的钱 / 更大的房子 / 更多的药 | 更是被社会需要的感觉.
+S 学摄影的学员有什么变化？ / 不再孤独 / 赚了很多钱 / 离开了社区 / 身体变差 | 从孤独中走了出来.
+T 一字之师 | Người thầy một chữ
+D 唐代诗人齐己写了一首《早梅》，其中有两句："前村深雪里，昨夜数枝开。"他拿去请教诗人郑谷。郑谷读后说："既然题目是'早梅'，'数枝'便不算早，不如改为'一枝'。"齐己听了，佩服得立即行礼。一个字之差，早春的意境跃然纸上。从此，人们把能指出一字之误的人称为"一字师"。真正的高手，不以被人指正为耻，反以为幸。
+V Nhà thơ đời Đường Tề Kỷ viết bài "Tảo mai", có hai câu: "Trong tuyết sâu trước thôn, đêm qua mấy cành nở." Ông đem hỏi nhà thơ Trịnh Cốc. Trịnh Cốc đọc xong nói: "Đã là 'mai sớm' thì 'mấy cành' chưa phải sớm, chi bằng đổi thành 'một cành'." Tề Kỷ khâm phục, lập tức vái chào. Khác một chữ mà ý cảnh đầu xuân hiện lên trên giấy. Từ đó người ta gọi người chỉ ra được cái sai một chữ là "thầy một chữ". Cao thủ thật sự không lấy việc được sửa làm xấu hổ, mà coi là may mắn.
+S 郑谷把哪个词改了？ / 数枝 / 前村 / 深雪 / 昨夜 | "数枝"改为"一枝".
+S 为什么要改？ / 一枝更能表现"早" / 一枝更好写 / 数枝写错了字 / 诗太长了 | "数枝"便不算早.
+S 真正的高手怎样对待别人的指正？ / 觉得很幸运 / 感到羞耻 / 非常生气 / 假装没听见 | 反以为幸.
+T 被误解的蝙蝠 | Loài dơi bị hiểu lầm
+D 在西方故事里，蝙蝠常与黑暗、吸血鬼相连；而在中国传统文化中，由于"蝠"与"福"同音，蝙蝠竟成了吉祥的象征。古人在家具、衣物上绘制五只蝙蝠，寓意"五福临门"。事实上，蝙蝠是生态系统中不可或缺的一员：一只小小的蝙蝠一夜能吃掉数百只蚊虫。同一种动物，在不同文化中命运迥异，可见我们的好恶，往往来自故事，而非事实。
+V Trong chuyện phương Tây, dơi hay gắn với bóng tối, ma cà rồng; còn trong văn hoá truyền thống Trung Quốc, vì "bức" (dơi) đồng âm với "phúc", dơi lại thành biểu tượng may mắn. Người xưa vẽ năm con dơi lên đồ gỗ, quần áo, ngụ ý "ngũ phúc lâm môn". Thực tế dơi là một thành viên không thể thiếu của hệ sinh thái: một con dơi nhỏ mỗi đêm ăn được hàng trăm con muỗi. Cùng một loài vật mà số phận khác hẳn ở các nền văn hoá, đủ thấy yêu ghét của ta thường đến từ câu chuyện chứ không phải sự thật.
+S 蝙蝠在中国为什么象征吉祥？ / "蝠"和"福"同音 / 它很漂亮 / 它能吃蚊虫 / 它晚上活动 | "蝠"与"福"同音.
+S "命运迥异"的意思是什么？ / 命运完全不同 / 命运很好 / 命运相同 / 命运很苦 | 迥异: khác hẳn.
+S 作者最后想说明什么？ / 人的好恶常受故事影响 / 蝙蝠很危险 / 西方故事不好 / 应该养蝙蝠 | 往往来自故事，而非事实.
+T 二手书店 | Hiệu sách cũ
+D 巷子深处的二手书店开了三十年，老板从不催促顾客，看一下午不买也无妨。有人在旧书里发现过车票、枯叶，甚至一封没有寄出的情书。老板把这些东西一一夹回原处："书可以换主人，记忆不该被扔掉。"网络书店兴起后，附近的书店相继关门，他却坚持了下来。有人问他靠什么，他想了想，说："靠那些明知网上更便宜，还是愿意走进来的人。"
+V Hiệu sách cũ sâu trong ngõ đã mở ba mươi năm, ông chủ không bao giờ giục khách, đọc cả buổi chiều không mua cũng chẳng sao. Có người tìm thấy trong sách cũ vé xe, lá khô, thậm chí một bức thư tình chưa gửi. Ông chủ kẹp từng thứ lại chỗ cũ: "Sách có thể đổi chủ, ký ức không nên bị vứt đi." Khi hiệu sách mạng nổi lên, các hiệu gần đó lần lượt đóng cửa, ông vẫn trụ lại. Có người hỏi ông nhờ đâu, ông nghĩ rồi nói: "Nhờ những người biết rõ trên mạng rẻ hơn mà vẫn chịu bước vào."
+S 老板对不买书的顾客怎么样？ / 不催促，没关系 / 请他们离开 / 要求付钱 / 很生气 | 看一下午不买也无妨.
+S 老板怎样处理书里的旧东西？ / 放回原处 / 扔掉 / 卖掉 / 寄给主人 | 一一夹回原处.
+S 书店靠什么坚持下来？ / 愿意走进来的顾客 / 价格便宜 / 网上销售 / 政府帮助 | 靠那些…还是愿意走进来的人.
+G ___天气原因，航班全部取消。 / 鉴于 / 至于 / 关于是 / 以便 | Xét vì: 鉴于.
+G 他___成功，是因为一直没放弃。 / 之所以 / 所以 / 因此 / 从而 | Cặp 之所以…是因为….
+G 请写清楚地址，___我们寄信。 / 以便 / 以免 / 以致 / 以及 | Để tiện: 以便.
+G 多穿点儿，___感冒。 / 以免 / 以便 / 以为 / 以来 | Để khỏi: 以免.
+G 都是老朋友了，___这么客气？ / 何必 / 何况 / 任何 / 如何 | Hà tất: 何必.
+G 老师___有不懂的问题，何况学生？ / 尚且 / 而且 / 并且 / 况且是 | Cặp 尚且…何况….
+G 他对这件事___兴趣。 / 毫无 / 毫不 / 无不 / 不无所 | 毫无 + danh từ.
+G 他___犹豫地答应了。 / 毫不 / 毫无 / 无不 / 并非 | 毫不 + động từ, tính từ.
+G 这个项目___王教授负责。 / 由 / 被 / 把 / 令 | Người đảm nhiệm: 由.
+G 听到那首歌，我___想起了家乡。 / 不由得 / 不得不 / 恨不得 / 舍不得 | Bất giác: 不由得.
+G 我___马上飞到你身边。 / 恨不得 / 不由得 / 怪不得 / 不得不 | Chỉ muốn ngay: 恨不得.
+G 第一次上台，___会紧张。 / 难免 / 以免 / 免得 / 未免得 | Khó tránh: 难免.
+G 杭州___西湖闻名。 / 以 / 于 / 由 / 为了 | 以…闻名.
+G 鲁迅生___1881年。 / 于 / 在是 / 以 / 从 | 生于 + năm.
+G 他们化敌___友。 / 为 / 成了 / 到 / 以 | 化敌为友: biến thù thành bạn.
+G 这___是我想说的，不多不少。 / 恰恰 / 仅仅只 / 偏偏不 / 刚刚才 | Chính là: 恰恰.
+G ___说他聪明，不如说他勤奋。 / 与其 / 宁可 / 尽管 / 哪怕 | 与其说…不如说….
+G 别拿别人的缺点___玩笑。 / 开 / 做 / 说 / 打 | Đùa: 开玩笑.
+G 这道题看似简单，___很难。 / 实则 / 否则 / 然则是 / 以则 | Cặp 看似…实则….
+G 他专心得___没听见电话响。 / 以至于 / 以便 / 以免 / 至于 | Đến nỗi: 以至于.
+G Câu nào đúng? / 最珍贵的莫过于时间。 / 最珍贵的莫过于是时间。 / 莫过于最珍贵的时间。 / 时间莫过于最珍贵的。 | 莫过于 không đi với 是.
+G Câu nào đúng? / 在保证安全的前提下，可以参观。 / 在保证安全的前提，可以参观。 / 保证安全的前提下在，可以参观。 / 可以参观在前提下保证安全。 | 在…的前提下.
+G Câu nào đúng? / 朋友归朋友，规定还是要遵守。 / 朋友和朋友，规定还是要遵守。 / 归朋友朋友，规定还是要遵守。 / 朋友归规定，还是要遵守。 | A 归 A: … thì vẫn là ….
+G 倘若你不同意，我们___不做了。 / 便 / 才 / 却也 / 还 | Cặp 倘若…便….

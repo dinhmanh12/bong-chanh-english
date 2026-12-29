@@ -1,0 +1,72 @@
+T 送外卖的大学生 | Sinh viên giao đồ ăn
+D 小王是一名大学三年级的学生。他家里并不困难，但是他利用暑假送了两个月外卖。很多人不理解，他却说："每天爬几十层楼，被太阳晒，被雨淋，我才真正明白父母挣钱有多不容易。"暑假结束后，他用自己挣的钱给父母各买了一双运动鞋。
+V Vương là sinh viên năm ba. Nhà cậu không khó khăn, nhưng cậu tranh thủ nghỉ hè đi giao đồ ăn hai tháng. Nhiều người không hiểu, cậu lại nói: "Mỗi ngày leo mấy chục tầng lầu, nắng rọi, mưa dầm, mình mới thật sự hiểu bố mẹ kiếm tiền vất vả thế nào." Hết hè, cậu dùng tiền mình kiếm được mua cho bố mẹ mỗi người một đôi giày thể thao.
+S 小王为什么送外卖？ / 想体验挣钱的辛苦 / 家里没钱 / 父母要求的 / 喜欢运动 | 家里并不困难; 我才真正明白父母挣钱有多不容易.
+S 小王用挣的钱做了什么？ / 给父母买鞋 / 交学费 / 去旅游 / 买手机 | 给父母各买了一双运动鞋.
+S 他送了多长时间外卖？ / 两个月 / 一个星期 / 一年 / 三年 | 送了两个月外卖.
+T 塑料袋 | Túi ni lông
+D 一个塑料袋从生产到被扔掉，平均只用十几分钟，可是它在自然中消失却需要几百年。为了减少污染，很多超市不再免费提供塑料袋。开始时有些顾客不习惯，但是现在越来越多的人出门时会带上自己的布袋。改变习惯虽然不容易，但只要大家一起做，就会有效果。
+V Một túi ni lông từ lúc sản xuất đến lúc bị vứt đi trung bình chỉ dùng mười mấy phút, nhưng để nó tiêu biến trong tự nhiên lại cần mấy trăm năm. Để giảm ô nhiễm, nhiều siêu thị không phát túi miễn phí nữa. Lúc đầu một số khách không quen, nhưng nay ngày càng nhiều người ra ngoài mang theo túi vải. Đổi thói quen tuy không dễ, nhưng chỉ cần mọi người cùng làm thì sẽ có hiệu quả.
+S 超市为什么不再免费提供塑料袋？ / 为了减少污染 / 塑料袋太贵 / 顾客不喜欢 / 没有塑料袋了 | 为了减少污染.
+S 塑料袋消失需要多长时间？ / 几百年 / 十几分钟 / 几年 / 几个月 | 需要几百年.
+S 作者的态度是什么？ / 相信大家一起做会有效果 / 觉得没有办法 / 反对超市的做法 / 认为布袋不方便 | 只要大家一起做，就会有效果.
+T 粗心的好处 | Cái lợi của sự đãng trí
+D 上周我去出差，粗心地把机票的时间看错了，提前了一整天到机场。我正生气的时候，听见有人叫我的名字，原来是十年没见的大学同学！她的航班推迟了四个小时，我们就在咖啡馆聊了整整一个下午。后来我们又一起合作做生意。有时候，错误也会带来惊喜。
+V Tuần trước tôi đi công tác, đãng trí xem nhầm giờ bay, đến sân bay sớm hẳn một ngày. Đang bực thì nghe có người gọi tên, hoá ra là bạn đại học mười năm không gặp! Chuyến bay của cô ấy hoãn bốn tiếng, chúng tôi ngồi quán cà phê nói chuyện suốt cả buổi chiều. Sau đó chúng tôi còn hợp tác làm ăn. Đôi khi sai lầm cũng mang đến bất ngờ.
+S "我"犯了什么错误？ / 看错了机票时间 / 忘了带护照 / 坐错了飞机 / 丢了行李 | 把机票的时间看错了.
+S 老同学为什么也在机场？ / 她的航班推迟了 / 她在机场工作 / 她来接"我" / 她也看错了时间 | 她的航班推迟了四个小时.
+S 这段话主要想说什么？ / 错误有时也会带来好事 / 出差很累 / 要早点儿到机场 / 不要相信同学 | 错误也会带来惊喜.
+T 睡前看手机 | Xem điện thoại trước khi ngủ
+D 你睡觉以前看手机吗？医生提醒，睡前看手机不仅伤眼睛，还会让大脑一直处于兴奋状态，因此很难睡着。最好在睡觉前半个小时就把手机放到别的房间，听听轻松的音乐，或者看几页书。坚持两个星期，你就会发现睡眠质量提高了。
+V Bạn có xem điện thoại trước khi ngủ không? Bác sĩ nhắc: xem điện thoại trước khi ngủ không chỉ hại mắt mà còn làm não luôn hưng phấn, vì thế khó ngủ. Tốt nhất là nửa tiếng trước khi ngủ để điện thoại sang phòng khác, nghe nhạc nhẹ hoặc đọc vài trang sách. Kiên trì hai tuần, bạn sẽ thấy chất lượng giấc ngủ tốt lên.
+S 睡前看手机为什么睡不着？ / 大脑太兴奋 / 眼睛太累 / 房间太亮 / 音乐太吵 | 让大脑一直处于兴奋状态.
+S 医生建议睡前做什么？ / 听音乐或者看书 / 喝咖啡 / 运动 / 看电视 | 听听轻松的音乐，或者看几页书.
+S 多长时间以后会有效果？ / 两个星期 / 半个小时 / 一个晚上 / 两个月 | 坚持两个星期.
+T 不会说"不" | Không biết nói "không"
+D 小林是个热心人，同事请他帮忙，他从来不拒绝。结果他每天加班到很晚，自己的工作反而做不完。经理找他谈话："帮助别人是优点，可是你得先完成自己的任务。学会拒绝，不是没有礼貌，而是对自己和别人都负责。"小林想了很久，觉得经理说得有道理。
+V Lâm là người nhiệt tình, đồng nghiệp nhờ gì cũng không bao giờ từ chối. Kết quả ngày nào cậu cũng tăng ca đến muộn, việc của mình lại không làm xong. Giám đốc gọi cậu nói chuyện: "Giúp người khác là ưu điểm, nhưng cậu phải hoàn thành việc của mình trước. Học cách từ chối không phải là bất lịch sự, mà là có trách nhiệm với bản thân và người khác." Lâm nghĩ rất lâu, thấy giám đốc nói có lý.
+S 小林的问题是什么？ / 不会拒绝别人 / 工作太慢 / 不喜欢帮助人 / 常常迟到 | 他从来不拒绝.
+S 经理认为拒绝是什么？ / 负责的表现 / 没有礼貌 / 缺点 / 浪费时间 | 是对自己和别人都负责.
+S 小林听了以后觉得怎么样？ / 经理说得对 / 很生气 / 想换工作 / 不明白 | 觉得经理说得有道理.
+T 租房广告 | Quảng cáo cho thuê nhà
+D 本人有一套两室一厅的房子出租，在大学附近，走路十分钟就到地铁站。家具、空调、洗衣机都有，可以直接入住。房租每月三千元，水电费另算。希望租给爱干净的学生，不能养宠物。有兴趣的人请在晚上七点以后打电话。
+V Tôi có một căn hộ hai phòng ngủ một phòng khách cho thuê, gần trường đại học, đi bộ mười phút là tới ga tàu điện ngầm. Có đủ đồ đạc, điều hoà, máy giặt, vào ở được ngay. Tiền thuê ba nghìn tệ một tháng, điện nước tính riêng. Mong cho sinh viên sạch sẽ thuê, không được nuôi thú cưng. Ai quan tâm xin gọi sau bảy giờ tối.
+S 房租包括水电费吗？ / 不包括 / 包括 / 只包括水费 / 没有说 | 水电费另算.
+S 谁不能租这个房子？ / 养猫的人 / 大学生 / 没有家具的人 / 上班的人 | 不能养宠物.
+S 什么时候可以打电话？ / 晚上八点 / 早上八点 / 中午 / 下午五点 | 请在晚上七点以后打电话.
+T 爷爷学微信 | Ông học dùng WeChat
+D 爷爷七十岁那年开始学用微信。刚开始他总是按错，把发给奶奶的话发到了公司群里，大家都笑了。我一遍一遍地教他，他把每个步骤都写在本子上。现在他不但会发照片，还会用手机付钱。他说："人老不可怕，可怕的是不愿意学习。"
+V Năm bảy mươi tuổi, ông bắt đầu học dùng WeChat. Lúc đầu ông toàn bấm nhầm, gửi lời nhắn cho bà vào nhóm công ty, ai cũng cười. Mình dạy ông hết lần này đến lần khác, ông ghi từng bước vào sổ. Giờ ông không những biết gửi ảnh mà còn biết trả tiền bằng điện thoại. Ông nói: "Già không đáng sợ, đáng sợ là không chịu học."
+S 大家为什么笑了？ / 爷爷把话发错了地方 / 爷爷讲了笑话 / 爷爷写错了字 / 爷爷不会打电话 | 把发给奶奶的话发到了公司群里.
+S 爷爷怎么记住步骤？ / 写在本子上 / 请奶奶记 / 拍照片 / 听录音 | 把每个步骤都写在本子上.
+S 爷爷认为什么可怕？ / 不愿意学习 / 变老 / 用错手机 / 别人笑他 | 可怕的是不愿意学习.
+T 选专业 | Chọn chuyên ngành
+D 选择专业时，有的人看将来能挣多少钱，有的人听父母的安排。其实，最重要的是了解自己：你对什么感兴趣？你擅长什么？兴趣能让你坚持下去，能力能让你做得更好。当然，也要考虑社会的需要。只有把这三个方面结合起来，才不容易后悔。
+V Khi chọn chuyên ngành, có người xem sau này kiếm được bao nhiêu tiền, có người nghe bố mẹ sắp đặt. Thật ra quan trọng nhất là hiểu mình: bạn hứng thú với gì? Bạn giỏi gì? Hứng thú giúp bạn kiên trì, năng lực giúp bạn làm tốt hơn. Tất nhiên cũng phải xét nhu cầu xã hội. Chỉ khi kết hợp ba mặt này mới khó hối hận.
+S 作者认为选专业最重要的是什么？ / 了解自己 / 挣钱多 / 听父母的话 / 跟朋友一样 | 最重要的是了解自己.
+S 兴趣有什么作用？ / 让人坚持下去 / 让人挣更多钱 / 让父母高兴 / 让考试容易 | 兴趣能让你坚持下去.
+S "这三个方面"不包括什么？ / 父母的安排 / 兴趣 / 能力 / 社会的需要 | Ba mặt: hứng thú, năng lực, nhu cầu xã hội.
+G ___你怎么说，我都不会改变主意。 / 不管 / 尽管 / 既然 / 即使 | 不管 + từ hỏi, 都….
+G ___明天下雨，比赛也会举行。 / 即使 / 既然 / 因为 / 除了 | Cặp 即使…也….
+G ___大家都到了，我们就开始吧。 / 既然 / 即使 / 不管 / 虽然 | Cặp 既然…就….
+G 你必须马上出发，___就赶不上火车了。 / 否则 / 因此 / 而且 / 甚至 | Nếu không: 否则.
+G 只有多练习，___能说得流利。 / 才 / 就 / 都 / 也 | Cặp 只有…才….
+G 他忙得___没有时间吃饭。 / 甚至 / 否则 / 既然 / 于是才 | Thậm chí: 甚至.
+G 我___想去，可是突然有事。 / 本来 / 原来是 / 从来 / 后来 | Vốn định: 本来.
+G ___是你啊，我还以为是小王呢！ / 原来 / 本来 / 从来 / 将来 | Hoá ra: 原来.
+G 请___学号的顺序坐好。 / 按照 / 通过 / 随着 / 由于 | Theo: 按照.
+G ___科技的发展，生活越来越方便。 / 随着 / 按照 / 对于 / 关于 | Cùng với: 随着.
+G 我们是___朋友介绍认识的。 / 通过 / 随着 / 按照 / 由于 | Qua: 通过.
+G 你去超市的时候，___帮我买瓶水。 / 顺便 / 随便 / 方便 / 便宜 | Tiện thể: 顺便.
+G 他从来没迟到___。 / 过 / 了 / 着 / 得 | 从来没…过.
+G 这么重要的事，你___不知道吗？ / 难道 / 到底 / 其实 / 究竟是 | Câu hỏi tu từ: 难道…吗.
+G 你___想不想去？快决定吧。 / 到底 / 难道 / 反正 / 果然 | Truy hỏi: 到底.
+G 这本书很___看。 / 值得 / 适合了 / 应该 / 必须 | Đáng: 值得 + động từ.
+G 大家安静___，听老师说。 / 下来 / 起来 / 上来 / 过来 | Lắng xuống: 安静下来.
+G 天气热___了，记得多喝水。 / 起来 / 下来 / 下去 / 过去 | Bắt đầu nóng lên: 热起来.
+G 学习再难，我也要坚持___。 / 下去 / 起来 / 上来 / 出来 | Tiếp tục: 坚持下去.
+G Câu nào đúng? / 他一个字也没写。 / 他也没写一个字都。 / 一个字他没写也。 / 他没一个字写也。 | 一 + lượng từ + danh từ + 也没.
+G Câu nào đúng? / 这件衣服很适合你。 / 这件衣服很合适你。 / 这件衣服适合很你。 / 你很适合给这件衣服。 | 适合 mang tân ngữ.
+G Câu nào đúng? / 我向他道歉了。 / 我道歉他了。 / 我道歉向他了。 / 我给他被道歉了。 | 向 + người + 道歉.
+G 会议提前___下午两点开始。 / 到 / 了 / 在了 / 从 | 提前到 + mốc giờ.
+G 他不是不想来，___没有时间。 / 而是 / 还是 / 就是说 / 可是才 | Cặp 不是…而是….

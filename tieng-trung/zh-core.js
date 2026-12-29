@@ -17,10 +17,11 @@ const LV = {
 };
 
 const ZH = {
-  L: {}, G: {}, W: {}, C: {}, index: {}, _p: {},
-  put(n, l, g) { this.L[n] = l; this.G[n] = g; }, words(n, w, c) { this.W[n] = w.map(x => ({ h: x[0], p: x[1], hv: x[2], m: x[3], t: x[4], l: n })); this.C[n] = [...c]; },
+  L: {}, G: {}, W: {}, C: {}, N: {}, T: {}, index: {}, npIndex: [], _p: {},
+  put(n, l, g) { this.L[n] = l; this.G[n] = g; }, gram(n, l, g) { this.N[n] = l; this.G[n] = { ...g, ...this.G[n] }; }, tests(n, t) { this.T[n] = t; }, words(n, w, c) { this.W[n] = w.map(x => ({ h: x[0], p: x[1], hv: x[2], m: x[3], t: x[4], l: n })); this.C[n] = [...c]; },
   js(src) { return this._p[src] ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete this._p[src]; no(new Error(src)); }; document.head.append(s); }); },
   lessons(n) { return this.js(`data/l${n}.js?v=2`); }, vocab(n) { return this.js(`data/w${n}.js?v=2`); },
+  more(n) { return Promise.all([this.lessons(n).then(() => this.js(`data/g${n}.js?v=1`)), this.js(`data/d${n}.js?v=1`), this.vocab(n)]); }, npAll() { return this.js('data/np.js?v=1'); },
   allVocab() { return Promise.all([1, 2, 3, 4, 5, 6, 7].map(n => this.vocab(n))).then(() => [1, 2, 3, 4, 5, 6, 7].flatMap(n => this.W[n])); },
   gl(n, t) { const g = this.G[n][t] || ['', '', '', 0]; return { h: t.split('|')[0], p: g[0], hv: g[1], m: g[2], l: g[3] }; }
 };
@@ -56,7 +57,12 @@ const Snd = (() => {
 })();
 let voices = [], told = false; const loadV = () => { voices = window.speechSynthesis?.getVoices() || []; }; loadV(); if (window.speechSynthesis) speechSynthesis.onvoiceschanged = loadV;
 const zhVoice = () => { const z = voices.filter(v => /^zh([-_]|$)|^cmn/i.test(v.lang)), cn = z.filter(v => /CN|Hans/i.test(v.lang)); return cn.find(v => /Xiaoxiao|Google|Tingting|Premium|Natural/i.test(v.name)) || cn[0] || z.find(v => !/HK|yue/i.test(v.lang)); };
+/* Đọc nhiều câu liền nhau; lệnh đọc mới hoặc hush() sẽ ngắt */
+function hush() { speak.tk = null; window.speechSynthesis?.cancel(); }
+function speakAll(a, rate) { const tk = {}; let i = 0; const nx = () => { if (i && speak.tk !== tk || i >= a.length) return; speak(a[i++], rate, nx); speak.tk = tk; }; nx(); }
+const speakQ = (h, rate) => Array.isArray(h) ? speakAll(h, rate) : speak(h, rate);
 function speak(t, rate = .85, end) {
+  speak.tk = null;
   if (!window.speechSynthesis) { if (!told) toast('Trình duyệt này không đọc được tiếng Trung. Bạn thử Chrome hoặc Edge nhé.'); told = true; end?.(); return; }
   const v = zhVoice(); if (!v && voices.length && !told) { told = true; toast('Máy chưa có giọng tiếng Trung. Bạn mở bằng Edge, hoặc cài thêm giọng đọc tiếng Trung trong phần cài đặt của máy.'); }
   speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-CN'; u.rate = rate; if (v) { u.voice = v; u.lang = v.lang.replace('_', '-'); }
@@ -83,7 +89,7 @@ const TM = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ū�
 const toneAt = p => { for (let i = 0; i < p.length; i++) for (const v in TM) { const k = TM[v].indexOf(p[i].toLowerCase()); if (k >= 0) return { i, v, k, up: p[i] !== p[i].toLowerCase() }; } return null; };
 const bare = p => [...String(p).toLowerCase()].map(c => { for (const v in TM) if (TM[v].includes(c)) return v; return c; }).join('');
 const easy = p => bare(p).replace(/ü/g, 'v').replace(/u:/g, 'v').replace(/[^a-z]/g, '');
-const fakePy = p => { const pos = [...p].map((c, i) => toneAt(c) ? i : -1).filter(i => i >= 0), out = new Set(); for (let n = 0; n < 40 && out.size < 3 && pos.length; n++) { const a = [...p]; pos.forEach(i => { if (Math.random() < .6) { const t = toneAt(p[i]); let c = TM[t.v][Math.random() * 4 | 0]; a[i] = t.up ? c.toUpperCase() : c; } }); const s = a.join(''); if (s !== p) out.add(s); } return [...out]; };
+const fakePy = p => { const pos = [...p].map((c, i) => toneAt(c) ? i : -1).filter(i => i >= 0), out = new Set(); for (let n = 0; n < 300 && out.size < 3 && pos.length; n++) { const a = [...p]; pos.forEach(i => { if (Math.random() < .6) { const t = toneAt(p[i]); let c = TM[t.v][Math.random() * 4 | 0]; a[i] = t.up ? c.toUpperCase() : c; } }); const s = a.join(''); if (s !== p) out.add(s); } return [...out]; };
 
 /* ---------- Nét chữ ---------- */
 const HZD = {}; function HZ(c, d) { HZD[c] = d; }

@@ -1,0 +1,72 @@
+T 生日礼物 | Quà sinh nhật
+D 明天是妈妈的生日，我和姐姐去商场给她买礼物。姐姐想买手表，可是太贵了。最后我们买了一条红色的裙子，因为妈妈最喜欢红色。售货员说现在打折，便宜了五十块。
+V Mai là sinh nhật mẹ, mình và chị đến trung tâm thương mại mua quà cho mẹ. Chị muốn mua đồng hồ nhưng đắt quá. Cuối cùng bọn mình mua một chiếc váy đỏ, vì mẹ thích màu đỏ nhất. Người bán nói đang giảm giá, rẻ hơn năm mươi tệ.
+S 她们为什么没买手表？ / 太贵了 / 不好看 / 妈妈有了 / 没有红色的 | 可是太贵了.
+S 她们为什么买红色的？ / 妈妈最喜欢红色 / 红色便宜 / 姐姐喜欢 / 没有别的颜色 | 因为妈妈最喜欢红色.
+S 她们买了什么？ / 一条裙子 / 一块手表 / 一双鞋 / 一本书 | 买了一条红色的裙子.
+T 坐公共汽车 | Đi xe buýt
+D 我家离公司不远，坐公共汽车要二十分钟。今天早上下大雪，路上车开得很慢，我坐了一个小时才到公司。经理说："没关系，大家今天都来晚了。"
+V Nhà tôi không xa công ty, đi xe buýt mất hai mươi phút. Sáng nay tuyết rơi nhiều, xe trên đường chạy rất chậm, tôi ngồi một tiếng mới đến công ty. Giám đốc nói: "Không sao, hôm nay mọi người đều đến muộn."
+S 平时坐车要多长时间？ / 二十分钟 / 一个小时 / 十分钟 / 两个小时 | 坐公共汽车要二十分钟.
+S 今天车为什么开得慢？ / 下大雪 / 下大雨 / 人太多 / 车坏了 | 今天早上下大雪.
+S 经理生气了吗？ / 没有 / 很生气 / 不知道 / 有一点儿 | 经理说"没关系".
+T 我爱运动 | Mình yêu thể thao
+D 我最喜欢的运动是游泳，每个星期游三次。哥哥觉得游泳没意思，他每天早上都跑步。他比我跑得快，可是我游得比他好。医生说运动对身体很好，所以爸爸也开始打篮球了。
+V Môn thể thao mình thích nhất là bơi, mỗi tuần bơi ba lần. Anh trai thấy bơi chán, sáng nào anh cũng chạy bộ. Anh chạy nhanh hơn mình, nhưng mình bơi giỏi hơn anh. Bác sĩ nói thể thao tốt cho sức khoẻ, nên bố cũng bắt đầu chơi bóng rổ.
+S "我"多长时间游一次泳？ / 一个星期三次 / 每天一次 / 三个星期一次 / 一个月三次 | 每个星期游三次.
+S 哥哥喜欢什么运动？ / 跑步 / 游泳 / 打篮球 / 踢足球 | 他每天早上都跑步.
+S 爸爸为什么开始打篮球？ / 运动对身体好 / 哥哥让他去 / 他会打 / 不喜欢跑步 | 医生说运动对身体很好.
+T 找手机 | Tìm điện thoại
+D 小明找不到手机了。他问妹妹："你看见我的手机了吗？"妹妹说："是不是在你的书包里？"小明说："我找过了，没有。"妹妹给他打电话，手机在洗衣机里响了！原来手机在他的裤子里。
+V Minh không tìm thấy điện thoại. Cậu hỏi em gái: "Em có thấy điện thoại của anh không?" Em nói: "Có phải trong cặp anh không?" Minh nói: "Anh tìm rồi, không có." Em gọi cho cậu, điện thoại reo trong máy giặt! Hoá ra điện thoại ở trong quần cậu.
+S 小明在找什么？ / 手机 / 书包 / 裤子 / 妹妹 | 小明找不到手机了.
+S 手机在哪儿？ / 洗衣机里的裤子里 / 书包里 / 桌子上 / 妹妹那儿 | 手机在洗衣机里响了.
+S 他们怎么找到的？ / 妹妹打电话 / 小明想起来了 / 妈妈看见了 / 小狗找到的 | 妹妹给他打电话.
+T 新同学 | Bạn học mới
+D 我们班来了一个新同学，她姓李，是从上海来的。她高高的，眼睛很大，说话很慢。她的汉语当然比我们好，常常帮助我们学习。我们教她说越南语，她学得很快。
+V Lớp mình có một bạn mới, bạn ấy họ Lý, đến từ Thượng Hải. Bạn ấy cao cao, mắt to, nói chậm. Tiếng Trung của bạn ấy tất nhiên giỏi hơn bọn mình, bạn hay giúp bọn mình học. Bọn mình dạy bạn ấy nói tiếng Việt, bạn ấy học rất nhanh.
+S 新同学是从哪儿来的？ / 上海 / 北京 / 越南 / 香港 | 是从上海来的.
+S 新同学说话怎么样？ / 很慢 / 很快 / 很少 / 听不懂 | 说话很慢.
+S "我们"教她什么？ / 越南语 / 汉语 / 英语 / 游泳 | 我们教她说越南语.
+T 在饭馆 | Ở quán ăn
+D 服务员：您要点儿什么？客人：来一个鱼、一个羊肉，再来两碗米饭。服务员：对不起，羊肉卖完了，牛肉可以吗？客人：可以。请快一点儿，我们一点要去看电影。服务员：好，十分钟就好。
+V Phục vụ: Quý khách dùng gì ạ? Khách: Cho một món cá, một món thịt cừu, thêm hai bát cơm. Phục vụ: Xin lỗi, thịt cừu hết rồi, thịt bò được không ạ? Khách: Được. Làm nhanh giúp nhé, một giờ chúng tôi phải đi xem phim. Phục vụ: Vâng, mười phút là xong.
+S 饭馆没有什么了？ / 羊肉 / 牛肉 / 鱼 / 米饭 | 羊肉卖完了.
+S 客人为什么要快一点儿？ / 要去看电影 / 很饿 / 要上班 / 要回家 | 我们一点要去看电影.
+S 几分钟以后能吃饭？ / 十分钟 / 一分钟 / 二十分钟 / 半个小时 | 十分钟就好.
+T 去旅游 | Đi du lịch
+D 上个月我和丈夫去北京旅游了。我们坐飞机去，坐火车回来。飞机快，可是票很贵；火车慢，但是可以看外面。北京的冬天比河内冷多了，我穿了三件衣服还觉得冷。
+V Tháng trước tôi và chồng đi du lịch Bắc Kinh. Chúng tôi đi bằng máy bay, về bằng tàu hoả. Máy bay nhanh nhưng vé đắt; tàu chậm nhưng ngắm được bên ngoài. Mùa đông Bắc Kinh lạnh hơn Hà Nội nhiều, tôi mặc ba cái áo mà vẫn thấy lạnh.
+S 他们怎么回来的？ / 坐火车 / 坐飞机 / 坐船 / 开车 | 坐火车回来.
+S 坐飞机有什么不好？ / 票很贵 / 太慢 / 很累 / 不能看外面 | 票很贵.
+S 他们去的时候北京是什么天气？ / 很冷 / 很热 / 不冷不热 / 每天下雨 | 北京的冬天比河内冷多了.
+T 考试以后 | Sau kỳ thi
+D 昨天的考试一共有四十个题，我做完了三十八个，还有两个不懂。小红说题很容易，她二十分钟就做完了。老师说下个星期告诉我们成绩。我希望能考八十分以上。
+V Bài thi hôm qua có tổng cộng bốn mươi câu, mình làm xong ba mươi tám câu, còn hai câu không hiểu. Hồng nói đề dễ, bạn ấy hai mươi phút là làm xong. Cô nói tuần sau báo điểm. Mình mong được trên tám mươi điểm.
+S "我"有几个题没做完？ / 两个 / 四个 / 八个 / 二十个 | 还有两个不懂.
+S 小红觉得考试怎么样？ / 很容易 / 很难 / 题太多 / 时间不够 | 小红说题很容易.
+S 什么时候知道成绩？ / 下个星期 / 明天 / 这个星期 / 下个月 | 下个星期告诉我们成绩.
+G 我___他早来十分钟。 / 比 / 离 / 从 / 对 | So sánh: A 比 B ….
+G 火车站___这儿有五公里。 / 离 / 从 / 到 / 往 | Khoảng cách: A 离 B.
+G 她唱歌唱___很好听。 / 得 / 的 / 了 / 过 | Bổ ngữ trạng thái cần 得.
+G 你去___长城没有？ / 过 / 着 / 得 / 吧 | Trải nghiệm: 去过.
+G 外面下___雨呢。 / 着 / 过 / 得 / 吧 | Đang tiếp diễn: 下着雨呢.
+G 因为生病，___他没来上班。 / 所以 / 但是 / 虽然 / 还是 | Cặp 因为…所以….
+G ___很累，但是他很高兴。 / 虽然 / 因为 / 所以 / 要是 | Cặp 虽然…但是….
+G 我等了他两个___。 / 小时 / 点 / 时候 / 时间 | Khoảng thời gian: 两个小时.
+G 他是昨天坐飞机来___。 / 的 / 了 / 过 / 得 | Khung 是…的 nhấn mạnh thời gian, cách thức.
+G 快要考试___。 / 了 / 过 / 着 / 的 | Sắp: 快要…了.
+G 请你再说一___。 / 遍 / 件 / 张 / 条 | Lặp lại trọn lượt: 遍.
+G 这条裤子___长了，有短一点儿的吗？ / 太 / 最 / 更 / 真的 | 太…了: quá.
+G ___说话，我在打电话。 / 别 / 没 / 不是 / 没有 | Đừng: 别.
+G 我还没吃___呢，等一下。 / 完 / 到 / 见 / 懂 | Chưa ăn xong: 没吃完.
+G 你听___老师的话了吗？(hiểu) / 懂 / 完 / 见 / 错 | Nghe hiểu: 听懂.
+G 一直___前走就到了。 / 往 / 从 / 离 / 给 | Đi về phía: 往前走.
+G Câu nào đúng? / 他每天都跑步。 / 他都每天跑步。 / 每天他跑步都。 / 他跑步每天都。 | 每天 đi với 都, 都 trước động từ.
+G Câu nào đúng? / 我给妈妈打电话。 / 我给打电话妈妈。 / 我打给电话妈妈。 / 给我打妈妈电话。 | 给 + người + 打电话.
+G Câu nào đúng? / 我睡了八个小时。 / 我八个小时睡了。 / 我睡八个小时了觉。 / 八个小时我了睡。 | Thời lượng đứng sau động từ.
+G Câu nào đúng? / 你去还是我去？ / 你去或者我去吗？ / 你还是去我去？ / 还是你去我去？ | Hỏi lựa chọn dùng 还是.
+G 我第一次来，什么___不知道。 / 都 / 就 / 才 / 还 | 什么都不: không gì cả.
+G 他六点___起床了，真早。 / 就 / 才 / 还 / 再 | Sớm: 就.
+G 他十点___起床，太晚了。 / 才 / 就 / 都 / 再 | Muộn: 才.
+G 这件衣服好看，___不贵，买吧。 / 而且 / 但是 / 因为 / 虽然 | Thêm ý cùng chiều: 而且.

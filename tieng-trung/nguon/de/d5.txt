@@ -1,0 +1,72 @@
+T 共享单车 | Xe đạp dùng chung
+D 共享单车刚出现时，受到了许多城市居民的欢迎：手机一扫就能骑走，既方便又环保。然而，问题也随之而来。有人把车随便停在人行道上，有人甚至把车锁在自己家里。更严重的是，几家公司为了竞争，投放了远远超过需求的车辆，结果大量单车被扔在郊外，成了"单车坟场"。可见，一个好的想法要真正造福社会，离不开合理的管理和每个使用者的自觉。
+V Khi mới xuất hiện, xe đạp dùng chung được nhiều cư dân thành phố ưa chuộng: quét điện thoại là đi, vừa tiện vừa bảo vệ môi trường. Nhưng vấn đề cũng theo đó mà đến. Có người đỗ bừa trên vỉa hè, có người còn khoá xe trong nhà mình. Nghiêm trọng hơn, vài công ty vì cạnh tranh đã tung ra số xe vượt xa nhu cầu, kết quả vô số xe bị vứt ở ngoại ô, thành "nghĩa địa xe đạp". Có thể thấy, một ý tưởng hay muốn thật sự có ích cho xã hội thì không thể thiếu quản lý hợp lý và ý thức của từng người dùng.
+S 共享单车为什么一开始受欢迎？ / 方便又环保 / 完全免费 / 车很漂亮 / 可以带回家 | 既方便又环保.
+S "单车坟场"是怎么产生的？ / 公司投放的车太多 / 居民不会骑车 / 城市没有人行道 / 车的质量太差 | 投放了远远超过需求的车辆.
+S 作者的主要观点是什么？ / 好想法需要管理和自觉 / 应该取消共享单车 / 公司应该多投放车 / 骑车很危险 | 离不开合理的管理和每个使用者的自觉.
+T 半途而废的画家 | Hoạ sĩ bỏ dở
+D 古时候有个年轻人跟老师学画。学了一年，他觉得自己画得不错，便想回家。老师没有反对，只是请他把院子里的水缸装满水再走。他装到一半就累了，说："老师，差不多了吧？"老师笑着指着水缸说："半缸水一摇就响，满缸水却没有声音。你现在就是这半缸水。"年轻人听了脸红了，放下行李，又学了整整十年。
+V Ngày xưa có chàng trai theo thầy học vẽ. Học được một năm, anh thấy mình vẽ khá, bèn muốn về nhà. Thầy không phản đối, chỉ nhờ anh đổ đầy nước vào vại ngoài sân rồi hãy đi. Anh đổ được nửa vại thì mệt, nói: "Thầy ơi, tàm tạm rồi chứ?" Thầy cười, chỉ vại nước: "Nửa vại nước lắc là kêu, đầy vại lại không có tiếng. Con bây giờ chính là nửa vại nước này." Chàng trai đỏ mặt, bỏ hành lý xuống, học thêm tròn mười năm.
+S 年轻人为什么想回家？ / 觉得自己已经画得不错 / 想念父母 / 老师对他不好 / 没有钱了 | 他觉得自己画得不错.
+S 老师用"半缸水"比喻什么？ / 学得不够却骄傲的人 / 没有力气的人 / 不爱喝水的人 / 画得很好的人 | Nửa vại nước lắc là kêu: biết ít mà tự mãn.
+S 年轻人最后怎么做？ / 留下来继续学习 / 装满水就回家了 / 换了一位老师 / 不再画画了 | 又学了整整十年.
+T 数字断食 | Nhịn mạng
+D "数字断食"是指在一段时间内主动远离手机、电脑等电子设备。一项针对五百名大学生的调查显示，每周坚持一天不上网的学生，三个月后焦虑程度明显下降，阅读时间则平均增加了两小时。参与者普遍反映，最难的是前两个小时，总忍不住想看消息；一旦过了这个阶段，反而感到前所未有的轻松。
+V "Nhịn mạng" là chủ động rời xa thiết bị điện tử như điện thoại, máy tính trong một khoảng thời gian. Một khảo sát với 500 sinh viên cho thấy những bạn mỗi tuần giữ một ngày không lên mạng, sau ba tháng mức lo âu giảm rõ, thời gian đọc trung bình tăng hai tiếng. Người tham gia đều nói khó nhất là hai tiếng đầu, cứ không kìm được muốn xem tin; một khi qua giai đoạn này lại thấy nhẹ nhõm chưa từng có.
+S "数字断食"的意思是什么？ / 主动远离电子设备 / 不吃饭减肥 / 学习数学 / 只用手机不用电脑 | 主动远离手机、电脑等电子设备.
+S 调查结果显示什么？ / 焦虑减少，阅读增加 / 成绩提高 / 睡眠减少 / 朋友变少 | 焦虑程度明显下降，阅读时间增加.
+S 对参与者来说，什么时候最难？ / 开始的两个小时 / 最后两个小时 / 三个月以后 / 晚上睡觉前 | 最难的是前两个小时.
+T 老字号的新生命 | Sức sống mới của thương hiệu lâu đời
+D 这家点心铺已经有一百二十年的历史了。十年前，由于顾客大多是老年人，生意越来越差，差点儿关门。第四代老板接手以后，没有改变传统的做法，而是减少了糖的用量，设计了年轻人喜欢的包装，还在网上直播制作过程。如今，店门口每天都排着长队，其中一半以上是年轻人。老板说："味道要守，方式要变。"
+V Tiệm bánh này đã có lịch sử 120 năm. Mười năm trước, vì khách phần lớn là người già, buôn bán ngày càng kém, suýt đóng cửa. Ông chủ đời thứ tư tiếp quản, không đổi cách làm truyền thống mà giảm lượng đường, thiết kế bao bì người trẻ thích, còn phát trực tiếp quá trình làm bánh. Nay trước tiệm ngày nào cũng xếp hàng dài, hơn một nửa là người trẻ. Ông chủ nói: "Hương vị phải giữ, cách làm phải đổi."
+S 十年前这家店怎么样？ / 生意很差 / 刚刚开门 / 顾客都是年轻人 / 已经关门了 | 生意越来越差，差点儿关门.
+S 新老板没有改变什么？ / 传统的做法 / 糖的用量 / 包装 / 宣传方式 | 没有改变传统的做法.
+S "味道要守，方式要变"是什么意思？ / 保留传统，同时创新 / 一切都不能变 / 应该改变味道 / 方式不重要 | Giữ hương vị, đổi cách làm.
+T 孩子的零花钱 | Tiền tiêu vặt của trẻ
+D 要不要给孩子零花钱，家长们意见不一。反对者担心孩子乱花钱；支持者则认为，学会花钱也是一种能力。专家建议，与其完全禁止，不如每周给固定的数目，并让孩子自己记账。钱花完了，家长不要马上补给，哪怕孩子哭闹。只有亲身体会到"花完就没有了"，孩子才会懂得计划和选择。
+V Có nên cho con tiền tiêu vặt không, các phụ huynh ý kiến khác nhau. Người phản đối lo con tiêu bừa; người ủng hộ cho rằng biết tiêu tiền cũng là năng lực. Chuyên gia khuyên thay vì cấm hẳn, nên cho một khoản cố định mỗi tuần và để con tự ghi sổ. Tiêu hết thì phụ huynh đừng bù ngay, dù con khóc lóc. Chỉ khi tự mình thấm "tiêu hết là hết", con mới hiểu tính toán và lựa chọn.
+S 专家的建议是什么？ / 每周给固定的钱 / 完全不给钱 / 孩子要多少给多少 / 只在过年时给 | 每周给固定的数目.
+S 孩子把钱花完了，家长应该怎么办？ / 不要马上补给 / 再给一些 / 批评孩子 / 帮孩子记账 | 家长不要马上补给.
+S 支持者认为什么？ / 花钱是一种能力 / 孩子会乱花钱 / 钱不重要 / 家长应该管钱 | 学会花钱也是一种能力.
+T 蚂蚁和大象 | Kiến và voi
+D 有人问："蚂蚁和大象，谁的力气更大？"很多人会不假思索地回答："当然是大象。"但若按身体的比例来算，蚂蚁能举起超过自己体重几十倍的东西，而大象却举不起跟自己一样重的物体。所以，比较的标准不同，结论往往也不同。评价一个人也是如此：不要只看他取得了多大的成就，还要看他是从哪里起步的。
+V Có người hỏi: "Kiến và voi, ai khoẻ hơn?" Nhiều người trả lời không cần nghĩ: "Tất nhiên là voi." Nhưng nếu tính theo tỉ lệ cơ thể, kiến nâng được vật nặng gấp mấy chục lần mình, còn voi lại không nâng nổi vật nặng bằng mình. Cho nên tiêu chuẩn so sánh khác nhau thì kết luận thường cũng khác. Đánh giá một con người cũng vậy: đừng chỉ nhìn họ đạt thành tựu lớn đến đâu, còn phải xem họ bắt đầu từ đâu.
+S 按比例来算，谁的力气更大？ / 蚂蚁 / 大象 / 一样大 / 不能比较 | 蚂蚁能举起超过自己体重几十倍的东西.
+S "不假思索"是什么意思？ / 不用想就回答 / 想了很久 / 不愿意回答 / 回答错误 | Không cần nghĩ.
+S 作者认为应该怎样评价一个人？ / 也要看他的起点 / 只看成就 / 看他的力气 / 跟别人比较 | 还要看他是从哪里起步的.
+T 方言会消失吗 | Tiếng địa phương có biến mất không
+D 在一些大城市，许多孩子听得懂家乡的方言，却不会说。家长担心方言影响普通话，在家里也只说普通话。语言学家对此表示忧虑：方言不仅是交流的工具，更保存着一个地方的历史、幽默和情感。有些笑话一旦翻译成普通话，就不好笑了。令人高兴的是，近年来不少年轻人用方言唱歌、拍视频，让方言重新"活"了起来。
+V Ở một số thành phố lớn, nhiều trẻ nghe hiểu tiếng quê nhưng không nói được. Phụ huynh lo tiếng địa phương ảnh hưởng đến tiếng phổ thông nên ở nhà cũng chỉ nói phổ thông. Các nhà ngôn ngữ học tỏ ra lo ngại: tiếng địa phương không chỉ là công cụ giao tiếp mà còn lưu giữ lịch sử, sự hài hước và tình cảm của một vùng. Có những chuyện cười dịch sang phổ thông là hết buồn cười. Đáng mừng là mấy năm gần đây không ít bạn trẻ hát, quay video bằng tiếng địa phương, làm nó "sống" lại.
+S 家长为什么不跟孩子说方言？ / 担心影响普通话 / 自己不会说 / 学校禁止 / 孩子听不懂 | 家长担心方言影响普通话.
+S 语言学家怎么看方言？ / 它保存着地方的历史和情感 / 它没有用了 / 它比普通话难 / 它应该被取代 | 更保存着一个地方的历史、幽默和情感.
+S 近年来有什么好的变化？ / 年轻人用方言创作 / 学校教方言 / 家长开始说方言 / 方言被翻译成外语 | 年轻人用方言唱歌、拍视频.
+T 第二次机会 | Cơ hội thứ hai
+D 一家餐厅只雇用曾经犯过罪的人。老板陈先生解释说："他们已经为错误付出了代价，却常常因为过去的经历找不到工作。没有工作，就容易再次犯错。"开业之初，不少顾客得知后转身就走。三年过去了，餐厅不但没有倒闭，反而开了第二家分店，五十名员工中没有一个人重新犯罪。
+V Một nhà hàng chỉ thuê những người từng phạm tội. Ông chủ Trần giải thích: "Họ đã trả giá cho sai lầm, nhưng thường vì quá khứ mà không tìm được việc. Không có việc thì dễ phạm lỗi lần nữa." Thời gian đầu mở cửa, không ít khách biết chuyện liền quay đi. Ba năm trôi qua, nhà hàng không những không đóng cửa mà còn mở chi nhánh thứ hai, trong năm mươi nhân viên không ai tái phạm.
+S 这家餐厅有什么特别？ / 员工都曾经犯过罪 / 菜非常便宜 / 没有服务员 / 只为老人服务 | 只雇用曾经犯过罪的人.
+S 老板为什么这样做？ / 想给他们重新开始的机会 / 工资可以少付 / 找不到别的员工 / 政府要求的 | 常常因为过去的经历找不到工作.
+S 三年后餐厅怎么样？ / 开了第二家店 / 倒闭了 / 顾客很少 / 换了老板 | 反而开了第二家分店.
+G ___坐在家里担心，不如去问个清楚。 / 与其 / 宁可 / 即使 / 除非 | Cặp 与其…不如….
+G 他___饿着，也不吃别人的东西。 / 宁可 / 与其 / 不如 / 何况 | Cặp 宁可…也不….
+G ___再难，我也要试一试。 / 哪怕 / 除非 / 因此 / 从而 | Dù: 哪怕…也….
+G ___你亲自去请，他才会来。 / 除非 / 哪怕 / 尽管 / 不管 | Cặp 除非…才….
+G 大人都搬不动，___小孩子呢？ / 何况 / 反而 / 从而 / 于是 | Huống hồ: 何况.
+G 吃了药，病不但没好，___更重了。 / 反而 / 从而 / 于是 / 何况 | Trái lại: 反而.
+G 别怪他，他___还小。 / 毕竟 / 究竟 / 居然 / 果然 | Dù sao thì: 毕竟.
+G 天气预报说有雪，___下雪了。 / 果然 / 居然 / 未必 / 毕竟 | Đúng như dự đoán: 果然.
+G 他学了一个月，___就能跟中国人聊天了，真没想到。 / 居然 / 果然 / 毕竟 / 必然 | Không ngờ: 居然.
+G 便宜的东西___不好。(chưa chắc) / 未必 / 必须 / 必要 / 务必 | Chưa chắc: 未必.
+G 我们要提高效率，___按时完成任务。 / 从而 / 反而 / 然而 / 进来 | Nhờ đó mà: 从而.
+G 他忍___笑了出来。 / 不住 / 不起 / 不了的 / 不下 | Không nhịn được: 忍不住.
+G 现在出发还来___。 / 得及 / 不及 / 得到 / 得了 | Vẫn kịp: 来得及.
+G ___效率来看，新方法更好。 / 从 / 对 / 在 / 由于 | 从…来看.
+G 学习的关键___坚持。 / 在于 / 关于 / 至于 / 由于 | Nằm ở: 在于.
+G 这里的人___米饭为主食。 / 以 / 用来 / 把它 / 被 | 以…为….
+G ___四分之三的学生参加了活动。 / 有 / 是在 / 占了有 / 当 | Có 3/4 học sinh: 有四分之三的学生.
+G 一___养成习惯，就很难改变。 / 旦 / 边 / 直 / 切 | Một khi: 一旦.
+G 他一方面工作，___还要照顾孩子。 / 另一方面 / 其次面 / 另外方 / 反面 | Cặp 一方面…另一方面….
+G ___谁都知道吸烟有害，还是有很多人吸烟。 / 尽管 / 不管 / 哪怕是 / 除非 | Sự thật đã biết: 尽管.
+G Câu nào đúng? / 他激动得说不出话来。 / 他激动地说不出话来得。 / 他得激动说不出话来。 / 他说不出话来激动得。 | Tính từ + 得 + kết quả.
+G Câu nào đúng? / 我把这件事交给他了。 / 我交给这件事他了。 / 我把交给他这件事了。 / 我被这件事交给他了。 | 把 + việc + 交给 + người.
+G 他看着看着书就___了。 / 睡着 / 睡觉着 / 睡过 / 睡得 | 看着看着就睡着了.
+G 你___试试这个方法，也许有用。 / 不妨 / 不免 / 不得 / 不禁 | Khuyên nhẹ: 不妨.

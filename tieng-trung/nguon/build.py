@@ -3,7 +3,8 @@ Cú pháp hskN.txt: @ tên Hán | tên Việt; O mục tiêu; V từ khoá; D ng
 G ngữ pháp (= công thức, - ghi chú, > ví dụ = dịch); Q câu hỏi / đúng / sai... | giải thích; R câu hỏi đọc hiểu;
 W đề viết; N ghi chú;
 Phần mở rộng them/mN.txt: @ số bài; E câu ví dụ cho từ mới; B tên bài hai (các dòng D sau B thuộc bài hai); S câu hỏi bài hai;
-H n thêm ghi chú và ví dụ vào điểm ngữ pháp thứ n; F câu sai / câu đúng | giải thích; P mẫu câu; C tên: chuyện văn hoá; M bài viết mẫu; X từ|pinyin|nghĩa (từ ngoài danh sách). Cách các từ bằng dấu cách; đổi âm đọc: 还{huán}."""
+H n thêm ghi chú và ví dụ vào điểm ngữ pháp thứ n; F câu sai / câu đúng | giải thích; P mẫu câu; C tên: chuyện văn hoá; M bài viết mẫu; X từ|pinyin|nghĩa (từ ngoài danh sách);
+Ngữ pháp thêm np/gN.txt: @ nhóm; G tên; = công thức; - ghi chú; > ví dụ = dịch; Q một câu luyện. Đề đánh số de/dN.txt: T tên | dịch; D bài đọc; V bản dịch; S ba câu hỏi của bài đọc; G câu ngữ pháp. Cách các từ bằng dấu cách; đổi âm đọc: 还{huán}."""
 import re, json, sys, os
 from unicodedata import normalize as U
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, '..', 'data')
@@ -28,7 +29,7 @@ for l in range(1, 8):
 err = []; chars = set(); XL = {}; XA = {}
 for l in ['chung', *range(1, 8)]:  # từ ngoài danh sách
     XL[l] = {}
-    fs = [f'{H}/chung.txt'] if l == 'chung' else [f for f in (f'{H}/them/m{l}.txt', f'{H}/hsk{l}.txt') if os.path.exists(f)]
+    fs = [f'{H}/chung.txt'] if l == 'chung' else [f for f in (f'{H}/np/g{l}.txt', f'{H}/them/m{l}.txt', f'{H}/hsk{l}.txt') if os.path.exists(f)]
     for r in U('NFC', '\n'.join(open(f, encoding='utf8').read() for f in fs)).split('\n'):
         if r.startswith('X '):
             h, p, m = r[2:].split('|'); XL[l][h] = [syl(flat(h, p)), m]; XA.setdefault(h, XL[l][h])
@@ -127,15 +128,43 @@ def build(l):
             o = sorted(o, key=lambda w: (abs(D[w][0][3] - l), len(w)))[:3]
             if o: c['rel'][h] = o
             for w in o: gl.setdefault(w, D[w][0]); chars.update(w)
-    return L, gl
+    base = dict(gl); gl.clear(); np = []; nh = ''; tw = ''
+    for r in U('NFC', open(f'{H}/np/g{l}.txt', encoding='utf8').read()).split('\n'):
+        if not r.strip(): continue
+        k, s = r[0], r[2:].strip()
+        if k == '@': nh = s
+        elif k == 'G': gp = {'t': s, 'c': nh, 'f': [], 'n': [], 'e': []}; np.append(gp)
+        elif k == '=': gp['f'].append(s)
+        elif k == '-': gp['n'].append(s)
+        elif k == '>': a, b = pair(s, None); gp['e'].append({'t': a, 'vi': b})
+        elif k == 'Q': gp['q'] = q(s)
+        elif k != 'X': err.append('dòng lạ: ' + r[:40])
+    for g in np:
+        if not (g['f'] and g['n'] and len(g['e']) > 1 and 'q' in g): err.append(f'HSK{l} ngữ pháp thiếu phần: {g["t"]}')
+    de = {'p': [], 'g': []}
+    for r in U('NFC', open(f'{H}/de/d{l}.txt', encoding='utf8').read()).split('\n'):
+        if not r.strip(): continue
+        k, s = r[0], r[2:].strip()
+        if k == 'T': a, b = s.split(' | '); de['p'].append({'t': a, 'tv': b, 's': []})
+        elif k == 'D': de['p'][-1]['d'] = s
+        elif k == 'V': de['p'][-1]['v'] = s
+        elif k == 'S': de['p'][-1]['s'].append(q(s))
+        elif k == 'G': de['g'].append(q(s))
+        else: err.append('dòng lạ: ' + r[:40])
+    if len(de['p']) != 8 or any(len(p['s']) != 3 or 'v' not in p for p in de['p']) or len(de['g']) != 24: err.append(f'HSK{l}: đề phải có 8 bài đọc, mỗi bài 3 câu, và 24 câu ngữ pháp')
+    return L, base, np, {k: v for k, v in gl.items() if k not in base}, de
 ALL = list(D)
 os.makedirs(OUT, exist_ok=True); J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
-sm = {}
+sm = {}; NI = []  # NI: mục lục ngữ pháp, số thứ tự khớp X.gram trong zh-luyen.js
 for l in range(1, 8):
-    L, gl = build(l); cs = ''.join(dict.fromkeys(U('NFC', open(f'{H}/tu-vung/c{l}.txt', encoding='utf8').read()).split())); chars.update(cs)
+    L, gl, np, g2, de = build(l); cs = ''.join(dict.fromkeys(U('NFC', open(f'{H}/tu-vung/c{l}.txt', encoding='utf8').read()).split())); chars.update(cs)
     open(f'{OUT}/l{l}.js', 'w', encoding='utf8').write(f'ZH.put({l},{J(L)},{J(gl)});\n')
     open(f'{OUT}/w{l}.js', 'w', encoding='utf8').write(f'ZH.words({l},{J(W[l])},{J(cs)});\n')
-    sm[l] = {'n': len(L), 'w': len(W[l]), 'c': len(cs), 'l': [[c['z'], c['t']] for c in L]}
+    open(f'{OUT}/g{l}.js', 'w', encoding='utf8').write(f'ZH.gram({l},{J(np)},{J(g2)});\n')
+    open(f'{OUT}/d{l}.js', 'w', encoding='utf8').write(f'ZH.tests({l},{J(de)});\n')
+    NI += [[l, i, g['t'], g['f'][0] if g['f'] else ''] for i, g in enumerate([g for c in L for g in c['g']] + np, 1)]
+    sm[l] = {'g': len(np) + sum(len(c['g']) for c in L), 'n': len(L), 'w': len(W[l]), 'c': len(cs), 'l': [[c['z'], c['t']] for c in L]}
+open(f'{OUT}/np.js', 'w', encoding='utf8').write(f'ZH.npIndex={J(NI)};\n')
 open(f'{OUT}/muc-luc.js', 'w', encoding='utf8').write(f'ZH.index={J(sm)};\n')
 open('/tmp/chars.txt', 'w').write(''.join(sorted(c for c in chars if re.match(f'[{HAN}]', c))))
 print({l: (s['n'], s['w'], s['c']) for l, s in sm.items()}, len(chars)); print(len(err), '; '.join(dict.fromkeys(err)))
@@ -150,3 +179,5 @@ if '--am' in sys.argv:  # liệt kê từ nhiều âm đọc trong phần mở r
                 h, p, _ = r[2:].split('|'); p = syl(flat(h, p)); ps = {x[0] for x in D.get(h, [])}
                 if seen.get(h, p) != p or (len(ps) > 1 and p != D[h][0][0]) or (ps and p.lower() not in {x.lower() for x in ps}): print('  X', l, h, p, seen.get(h, ''), ps)
                 seen[h] = p
+        for r in open(f'{H}/np/g{l}.txt', encoding='utf8'):
+            if r[0] == '>' and (p := [(t, [x[0] for x in D[re.sub(f'[^{HAN}]', '', t)]]) for t in r[2:].rsplit(' = ', 1)[0].split() if len({x[0] for x in D.get(re.sub(f'[^{HAN}]', '', t), [])}) > 1 and '{' not in t]): print('np', l, r[2:30], p)
