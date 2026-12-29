@@ -4,6 +4,7 @@ Trang dạy và học tiếng Anh THCS (lớp 6 đến 9). Trang tĩnh, không c
 
 ## Có gì
 - 48 Unit, mỗi Unit bảy tiết: từ vựng và phát âm, ngữ pháp, đọc hiểu, nói và viết, ôn tập và trò chơi, bài tập bốn mức, đọc nâng cao và dự án.
+- Phần học sâu của mỗi Unit: 20 từ, cụm từ, hội thoại có câu hỏi nghe hiểu, ngữ pháp có bảng và lỗi hay gặp, bản dịch bài đọc, câu trả lời nói mẫu, dàn ý và bài viết mẫu. Dữ liệu ở `js/data/d6.js` đến `d9.js`, định dạng ghi ở đầu `js/data/deep.js`, phần hiển thị ở `js/deep.js`.
 - Bài tập khó dần theo bốn mức: nhận biết, thông hiểu, vận dụng, vận dụng cao. Dữ liệu ở `js/data/b6.js` đến `b9.js`, định dạng ghi ở đầu `js/data/bank.js`.
 - Giáo án bảy tiết mỗi Unit, giáo án ôn tập, phân phối chương trình 105 tiết và bộ tạo đề kiểm tra: `js/plans.js`.
 - Khu giáo viên: sửa và thêm bài, giáo án từng tiết, trình chiếu, phiếu bài tập, giao bài bằng liên kết, sổ điểm, công cụ lớp học, sao lưu.

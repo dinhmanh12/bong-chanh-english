@@ -87,10 +87,11 @@ const Snd = (() => {
   return { ok: () => [660, 880].forEach((f, i) => tone(f, i * .08)), no: () => tone(190, 0, .22, 'sawtooth', .06), win: () => [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, i * .1, .26)), tap: () => tone(520, 0, .05, 'sine', .07), splash: () => [900, 600, 380].forEach((f, i) => tone(f, i * .04, .09, 'sine', .1)), tick: () => tone(1000, 0, .03, 'square', .03), bell: () => [0, .35, .7].forEach(t => tone(880, t, .3)) };
 })();
 let voices = []; const loadV = () => { voices = window.speechSynthesis?.getVoices() || []; }; loadV(); if (window.speechSynthesis) speechSynthesis.onvoiceschanged = loadV;
-function speak(t, rate = .9, end) {
+/* alt > 0: người nói thứ hai, thứ ba trong hội thoại, dùng giọng khác nếu máy có */
+function speak(t, rate = .9, end, alt = 0) {
   if (!window.speechSynthesis) { toast('Trình duyệt này không hỗ trợ đọc tiếng Anh.'); end?.(); return; }
   speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = rate;
-  const v = voices.find(v => v.lang === 'en-GB') || voices.find(v => v.lang.startsWith('en')); if (v) { u.voice = v; u.lang = v.lang; } if (end) u.onend = u.onerror = end; speechSynthesis.speak(u);
+  const en = voices.filter(v => v.lang.replace('_', '-').startsWith('en-GB')).concat(voices.filter(v => v.lang.startsWith('en') && !v.lang.replace('_', '-').startsWith('en-GB'))), v = en[alt % (en.length || 1)]; if (alt) u.pitch = [1, 1.3, .75][alt % 3]; if (v) { u.voice = v; u.lang = v.lang; } if (end) u.onend = u.onerror = end; speechSynthesis.speak(u);
 }
 const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
 const plain = s => s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -127,8 +128,8 @@ const Q = {
   orderable: u => u.v.filter(v => { const n = v.e.split(/\s+/).length; return n > 3 && n < 11; }),
   set(u, k) {
     const v = shuffle(u.v), o = Q.orderable(u);
-    if (k === 'v') return shuffle([...v.slice(0, 3).map(x => Q.mean(x, u)), ...v.slice(3, 6).map(x => Q.word(x, u)), ...v.slice(6, 8).map(x => Q.hear(x, u))]).concat(v.slice(8, 10).map(Q.type));
-    if (k === 'g') return [...shuffle(u.q).map(Q.mc), ...pick(o, 2).map(Q.order)];
+    if (k === 'v') return v.length < 16 ? shuffle([...v.slice(0, 3).map(x => Q.mean(x, u)), ...v.slice(3, 6).map(x => Q.word(x, u)), ...v.slice(6, 8).map(x => Q.hear(x, u))]).concat(v.slice(8, 10).map(Q.type)) : shuffle([...v.slice(0, 4).map(x => Q.mean(x, u)), ...v.slice(4, 8).map(x => Q.word(x, u)), ...v.slice(8, 11).map(x => Q.hear(x, u))]).concat(v.slice(11, 16).map(Q.type));
+    if (k === 'g') return [...shuffle(u.q).map(Q.mc), ...pick((deepOf(u)?.g || []).flatMap(x => x?.er || []), 3).map(r => ({ k: 'mc', q: 'Câu nào viết đúng?', a: [r.ok, r.no], x: r.why })), ...pick(o, 2).map(Q.order)];
     if (k === 'r') return u.r.q.map(Q.mc);
     const B = bankOf(u);
     if (k === 'p') return B ? B.r.q.map(Q.mc) : [];
