@@ -14,7 +14,7 @@ const LESSONS = [
 /* Bốn mức khó tăng dần, dữ liệu nằm trong js/data/b6.js đến b9.js. Bài giáo viên tự thêm không có ngân hàng này */
 const MUC = [{ k: 'm1', t: 'Nhận biết', d: 'Chọn đáp án đúng, nhớ từ và công thức' }, { k: 'm2', t: 'Thông hiểu', d: 'Tự điền dạng đúng của từ, xếp câu' }, { k: 'm3', t: 'Vận dụng', d: 'Sửa lỗi sai và viết lại câu' }, { k: 'm4', t: 'Vận dụng cao', d: 'Điền đoạn văn, biến đổi câu khó' }];
 const bankOf = u => BC.bank[u.id], lessonsOf = u => LESSONS.filter(l => bankOf(u) || !'xp'.includes(l.k)), maxStars = u => lessonsOf(u).length * 3;
-const partName = p => MUC.find(m => m.k === p) ? `Mức ${p[1]}: ${MUC[p[1] - 1].t}` : LESSONS.find(l => l.k === p)?.t || '';
+const partName = p => DANG.find(d => d.k === p) ? 'Luyện ' + DANG.find(d => d.k === p).t.toLowerCase() : MUC.find(m => m.k === p) ? `Mức ${p[1]}: ${MUC[p[1] - 1].t}` : LESSONS.find(l => l.k === p)?.t || '';
 const GRADES = {
   6: { p: 'Đầm sen', d: 'Làm quen trường lớp, nhà cửa, bạn bè và ngày Tết' }, 7: { p: 'Biển xanh', d: 'Sở thích, sức khoẻ, phim ảnh, lễ hội và du lịch' },
   8: { p: 'Ruộng bậc thang', d: 'Nông thôn, các dân tộc, môi trường và khoa học' }, 9: { p: 'Đêm hoa đăng', d: 'Cộng đồng, di sản, du lịch và chọn nghề' }
@@ -23,7 +23,7 @@ const GRADES = {
 /* ---------- Kho dữ liệu ---------- */
 const DB = (() => {
   const KEY = 'bongchanh.v1';
-  const blank = () => ({ v: 1, name: '', cls: '', sound: true, xp: 0, stars: {}, wr: {}, edits: {}, custom: [], hidden: {}, plan: {}, lp: {}, classes: [], marks: [], asg: [], teams: [{ n: 'Đội 1', s: 0 }, { n: 'Đội 2', s: 0 }] });
+  const blank = () => ({ v: 1, name: '', cls: '', sound: true, xp: 0, stars: {}, best: {}, wr: {}, edits: {}, custom: [], hidden: {}, plan: {}, lp: {}, classes: [], marks: [], asg: [], teams: [{ n: 'Đội 1', s: 0 }, { n: 'Đội 2', s: 0 }] });
   let s = blank(), pub = { edits: {}, custom: [], hidden: {} }, ok = true;
   const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {}, arr = x => Array.isArray(x) ? x : [];
   const str = (x, n = 4000) => typeof x === 'string' || typeof x === 'number' ? String(x).slice(0, n) : '';
@@ -38,7 +38,7 @@ const DB = (() => {
   const normContent = c => { c = obj(c); const e = {}; for (const [k, u] of Object.entries(obj(c.edits))) if (BC.units.some(b => b.id === k)) e[k] = { ...normUnit(u), id: k };
     const h = {}; for (const k of Object.keys(obj(c.hidden))) h[str(k, 40)] = c.hidden[k] ? 1 : 0; return { edits: e, custom: arr(c.custom).map(normUnit), hidden: h }; };
   const load = raw => { const b = blank(), r = obj(raw), c = normContent(r); const o = { ...b, ...c };
-    for (const k of ['stars', 'plan', 'lp', 'wr']) o[k] = obj(r[k]); for (const k of ['classes', 'marks', 'asg']) o[k] = arr(r[k]).filter(x => x && typeof x === 'object');
+    for (const k of ['stars', 'plan', 'lp', 'wr', 'best']) o[k] = obj(r[k]); for (const k of ['classes', 'marks', 'asg']) o[k] = arr(r[k]).filter(x => x && typeof x === 'object');
     if (arr(r.teams).length) o.teams = r.teams.slice(0, 8).map(t => ({ n: str(t?.n, 40), s: +t?.s || 0 }));
     o.classes = o.classes.map(c => ({ id: str(c.id, 40) || uid(), n: str(c.n, 60), st: arr(c.st).map(x => str(x, 80)).filter(Boolean) }));
     o.last = str(r.last, 60); o.name = str(r.name, 80); o.cls = str(r.cls, 40); o.xp = +r.xp || 0; o.sound = r.sound !== false; return o; };
@@ -145,17 +145,18 @@ function runQuiz(el, qs, { title = '', onDone, retry } = {}) {
   el.classList.add('quiz');
   const bar = () => `<div class="qhead"><span>${esc(title)}</span><span aria-live="polite">Câu ${Math.min(i + 1, qs.length)}/${qs.length}${combo > 1 ? `, đúng liền ${combo} câu` : ''}</span></div><div class="river"><i style="width:${i / qs.length * 100}%"></i><span style="position:absolute;left:${i / qs.length * 100}%;transition:left .6s">${Art.bird()}</span></div>`;
   const fb = (ok, q, ans) => {
-    if (ok) { right++; combo++; best = Math.max(best, combo); Snd.ok(); if (combo === 5) confetti(60); } else { combo = 0; miss.push({ q: q.hear ? 'Câu nghe' : q.ctx ? `${q.tag}: ${q.q}` : q.sub ? `${q.sub} → ${q.q}` : q.q, a: q.hear ? q.x : ans }); Snd.no(); }
+    if (q.u) ans = ans.replace(/[[\]]/g, '');
+    if (ok) { right++; combo++; best = Math.max(best, combo); Snd.ok(); if (combo === 5) confetti(60); } else { combo = 0; miss.push({ q: q.hear ? 'Câu nghe' : q.ctx || q.u ? `${q.tag}: ${q.q.replace(/[[\]]/g, '')}` : q.sub ? `${q.sub} → ${q.q}` : q.q, a: q.hear ? q.x : ans }); Snd.no(); }
     const d = document.createElement('div'); d.className = 'fb ' + (ok ? 'ok' : 'no'); d.setAttribute('role', 'status');
     d.innerHTML = `<div><b>${ok ? ['Chính xác!', 'Giỏi lắm!', 'Đúng rồi!', 'Tuyệt!'][Math.random() * 4 | 0] : 'Chưa đúng'}</b>${ok ? '' : `<br>Đáp án: <strong>${esc(ans)}</strong>`}${q.x ? `<br>${esc(q.x)}` : ''}</div><button class="btn">${i + 1 < qs.length ? 'Câu tiếp theo' : 'Xem kết quả'} ${ic('right')}</button>`;
     el.append(d); const b = $('button', d); b.onclick = () => { i++; i < qs.length ? show() : end(); }; b.focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
   const show = () => {
-    const q = qs[i];
+    const q = qs[i], tx = s => q.u ? und(s) : esc(s);
     const tag = (q.tag ? `<p class="qtag">${esc(q.tag)}</p>` : '') + (q.ctx ? `<p class="qctx" lang="en">${esc(q.ctx)}</p>` : '') + (q.sub ? `<p class="qsub" lang="en">${esc(q.sub)}</p>` : '');
     if (q.k === 'mc') {
       const o = shuffle(q.a.map((t, n) => ({ t, ok: n === 0 })));
-      el.innerHTML = bar() + tag + `<p class="qq">${esc(q.q)}</p>${q.hear ? `<div class="row" style="margin-bottom:18px"><button class="btn b3 big" data-h>${ic('sound')} Nghe lại</button><button class="btn b2" data-i>Xem phiên âm</button><span class="ipa"></span></div>` : ''}<div class="opts">${o.map((x, n) => `<button class="opt" style="animation-delay:${n * .06}s"><kbd>${n + 1}</kbd><span>${esc(x.t)}</span></button>`).join('')}</div>`;
+      el.innerHTML = bar() + tag + `<p class="qq">${tx(q.q)}</p>${q.hear ? `<div class="row" style="margin-bottom:18px"><button class="btn b3 big" data-h>${ic('sound')} Nghe lại</button><button class="btn b2" data-i>Xem phiên âm</button><span class="ipa"></span></div>` : ''}<div class="opts">${o.map((x, n) => `<button class="opt" style="animation-delay:${n * .06}s"><kbd>${n + 1}</kbd><span>${tx(x.t)}</span></button>`).join('')}</div>`;
       if (q.hear) { $('[data-h]', el).onclick = () => speak(q.hear, .8); $('[data-i]', el).onclick = () => { $('.ipa', el).textContent = `/${q.ipa}/`; }; speak(q.hear, .8); }
       $$('.opt', el).forEach((b, n) => b.onclick = () => { $$('.opt', el).forEach((x, m) => { x.disabled = true; if (o[m].ok) x.classList.add('ok'); }); if (!o[n].ok) b.classList.add('no'); if (q.say && o[n].ok) speak(q.say); fb(o[n].ok, q, q.a[0]); });
     } else if (q.k === 'type') {

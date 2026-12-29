@@ -14,8 +14,8 @@ const Acc = (() => {
   const user = () => get(KS);
 
   /* ---------- Phần tiến độ được đồng bộ ---------- */
-  const F = { en: { xp: 'sum', stars: 'max', wr: 'text', last: 'one', hist: 'max' }, zh: { xp: 'sum', stars: 'max', sets: 'max', best: 'max', box: 'set', last: 'one', py: 'one', vi: 'one', hist: 'max' } };
-  const blank = a => ({ en: { xp: 0, stars: {}, wr: {}, last: '', hist: {} }, zh: { xp: 0, stars: {}, sets: {}, best: {}, box: {}, last: '', py: true, vi: true, hist: {} } })[a];
+  const F = { en: { xp: 'sum', stars: 'max', best: 'max', wr: 'text', last: 'one', hist: 'max' }, zh: { xp: 'sum', stars: 'max', sets: 'max', best: 'max', box: 'set', last: 'one', py: 'one', vi: 'one', hist: 'max' } };
+  const blank = a => ({ en: { xp: 0, stars: {}, best: {}, wr: {}, last: '', hist: {} }, zh: { xp: 0, stars: {}, sets: {}, best: {}, box: {}, last: '', py: true, vi: true, hist: {} } })[a];
   const raw = DB.save, rawSet = DB.set;
   const read = a => { const s = a === APP ? DB.s : O(get(STORE[a])), o = blank(a); for (const k in o) if (k !== 'hist' && s[k] !== undefined) o[k] = s[k]; o.hist = O(O(get(KH))[a]); return cp(o); };
   const write = (a, d) => {
@@ -100,7 +100,7 @@ const Acc = (() => {
   function note() {
     const d = DB.s.xp - xp0; xp0 = DB.s.xp; if (!(d > 0)) return;
     const p = location.hash.replace(/^#\/?/, '').split('/'), title = (document.title.includes(' | ') ? document.title.split(' | ')[0] : '').slice(0, 80);
-    let part = ''; try { part = APP === 'en' ? (p[0] === 'bai' ? partName(p[2] || 'v') : 'Bài thầy cô giao') : p[2] === 'bai' ? (TABS.find(t => t[0] === (p[4] || 'tu')) || [])[1] || '' : ''; } catch { }
+    let part = ''; try { part = APP === 'en' ? (p[0] === 'bai' ? partName(p[2] || 'v') : { de: 'Đề luyện', np: 'Ngữ pháp' }[p[0]] || 'Bài thầy cô giao') : p[2] === 'bai' ? (TABS.find(t => t[0] === (p[4] || 'tu')) || [])[1] || '' : ''; } catch { }
     const link = p[0] === 'giao' ? '' : location.hash.slice(0, 60), all = O(get(KH)), h = O(all[APP]), k = Object.keys(h).sort((x, y) => y - x)[0];
     if (k && Date.now() - k < 18e5 && h[k][2] === part && h[k][3] === link && h[k][1] === title) h[k][0] += d; else h[Date.now()] = [d, title, part, link];
     const ks = Object.keys(h).sort((x, y) => x - y); while (ks.length > HMAX) delete h[ks.shift()]; put(KH, { ...all, [APP]: h });
