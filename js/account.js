@@ -50,6 +50,8 @@ const Acc = (() => {
     if (!r.ok) throw new E(d?.error_code || (typeof d?.error === 'string' ? d.error : '') || d?.code || 'server', r.status); return d;
   }
   const fn = (action, o, token) => req('/functions/v1/tai-khoan', { method: 'POST', body: { action, ...o }, token });
+  /* Hàm trên máy chủ (may-chu/lop-hoc.sql) báo lỗi bằng {error} */
+  const rpc = async (n, b) => { const r = await api('/rest/v1/rpc/' + n, { method: 'POST', body: b || {} }); if (r?.error) throw new E(r.error, 400); return r; };
   const lock = (n, f) => navigator.locks ? navigator.locks.request('ng-' + n, f) : f();
   const keep = (t, more = {}) => ({ uid: t.user.id, at: t.access_token, rt: t.refresh_token, exp: Date.now() + (t.expires_in || 3600) * 1000, ...more });
   const token = force => lock('token', async () => {
@@ -139,7 +141,7 @@ const Acc = (() => {
     const s = user(); btn.classList.toggle('in', !!s); if (!s) { btn.innerHTML = pic + '<span>Đăng nhập</span>'; btn.setAttribute('aria-label', 'Đăng nhập'); return; }
     const k = s.dead ? 'login' : state; btn.innerHTML = `<b>${esc(ini(s))}</b><i class="${k}"></i><span>${esc(s.name || s.u)}</span>`; btn.setAttribute('aria-label', `Tài khoản ${s.name || s.u}. ${ST[k]}`); btn.title = ST[k]; const x = $('.accst'); if (x) { x.textContent = ST[k]; x.className = 'accst ' + k; }
   }
-  const MSG = { net: 'Không kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.', invalid_credentials: 'Tên đăng nhập hoặc mật khẩu chưa đúng.', taken: 'Tên đăng nhập này đã có người dùng. Bạn thử thêm số phía sau.', username: 'Tên đăng nhập gồm 3 đến 24 chữ không dấu hoặc số, viết liền.', password: 'Mật khẩu cần từ 6 ký tự.', code: 'Tên đăng nhập hoặc mã khôi phục chưa đúng.', wrongpass: 'Mật khẩu chưa đúng.', slow: 'Bạn thử quá nhiều lần. Hãy đợi một lúc rồi thử lại.', login: 'Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại nhé.' };
+  const MSG = { net: 'Không kết nối được. Bạn kiểm tra mạng rồi thử lại nhé.', invalid_credentials: 'Tên đăng nhập hoặc mật khẩu chưa đúng.', taken: 'Tên đăng nhập này đã có người dùng. Bạn thử thêm số phía sau.', username: 'Tên đăng nhập gồm 3 đến 24 chữ không dấu hoặc số, viết liền.', password: 'Mật khẩu cần từ 6 ký tự.', code: 'Tên đăng nhập hoặc mã khôi phục chưa đúng.', wrongpass: 'Mật khẩu chưa đúng.', slow: 'Bạn thử quá nhiều lần. Hãy đợi một lúc rồi thử lại.', login: 'Phiên đăng nhập đã hết hạn. Bạn đăng nhập lại nhé.', ccode: 'Không có lớp nào dùng mã này. Bạn hỏi lại thầy cô nhé.', own: 'Đây là lớp do chính bạn tạo.', full: 'Lớp đã đủ 120 người.', many: 'Tài khoản này đã có quá nhiều lớp.', tcode: 'Mã mời chưa đúng, đã dùng hoặc đã hết hạn.', cname: 'Bạn nhập tên lớp nhé.', denied: 'Tài khoản này không có quyền làm việc đó.' };
   const say = e => { if (!(e instanceof E)) console.error(e); return MSG[e.code] || (e.status === 429 ? MSG.slow : 'Máy chủ đang bận. Bạn thử lại sau ít phút nhé.'); };
   const fu = (v = '') => `<label class="f">Tên đăng nhập<input type="text" name="u" value="${esc(v)}" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="24" required></label>`;
   const fp = (l, ac, n = 'p') => `<label class="f">${l}<span class="pw"><input type="password" name="${n}" autocomplete="${ac}" maxlength="64" required><button type="button" data-eye>Hiện</button></span></label>`;
@@ -185,8 +187,22 @@ const Acc = (() => {
       <div class="pcs">${card('en', 'Tiếng Anh', 'Unit')}${card('zh', 'Tiếng Trung', 'bài')}</div>
       <section><h4>14 ngày gần đây${run > 1 ? `, học ${run} ngày liền` : ''}</h4><div class="days" role="img" aria-label="${H.length ? D.filter(x => x.v).map(x => `Ngày ${x.w}: ${x.v} điểm`).join('. ') || 'Chưa học ngày nào' : 'Chưa học ngày nào'}">${D.map(x => `<span title="Ngày ${x.w}: ${x.v} điểm"><i style="height:${x.v ? Math.max(8, x.v / mx * 100) : 0}%"></i><small>${x.n}</small></span>`).join('')}</div></section>
       <section><h4>Bài vừa học</h4>${H.length ? `<ul class="acch">${H.slice(0, 12).map(h => { const L = href(h), x = new Date(h.t), n = esc(h.x[1] || (h.a === 'en' ? 'Tiếng Anh' : 'Tiếng Trung')); return `<li><div>${L ? `<a href="${esc(L)}">${n}</a>` : `<b>${n}</b>`}<small>${h.x[2] ? esc(h.x[2]) + ', ' : ''}${x.getDate()}/${x.getMonth() + 1} lúc ${x.getHours()}:${String(x.getMinutes()).padStart(2, '0')}</small></div><strong>+${+h.x[0] || 0}</strong></li>`; }).join('')}</ul>` : '<p>Làm xong một bài tập, bài đó sẽ hiện ở đây.</p>'}</section>
+      <section><h4>Lớp của bạn</h4><div class="acclb"><p class="muted">Đang tải...</p></div></section>
       <div class="row"><button class="btn" data-out>Đăng xuất</button><button class="btn b2" data-set>Cài đặt tài khoản</button></div>`);
-    d.classList.add('accd'); paintBtn(); sync(true); $('[data-out]', d).onclick = e => { e.target.disabled = true; e.target.textContent = 'Đang lưu'; leave(); }; $('[data-set]', d).onclick = settings; $$('.acch a', d).forEach(a => a.addEventListener('click', () => d.close()));
+    d.classList.add('accd'); paintBtn(); sync(true); classes(d); $('[data-out]', d).onclick = e => { e.target.disabled = true; e.target.textContent = 'Đang lưu'; leave(); }; $('[data-set]', d).onclick = settings; $$('.acch a', d).forEach(a => a.addEventListener('click', () => d.close()));
+  }
+  /* ---------- Vào lớp của giáo viên ---------- */
+  const askLop = () => new URLSearchParams(location.search).get('lop'), dropLop = () => { const u = new URL(location.href); u.searchParams.delete('lop'); history.replaceState(history.state, '', u); };
+  async function classes(d) {
+    const box = $('.acclb', d); let L, T; try { [L, T] = await Promise.all([rpc('my_classes'), rpc('teacher_me')]); } catch (e) { box.innerHTML = `<p class="muted">${esc(say(e))}</p>`; return; }
+    const gv = `${APP === 'zh' ? '../index.html' : ''}#/gv/tien-do`;
+    box.innerHTML = `${L.length ? `<ul class="accl">${L.map(c => `<li><div><b>${esc(c.name)}</b><small>Giáo viên: ${esc(c.teacher)}</small></div><button type="button" data-l="${esc(c.id)}">Rời lớp</button></li>`).join('')}</ul>` : ''}<div class="row"><button type="button" class="btn b2 sm" data-j>Vào lớp bằng mã</button>${T.teacher ? `<a class="btn b2 sm" href="${gv}">Xem tiến độ lớp tôi dạy</a>` : ''}</div>`;
+    $('[data-j]', box).onclick = () => join(); $('a', box)?.addEventListener('click', () => d.close());
+    $$('[data-l]', box).forEach(b => b.onclick = async () => { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Bấm lần nữa để rời'; return; } b.disabled = true; try { await rpc('class_leave', { cid: b.dataset.l }); toast('Đã rời lớp'); classes(d); } catch (e) { b.disabled = false; toast(say(e)); } });
+  }
+  function join(code = '') {
+    $('dialog.accd')?.close(); const s = user(), d = modal(`${closeB}<h3>Vào lớp</h3><p>Bạn đang dùng tài khoản <strong>${esc(s.name || s.u)}</strong>.</p><form><label class="f">Mã lớp<input type="text" name="k" value="${esc(code.slice(0, 12))}" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="XXXX-XXXX" required></label><p>Giáo viên của lớp sẽ xem được tên, tên đăng nhập, điểm, sao và lịch sử học của bạn. Bài viết của bạn không hiện cho giáo viên. Bạn có thể rời lớp bất cứ lúc nào.</p><p class="er" role="alert"></p><button class="btn big">Đồng ý vào lớp</button></form>`);
+    d.classList.add('accd'); d.addEventListener('close', () => { if (askLop()) dropLop(); }); form(d, async o => { const r = await rpc('class_join', { code: o.k }); sync(true); d.close(); toast(`Đã vào lớp ${r.name}`); });
   }
   function settings() {
     const s = user(); $('dialog.accd')?.close(); const d = modal(`${closeB}<h3>Cài đặt tài khoản</h3><form><label class="f">Tên gọi<input type="text" name="n" maxlength="40" value="${esc(s.name)}" required></label><label class="f">Lớp<input type="text" name="c" maxlength="20" value="${esc(s.cls)}"></label><p class="er" role="alert"></p><button class="btn">Lưu</button></form><p class="alt"><button type="button" data-k="pw">Đổi mật khẩu</button><button type="button" data-k="code">Lấy mã khôi phục mới</button><button type="button" data-k="del">Xoá tài khoản</button></p>`); d.classList.add('accd');
@@ -206,5 +222,7 @@ const Acc = (() => {
   addEventListener('storage', e => { if (e.key !== KS) return; const a = O(JSON.parse(e.oldValue || 'null')).uid, b = O(JSON.parse(e.newValue || 'null')).uid; if (a !== b) location.reload(); });
   addEventListener('online', () => sync(true)); document.addEventListener('visibilitychange', () => { if (document.hidden) { if (state === 'wait') sync(); } else if (Date.now() - (get('namgiang.tk.luc') || 0) > 6e4) sync(true); });
   paintBtn(); try { if (sessionStorage.ngMsg) { toast(sessionStorage.ngMsg); delete sessionStorage.ngMsg; } } catch { } if (user()) sync(true);
-  return { panel, sync, merge, user, get state() { return state; } };
+  /* Liên kết vào lớp: ?lop=MÃ. Chưa đăng nhập thì mời đăng nhập trước, trang tải lại rồi hỏi vào lớp */
+  if (askLop()) { const f = n => { if (n && !$('#app')?.children.length) return setTimeout(f, 200, n - 1); if (user() && !user().dead) join(askLop()); else { login(user() ? 'in' : 'up'); toast('Bạn tạo tài khoản hoặc đăng nhập để vào lớp nhé.'); } }; setTimeout(f, 300, 60); }
+  return { panel, sync, merge, user, login, rpc, say, get state() { return state; } };
 })();

@@ -34,3 +34,11 @@ Dùng chung cho hai trang, chạy trên Supabase (dự án `nam-giang-english`).
 - Không đồng bộ: sổ điểm, danh sách lớp, bài giáo viên tự sửa.
 - `may-chu/csdl.sql`: bảng và quyền (mỗi người chỉ đọc, sửa được dòng của mình). `may-chu/tai-khoan/index.ts`: hàm tạo tài khoản, đặt lại mật khẩu bằng mã khôi phục, xoá tài khoản.
 - Khoá trong `js/account.js` là khoá công khai. Không bao giờ đưa khoá `service_role` hay `sb_secret_` vào kho này.
+
+## Lớp học và trang giáo viên xem tiến độ
+Trang ở **Giáo viên > Tiến độ lớp** (`#/gv/tien-do`, tệp `js/lop.js`). Xem được cả tiếng Anh và tiếng Trung.
+- Giáo viên tạo tài khoản như bình thường, rồi nhập mã mời một lần để mở quyền. Tài khoản quản trị tạo được mã mời cho giáo viên khác ngay trên trang.
+- Giáo viên tạo lớp, gửi liên kết `?lop=MÃ`. Học sinh đăng nhập, đồng ý thì vào lớp, và tự rời lớp được trong hộp tài khoản (`js/account.js`).
+- `may-chu/lop-hoc.sql`: bảng `teachers`, `teacher_codes`, `classes`, `members` và các hàm. Không ai đọc thẳng được các bảng này; mỗi hàm tự kiểm tra người gọi. Giáo viên chỉ xem được học sinh đang ở trong lớp mình tạo, và không nhận được bài viết của học sinh.
+- Điểm do trình duyệt của học sinh gửi lên, dùng để theo dõi việc học, không nên dùng làm điểm thi. Khi hiển thị phải coi dữ liệu này là chưa tin được: chữ qua `esc`, số qua `N`.
+- Cấp mã mời quản trị từ SQL: `insert into public.teacher_codes (hash, admin, expires_at) values (private.hash_code('MÃ 16 KÝ TỰ IN HOA'), true, now() + interval '14 days')`. Không ghi mã thật vào kho này.

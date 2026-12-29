@@ -16,3 +16,6 @@
 .pcs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pc{display:grid;gap:2px;padding:14px 16px;border-radius:20px 20px 20px 5px;background:#e2f2fc;font-size:15px}.pc:last-child{background:#fdebdc}.pc b{font:800 18px/1.2 var(--disp)}.pc span:nth-child(2) strong{font:800 26px/1.2 var(--disp)}
 .accd section h4{margin-bottom:10px}.days{display:grid;grid-template-columns:repeat(14,1fr);gap:5px}.days span{display:grid;grid-template-rows:64px auto;justify-items:center;align-items:end}.days i{width:100%;max-width:22px;border-radius:6px 6px 2px 2px;background:var(--orange)}.days small{width:100%;border-top:2px solid var(--line);text-align:center;font-size:12px;color:#48616d}
 .acch{list-style:none;margin:0;padding:0}.acch li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid var(--line)}.acch small{display:block;color:#48616d}.acch a{font-weight:600}
+
+/* Lớp học trong hộp tài khoản */
+.accl{list-style:none;margin:0 0 10px;padding:0}.accl li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.accl small{display:block;color:#48616d}.accl button{border:0;background:none;min-height:44px;color:#0b5f8f;font-weight:600;text-decoration:underline;text-underline-offset:3px}
