@@ -10,7 +10,9 @@ const Q = {
   order: (e, n) => ({ k: 'order', q: 'Sắp xếp thành câu đúng', vi: e.vi, t: e.t.filter(x => HAN.test(x)).map(x => ZH.gl(n, x)), end: e.t.filter(x => !HAN.test(x)).pop() || '' }),
   lineHear: (e, all) => ({ k: 'mc', q: 'Nghe câu và chọn nghĩa đúng', a: Q.opt(e.vi, all.map(x => x.vi)), x: `${plainT(e.t)}`, hear: plainT(e.t), hint: plainT(e.t) }),
   cloze(e, n, P) { const c = e.t.map((t, i) => ({ g: ZH.gl(n, t), i })).filter(y => HAN.test(y.g.h) && P.some(z => z.h === y.g.h)); if (!c.length) return null; const y = pick(c, 1)[0]; return { k: 'mc', q: e.t.map((t, i) => i === y.i ? '＿＿' : t.split('|')[0]).join(''), a: Q.opt(y.g.h, P.map(z => z.h)), x: `${plainT(e.t)} ${e.vi}`, zh: 1, big2: e.vi, w: y.g }; },
-  lines: L => [...L.d, ...L.g.flatMap(g => g.e)],
+  fix(f) { const [w, r, x, c] = cutFix(f); return { k: 'mc', q: 'Câu nào viết đúng?', big2: c ? 'Tình huống: ' + c : '', a: [r, w], x, zh: 1 }; },
+  trans(e, all) { const t = plainT(e.t), len = x => Math.abs(plainT(x.t).length - t.length); return { k: 'mc', q: `Chọn câu tiếng Trung đúng nghĩa: “${e.vi}”`, a: [t, ...pick(uniq(all.filter(x => x.vi !== e.vi && plainT(x.t) !== t).sort((a, b) => len(a) - len(b)).slice(0, 6).map(x => plainT(x.t))), 3)], x: '', zh: 1, say: t }; },
+  lines: L => [...L.d, ...L.g.flatMap(g => g.e), ...(L.e || []), ...(L.d2 || [])],
   short: (L, a = 3, b = 9) => Q.lines(L).filter(e => { const t = e.t.filter(x => HAN.test(x)); const inner = e.t.slice(0, -1).some(x => /[。？！：；]/.test(x)); return t.length >= a && t.length <= b && !inner; })
 };
 

@@ -1,7 +1,9 @@
 """Ghép nguon/*.txt thành data/*.js.  Chạy: python3 nguon/build.py [--loi]
 Cú pháp hskN.txt: @ tên Hán | tên Việt; O mục tiêu; V từ khoá; D người: câu = dịch; T tiêu đề bài đọc;
 G ngữ pháp (= công thức, - ghi chú, > ví dụ = dịch); Q câu hỏi / đúng / sai... | giải thích; R câu hỏi đọc hiểu;
-W đề viết; N ghi chú; X từ|pinyin|nghĩa (từ ngoài danh sách). Cách các từ bằng dấu cách; đổi âm đọc: 还{huán}."""
+W đề viết; N ghi chú;
+Phần mở rộng them/mN.txt: @ số bài; E câu ví dụ cho từ mới; B tên bài hai (các dòng D sau B thuộc bài hai); S câu hỏi bài hai;
+H n thêm ghi chú và ví dụ vào điểm ngữ pháp thứ n; F câu sai / câu đúng | giải thích; P mẫu câu; C tên: chuyện văn hoá; M bài viết mẫu; X từ|pinyin|nghĩa (từ ngoài danh sách). Cách các từ bằng dấu cách; đổi âm đọc: 还{huán}."""
 import re, json, sys, os
 from unicodedata import normalize as U
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, '..', 'data')
@@ -26,11 +28,13 @@ for l in range(1, 8):
 err = []; chars = set(); XL = {}; XA = {}
 for l in ['chung', *range(1, 8)]:  # từ ngoài danh sách
     XL[l] = {}
-    for r in U('NFC', open(f'{H}/' + ('chung.txt' if l == 'chung' else f'hsk{l}.txt'), encoding='utf8').read()).split('\n'):
+    fs = [f'{H}/chung.txt'] if l == 'chung' else [f for f in (f'{H}/them/m{l}.txt', f'{H}/hsk{l}.txt') if os.path.exists(f)]
+    for r in U('NFC', '\n'.join(open(f, encoding='utf8').read() for f in fs)).split('\n'):
         if r.startswith('X '):
             h, p, m = r[2:].split('|'); XL[l][h] = [syl(flat(h, p)), m]; XA.setdefault(h, XL[l][h])
 def build(l):
-    txt = U('NFC', open(f'{H}/hsk{l}.txt', encoding='utf8').read()); L = []; gl = {}
+    txt = U('NFC', open(f'{H}/hsk{l}.txt', encoding='utf8').read()); L = []; gl = {}; mp = f'{H}/them/m{l}.txt'
+    ext = U('NFC', open(mp, encoding='utf8').read()) if os.path.exists(mp) else ''
     X = XL[l]
     def look(h):
         if h in X:  # nghĩa soạn cho bài này; mượn Hán Việt và cấp từ danh sách
@@ -70,10 +74,11 @@ def build(l):
         if len(p) != 5 or len(set(p[1:])) != 4: err.append(f'HSK{l} câu hỏi sai dạng: {s[:50]}')
         chars.update(re.findall(f'[{HAN}]', s)); return {'q': p[0], 'a': p[1:], 'x': x.strip()}
     c = None
-    for r in txt.split('\n'):
+    for r in txt.split('\n') + ext.split('\n'):
         if not r.strip(): continue
         k, s = r[0], r[2:].strip()
-        if k == '@':
+        if k == '@' and s.isdigit(): c = L[int(s) - 1]; c.update({'e': [], 'd2': [], 's': [], 'f': [], 'p': [], 'm': []}); two = False
+        elif k == '@':
             z, v = [y.strip() for y in s.split(' | ')]; c = {'z': z, 't': v, 'o': [], 'v': [], 'd': [], 'g': [], 'q': [], 'r': [], 'w': ''}; L.append(c)
         elif k == 'O': c['o'] = [y.strip() for y in s.split(';')]
         elif k == 'V':
@@ -84,12 +89,21 @@ def build(l):
                 gl[h] = g; chars.update(h); c['v'].append(h)
         elif k == 'T': a, b = pair(s, c); c['tt'] = {'t': a, 'vi': b}
         elif k == 'D':
-            m = re.match(rf'^([{HAN}]+): (.*)$', s); a, b = pair(m[2] if m else s, c); c['d'].append({'s': m[1] if m else '', 't': a, 'vi': b})
-        elif k == 'G': c['g'].append({'t': s, 'f': [], 'n': [], 'e': []})
-        elif k == '=': c['g'][-1]['f'].append(s)
-        elif k == '-': c['g'][-1]['n'].append(s)
-        elif k == '>': a, b = pair(s, c); c['g'][-1]['e'].append({'t': a, 'vi': b})
+            m = re.match(rf'^([{HAN}]+): (.*)$', s); a, b = pair(m[2] if m else s, c); c['d2' if 'b' in c else 'd'].append({'s': m[1] if m else '', 't': a, 'vi': b})
+        elif k == 'G': gp = {'t': s, 'f': [], 'n': [], 'e': []}; c['g'].append(gp)
+        elif k == '=': gp['f'].append(s)
+        elif k == '-': gp['n'].append(s)
+        elif k == '>': a, b = pair(s, c); gp['e'].append({'t': a, 'vi': b})
         elif k in 'QR': c[k.lower()].append(q(s))
+        elif k == 'B': a, b = pair(s, c); c['b'] = {'t': a, 'vi': b}
+        elif k in 'EPM': a, b = pair(s, c); c[k.lower()].append({'t': a, 'vi': b})
+        elif k == 'S': c['s'].append(q(s))
+        elif k == 'H': gp = c['g'][int(s) - 1]
+        elif k == 'F':
+            a, _, x = s.partition(' | '); a = [y.strip() for y in a.split(' / ')]
+            if len(a) != 2 or not x: err.append(f'HSK{l} câu sửa lỗi sai dạng: {s[:50]}')
+            chars.update(re.findall(f'[{HAN}]', s)); c['f'].append([*a, x.strip()])
+        elif k == 'C': c['c'] = [y.strip() for y in s.split(': ', 1)]
         elif k == 'W': c['w'] = s
         elif k == 'N': c['n'] = s
         elif k != 'X': err.append('dòng lạ: ' + r[:40])
@@ -97,7 +111,24 @@ def build(l):
         for t in [y for d in c['d'] for y in d['t']] + [y for g in c['g'] for e in g['e'] for y in e['t']]:
             h = t.split('|')[0]
             if len(c['v']) < 26 and h in gl and h not in c['v'] and D.get(h) and gl[h][3] == l and D[h][0][3] == l: c['v'].append(h)
+        if 'e' not in c: continue
+        has = lambda e, h: any(h == x.split('|')[0] or (len(h) == 1 or len(x) > len(h)) and h in x for x in e['t']) or h in ''.join(x.split('|')[0] for x in e['t'])
+        left = list(range(len(c['e']))); c['ex'] = {}; rest = [e for k in ('d', 'd2', 'g', 'p') for z in c[k] for e in (z['e'] if k == 'g' else [z])]
+        vs = [v.split('|')[0] for v in c['v']]
+        for h in sorted(vs, key=lambda h: sum(has(e, h) for e in c['e'])):  # ưu tiên mỗi câu cho một từ
+            i = next((i for i in left if has(c['e'][i], h)), next((i for i, e in enumerate(c['e']) if has(e, h)), None))
+            if i in left: left.remove(i)
+            xs = ([c['e'][i]] if i is not None else []); xs += [e for e in rest if has(e, h) and e not in xs][:2 - len(xs)]
+            c['ex'][h] = [{'t': e['t'], 'vi': e['vi']} for e in xs]
+            if not xs: err.append(f'HSK{l} {c["z"]}: "{h}" chưa có câu ví dụ')
+        c['rel'] = {}
+        for h in vs:  # từ khác có chung chữ, để học theo họ từ
+            o = [w for w in ALL if w != h and 1 < len(w) < 4 and w not in vs and D[w][0][3] <= l + 1 and any(ch in w for ch in h if ch not in '的了一不子儿们个这那')]
+            o = sorted(o, key=lambda w: (abs(D[w][0][3] - l), len(w)))[:3]
+            if o: c['rel'][h] = o
+            for w in o: gl.setdefault(w, D[w][0]); chars.update(w)
     return L, gl
+ALL = list(D)
 os.makedirs(OUT, exist_ok=True); J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 sm = {}
 for l in range(1, 8):
@@ -108,3 +139,14 @@ for l in range(1, 8):
 open(f'{OUT}/muc-luc.js', 'w', encoding='utf8').write(f'ZH.index={J(sm)};\n')
 open('/tmp/chars.txt', 'w').write(''.join(sorted(c for c in chars if re.match(f'[{HAN}]', c))))
 print({l: (s['n'], s['w'], s['c']) for l, s in sm.items()}, len(chars)); print(len(err), '; '.join(dict.fromkeys(err)))
+if '--am' in sys.argv:  # liệt kê từ nhiều âm đọc trong phần mở rộng để soát
+    for l in range(1, 8):
+        f = f'{H}/them/m{l}.txt'
+        for r in (open(f, encoding='utf8') if os.path.exists(f) else ()):
+            if r[0] in 'EBDHPM>' and (p := [t for t in r[2:].rsplit(' = ', 1)[0].split() if len({x[0] for x in D.get(re.sub(f'[^{HAN}]', '', t), [])}) > 1 and '{' not in t]): print(l, [(t, D[re.sub(f'[^{HAN}]', '', t)][0][0]) for t in p], r.strip()[:70])
+        seen = {}
+        for r in (open(f, encoding='utf8') if os.path.exists(f) else ()):  # X đè âm đọc của từ nhiều âm
+            if r[0] == 'X':
+                h, p, _ = r[2:].split('|'); p = syl(flat(h, p)); ps = {x[0] for x in D.get(h, [])}
+                if seen.get(h, p) != p or (len(ps) > 1 and p != D[h][0][0]) or (ps and p.lower() not in {x.lower() for x in ps}): print('  X', l, h, p, seen.get(h, ''), ps)
+                seen[h] = p

@@ -1,0 +1,558 @@
+@ 1
+E 全球化 让 世界 变成 了 一 个 "村庄"。 = Toàn cầu hoá biến thế giới thành một "ngôi làng".
+E 这 无疑 是 一 个 正确 的 决定。 = Đây chắc chắn là quyết định đúng.
+E 我们 不能 过度 依赖 进口。 = Ta không thể quá phụ thuộc nhập khẩu.
+E 网购 对 实体 商店 造成 了 巨大 冲击。 = Mua hàng trên mạng gây chấn động lớn cho cửa hàng truyền thống.
+E 供应链 一旦 中断，工厂 就 得{děi} 停产。 = Chuỗi cung ứng một khi đứt gãy, nhà máy phải ngừng sản xuất.
+E 这 家 公司 坚持 使用 本土 原料。 = Công ty này kiên trì dùng nguyên liệu trong nước.
+E 两 国 决定 逐步 取消 贸易 壁垒。 = Hai nước quyết định từng bước gỡ bỏ rào cản thương mại.
+E 政府 倡导 绿色 出行。 = Chính phủ kêu gọi đi lại xanh.
+E 双方 在 会谈 中 达成 了 共识。 = Hai bên đạt đồng thuận trong cuộc hội đàm.
+E 收入 分配 失衡 会 引发 社会 矛盾。 = Phân phối thu nhập mất cân bằng sẽ gây mâu thuẫn xã hội.
+E 热带 雨林 的 生态 十分 脆弱。 = Hệ sinh thái rừng mưa nhiệt đới rất mong manh.
+E 危机 往往 也 是 转型 的 契机。 = Khủng hoảng thường cũng là cơ hội chuyển mình.
+E 这 种 制度 的 弊端 日益 明显。 = Mặt hại của chế độ này ngày càng rõ.
+E 科技 应当 为 人类 谋 福祉。 = Khoa học công nghệ phải mưu cầu phúc lợi cho nhân loại.
+B 一 杯 咖啡 的 旅程 = Hành trình của một cốc cà phê
+D 清晨，上海 的 一位 白领 花 三十五 元 买 了 一 杯 咖啡。 = Sáng sớm, một nhân viên văn phòng ở Thượng Hải bỏ 35 tệ mua một cốc cà phê.
+D 她 或许 不 知道，这 杯 咖啡 的 豆子 来自 越南 西原 的 一 座 小 农场。 = Có lẽ cô không biết hạt của cốc cà phê này đến từ một nông trại nhỏ ở Tây Nguyên, Việt Nam.
+D 豆子 被 采摘、晾晒 之后，经 胡志明市 的 港口 运往 海外，在 工厂 里 烘焙、包装，最终 才 来到 她 的 手中。 = Hạt được hái, phơi khô, qua cảng Thành phố Hồ Chí Minh chở ra nước ngoài, rang và đóng gói trong nhà máy, cuối cùng mới đến tay cô.
+D 在 这 条 漫长 的 供应链 上，每 一 个 环节 都 有人 获益，然而 种植者 得到 的 往往 最 少。 = Trên chuỗi cung ứng dài này, khâu nào cũng có người hưởng lợi, nhưng người trồng thường nhận ít nhất.
+D 国际 市场 的 价格 一旦 下跌，首当其冲 的 便 是 农民。 = Giá thị trường quốc tế một khi giảm, người chịu trận đầu tiên là nông dân.
+D 有鉴于此，一些 农户 开始 创立 自己 的 品牌，直接 向 消费者 销售，而非 仅仅 出售 原料。 = Vì vậy, một số nông hộ bắt đầu lập thương hiệu riêng, bán thẳng cho người tiêu dùng thay vì chỉ bán nguyên liệu.
+D 全球化 把 陌生 的 人 连 在 一起；如何 令 这 种 联系 更加 公平，则 是 我们 共同 的 课题。 = Toàn cầu hoá nối những người xa lạ lại với nhau; làm sao cho mối liên hệ ấy công bằng hơn là bài toán chung của chúng ta.
+S 在咖啡的供应链上，谁得到的最少？ / 种植者 / 工厂 / 商店 / 消费者 | 种植者得到的往往最少.
+S 国际价格下跌时，最先受影响的是谁？ / 农民 / 白领 / 港口 / 品牌公司 | 首当其冲的便是农民.
+S 有些农户怎样改变自己的处境？ / 创立自己的品牌 / 不再种咖啡 / 搬到城市 / 提高原料价格 | 开始创立自己的品牌，直接向消费者销售.
+H 1
+- Mở bài nghị luận nên có ba bước: nêu hiện tượng, nêu hai luồng ý kiến, nêu lập trường. Cụm hay dùng: 众所周知, 随着…, 不可否认, 笔者认为.
+> 不可否认，网络 给 人们 带来 了 极 大 的 便利。 = Không thể phủ nhận mạng đem lại tiện lợi rất lớn cho mọi người.
+H 2
+- 有鉴于此 luôn đứng đầu câu và trỏ lại toàn bộ nội dung trước đó. 鉴于 thì phải có tân ngữ đi kèm.
+> 水 资源 日益 紧张。有鉴于此，政府 出台 了 新 的 节水 政策。 = Nguồn nước ngày càng căng thẳng. Trước tình hình đó, chính phủ ban hành chính sách tiết kiệm nước mới.
+H 3
+> 我们 需要 的 是 合作，而非 对抗。 = Điều ta cần là hợp tác, không phải đối đầu.
+H 4
+- 令 / 使 không dùng cho mệnh lệnh cụ thể. Sai ai làm việc gì dùng 让 / 叫. 令人 + động từ tâm lý là cụm rất hay gặp: 令人 感动, 令人 担忧.
+> 他 的 成就 令人 敬佩。 = Thành tựu của ông khiến người ta kính phục.
+G 一旦 … 便 …, 往往 và 日益 trong văn nghị luận
+= 往往: quy luật rút ra từ nhiều lần
+= 日益 + tính từ hai âm tiết: ngày càng
+- 往往 không dùng cho tương lai hay ý muốn chủ quan. 日益 chỉ đi với từ hai âm tiết: 日益 严重, 日益 增长.
+> 成功 往往 属于 有 准备 的 人。 = Thành công thường thuộc về người có chuẩn bị.
+> 环境 问题 日益 严重。 = Vấn đề môi trường ngày càng nghiêm trọng.
+F 天气日益冷。 / 天气日益寒冷。 | 日益 đi với từ hai âm tiết.
+F 我以后往往去你家。 / 我以后常常去你家。 | 往往 không dùng cho tương lai.
+F 他使我去买菜。 / 他让我去买菜。 | Sai bảo cụ thể dùng 让, không dùng 使.
+F 这无疑是可能错的。 / 这无疑是错的。 | 无疑 (chắc chắn) mâu thuẫn với 可能.
+P 众所周知。 = Ai cũng biết.
+P 凡事 有 利 必 有 弊。 = Việc gì có lợi ắt có hại.
+P 牵一发而动全身。 = Rứt dây động rừng.
+P 求同存异。 = Tìm điểm chung, gác bất đồng.
+P 从 长远 的 角度 来看。 = Nhìn từ góc độ lâu dài.
+C Từ nóng thời sự: 双刃剑 (con dao hai lưỡi) là hình ảnh gần như bắt buộc trong bài nghị luận về toàn cầu hoá, internet hay AI. Trong bài thi HSK 7-9, giám khảo chuộng luận điểm cân bằng, dẫn chứng cụ thể và từ nối chuẩn hơn là từ hiếm. Việt Nam là nước xuất khẩu cà phê đứng thứ hai thế giới, chỉ sau Brazil.
+M 十 年 前，我 的 家乡 还 是 一 个 安静 的 渔村。 = Mười năm trước quê em còn là một làng chài yên tĩnh.
+M 如今，外资 工厂 沿着 公路 一 座 座 建 起来，年轻人 不必 再 背井离乡 去 大 城市 打工。 = Nay các nhà máy vốn nước ngoài lần lượt mọc dọc quốc lộ, người trẻ không còn phải rời quê lên thành phố làm thuê.
+M 这 无疑 是 全球化 带来 的 好处。 = Đây chắc chắn là lợi ích mà toàn cầu hoá mang lại.
+M 然而，订单 一旦 减少，工厂 便 会 裁员，许多 家庭 的 收入 随之 失去 保障。 = Nhưng đơn hàng một khi giảm, nhà máy sẽ cắt giảm người, thu nhập của nhiều gia đình theo đó mất chỗ dựa.
+M 与此同时，会 织网 的 老人 越来越 少，传统 手艺 面临 失传 的 危险。 = Đồng thời, người già biết đan lưới ngày càng ít, nghề truyền thống đứng trước nguy cơ thất truyền.
+M 有鉴于此，我 认为 家乡 应当 主动 选择，而非 被动 接受。 = Vì vậy em cho rằng quê hương nên chủ động lựa chọn thay vì bị động đón nhận.
+M 比如，把 传统 手艺 与 旅游 结合 起来，让 外来 的 机遇 真正 为{wéi} 本地人 所用。 = Ví dụ kết hợp nghề truyền thống với du lịch, để cơ hội từ bên ngoài thật sự phục vụ người địa phương.
+M 开放 而 不 失 自我，或许 才 是 小 地方 面对 大 世界 的 最好 方式。 = Mở cửa mà không đánh mất mình, có lẽ mới là cách tốt nhất để một nơi nhỏ đối diện thế giới lớn.
+Q 随着人口增长，用水问题___突出。 / 日益 / 往往 / 而非 / 无疑 | Ngày càng: 日益.
+Q 真正的朋友___在困难时才看得出来。 / 往往 / 日益 / 以往 / 向往 | Quy luật: 往往.
+@ 2
+E 李白 是 唐朝 最 著名 的 诗人 之一。 = Lý Bạch là một trong những nhà thơ nổi tiếng nhất đời Đường.
+E 这 幅 画 的 意境 十分 深远。 = Ý cảnh của bức tranh rất sâu xa.
+E 每 逢 佳节，海外 的 游子 思乡 之 情 更 浓。 = Mỗi dịp lễ tết, nỗi nhớ quê của người xa xứ càng đậm.
+E 一 轮 明月 挂 在 天空。 = Một vầng trăng sáng treo trên trời.
+E 他 离开 故乡 已经 三十 年 了。 = Ông rời cố hương đã ba mươi năm.
+E 东方人 表达 感情 比较 含蓄。 = Người phương Đông bày tỏ tình cảm khá kín đáo.
+E 这 首 诗 读 起来 韵律 优美。 = Bài thơ này đọc lên vần điệu rất đẹp.
+E 这 个 传说 流传 了 上千 年。 = Truyền thuyết này lưu truyền hơn nghìn năm.
+E 他 的 名字 将 千古 流传。 = Tên ông sẽ lưu truyền muôn thuở.
+E 作者 用 短短 几 句 话 描绘 了 一 幅 雪景。 = Tác giả chỉ bằng vài câu ngắn đã vẽ nên cảnh tuyết.
+E 她 把 希望 寄托 在 孩子 身上。 = Cô ấy gửi gắm hi vọng vào con.
+E 诗 中 充满 了 爱国 情怀。 = Bài thơ chan chứa tình yêu nước.
+E 他 的 语言 凝练 有力。 = Ngôn ngữ của ông cô đọng, mạnh mẽ.
+E 老人 过{guò} 着 朴素 的 生活。 = Cụ sống cuộc đời giản dị.
+E 这 篇 文章 引起 了 读者 的 共鸣。 = Bài viết gợi được sự đồng cảm của độc giả.
+B 春天 早晨 的 诗 = Bài thơ buổi sáng mùa xuân
+D 孟浩然 的《春晓》只有 二十 个 字，却 是 中国 孩子 最早 会 背{bèi} 的 诗 之一： = "Xuân hiểu" của Mạnh Hạo Nhiên chỉ có hai mươi chữ, nhưng là một trong những bài thơ trẻ em Trung Quốc thuộc sớm nhất:
+D 春眠 不觉 晓，处处 闻 啼鸟。 = Giấc xuân ngủ chẳng hay trời sáng, khắp nơi nghe tiếng chim hót.
+D 夜来 风雨 声，花 落 知 多少。 = Đêm qua có tiếng gió mưa, hoa rụng biết bao nhiêu.
+D 诗人 没有 直接 描绘 春天 的 样子，而是 写 他 听到 的 声音：鸟 声、风 声、雨 声。 = Nhà thơ không tả thẳng dáng vẻ mùa xuân, mà viết những âm thanh mình nghe: tiếng chim, tiếng gió, tiếng mưa.
+D 读者 闭上 眼睛，便 仿佛 躺 在 诗人 的 床 上，刚刚 醒来。 = Người đọc nhắm mắt lại, như đang nằm trên giường nhà thơ, vừa mới tỉnh giấc.
+D 最后 一 句 语气 一 转{zhuǎn}，由 喜悦 变为 惋惜：昨夜 的 风雨，打落 了 多少 花 啊！ = Câu cuối giọng chuyển, từ vui sang tiếc: gió mưa đêm qua đã làm rụng bao nhiêu hoa!
+D 爱 春 而 惜 春，情感 含蓄 而 真挚。 = Yêu xuân mà tiếc xuân, tình cảm kín đáo mà chân thành.
+D 语言 朴素 到 极点，意境 却 令人 回味 无穷，这 正 是 唐诗 的 魅力 所在。 = Ngôn từ mộc mạc đến tận cùng, ý cảnh lại khiến người ta ngẫm mãi không hết, đó chính là sức hút của thơ Đường.
+S 诗人主要通过什么来写春天？ / 声音 / 颜色 / 味道 / 温度 | 写他听到的声音：鸟声、风声、雨声.
+S 最后一句表达了什么感情？ / 惋惜 / 愤怒 / 害怕 / 无聊 | 由喜悦变为惋惜.
+S "春眠不觉晓"的意思是什么？ / 春天睡得香，不知道天亮了 / 春天睡不着 / 早上不想看书 / 春天的早晨很冷 | 不觉: không hay biết; 晓: trời sáng.
+H 1
+- Từ cổ trong bài và từ hiện đại tương ứng: 闻 = 听到, 晓 = 天亮, 举 头 = 抬头, 疑 = 好像, 啼 = 叫, 知 = 知道. Trong thành ngữ chúng vẫn giữ nghĩa cổ.
+> 百闻不如一见 中 的 "闻" 就 是 "听" 的 意思。 = Chữ "văn" trong "trăm nghe không bằng một thấy" nghĩa là nghe.
+H 2
+- Đây là bút pháp 借景抒情 (mượn cảnh tả tình) và 托物言志 (mượn vật nói chí), hai thuật ngữ thường gặp khi phân tích thơ.
+> 诗人 借 落花 来 表达 对 时光 的 惋惜。 = Nhà thơ mượn hoa rơi để bày tỏ nỗi tiếc thời gian.
+H 3
+- 而 còn nối hai vế trái ngược: 华 而 不 实 (đẹp mà rỗng), 大 而 无 当.
+> 他 的 画 简单 而 有力。 = Tranh của ông đơn giản mà mạnh mẽ.
+G Khung bình thơ
+= 这首诗 描绘 了 …, 表达 了 诗人 … 的 感情
+= 全诗 语言 …, 意境 …, 令人 …
+- Ba bước: nội dung, tình cảm, nghệ thuật. Mỗi bước nên trích một câu làm dẫn chứng.
+> 这 首 诗 描绘 了 秋天 的 夜景，表达 了 诗人 思乡 的 感情。 = Bài thơ vẽ cảnh đêm thu, bày tỏ nỗi nhớ quê của nhà thơ.
+> 全诗 语言 朴素，意境 深远，令人 回味。 = Toàn bài ngôn từ giản dị, ý cảnh sâu xa, khiến người ta ngẫm ngợi.
+F 这首诗表达对故乡思念。 / 这首诗表达了对故乡的思念。 | Tân ngữ là danh từ hoá, cần 了 và 的.
+F 诗人借月亮表达来思乡。 / 诗人借月亮来表达思乡之情。 | 借 A 来 + động từ + tân ngữ.
+F 他把希望寄托给孩子上。 / 他把希望寄托在孩子身上。 | 寄托 在 … 身上 / 上.
+F 语言朴素而很优美。 / 语言朴素而优美。 | Hai tính từ nối bằng 而 không thêm 很.
+P 每逢佳节倍思亲。 = Mỗi dịp lễ tết càng nhớ người thân.
+P 但愿人长久。 = Chỉ mong người mãi bình an.
+P 只可意会，不可言传。 = Chỉ có thể cảm, không thể nói thành lời.
+P 诗中有画，画中有诗。 = Trong thơ có hoạ, trong hoạ có thơ.
+P 熟读唐诗三百首，不会作诗也会吟。 = Thuộc ba trăm bài thơ Đường, không biết làm thơ cũng biết ngâm.
+C Thơ Đường ở Việt Nam: Người Việt đọc thơ Đường bằng âm Hán Việt nên vẫn giữ được phần lớn vần và niêm luật: "Sàng tiền minh nguyệt quang, nghi thị địa thượng sương". 《唐诗三百首》 là tuyển tập thơ phổ biến nhất, do một học giả đời Thanh lấy hiệu 蘅塘退士 biên soạn. Bài 《黄鹤楼》 của 崔颢 có bản dịch lục bát nổi tiếng của Tản Đà.
+M 李白 的《静夜思》和 越南 民歌 都 写 思乡，却 用 了 不同 的 方式。 = "Tĩnh dạ tứ" của Lý Bạch và ca dao Việt Nam đều viết về nhớ quê, nhưng bằng cách khác nhau.
+M 李白 借 明月 来 寄托 感情："举 头 望 明月，低 头 思 故乡。" = Lý Bạch mượn trăng sáng gửi gắm tình cảm: "Cử đầu vọng minh nguyệt, đê đầu tư cố hương."
+M 越南 民歌 则 写道："我 走 了，想念 家乡，想念 空心菜 汤，想念 酱 茄子。" = Ca dao Việt Nam thì viết: "Anh đi anh nhớ quê nhà, nhớ canh rau muống, nhớ cà dầm tương."
+M 一个 望 着 天上 的 月亮，一个 惦记 着 桌上 的 饭菜。 = Một bên ngước trăng trên trời, một bên nhớ cơm canh trên bàn.
+M 前者 意境 开阔，含蓄 而 深远；后者 朴素 而 亲切，带着 生活 的 味道。 = Cái trước ý cảnh rộng, kín đáo mà sâu xa; cái sau mộc mạc mà gần gũi, mang vị đời sống.
+M 然而，两者 打动 人心 的 原因 是 相同 的：它们 都 没有 直接 说 "我 很 难过"。 = Nhưng lý do lay động lòng người của cả hai giống nhau: đều không nói thẳng "tôi buồn lắm".
+M 真正 的 思念，往往 藏 在 最 平常 的 事物 里。 = Nỗi nhớ thật sự thường ẩn trong những thứ bình thường nhất.
+Q 诗人___落叶来表达悲伤。 / 借 / 把 / 被 / 给 | 借A来B.
+Q 她把思念寄托在这封信___。 / 上 / 给 / 对 / 从 | 寄托在…上.
+@ 3
+E 医学 研究 必须 遵守 伦理。 = Nghiên cứu y học phải tuân thủ đạo đức.
+E 自由 也 有 边界。 = Tự do cũng có ranh giới.
+E 请 尊重 他人 的 隐私。 = Xin tôn trọng sự riêng tư của người khác.
+E 算法 决定 了 我们 看到 什么 新闻。 = Thuật toán quyết định ta thấy tin gì.
+E 政府 加强 了 对 食品 安全 的 监管。 = Chính phủ tăng cường giám sát an toàn thực phẩm.
+E 滥用 抗生素 会 带来 严重 后果。 = Lạm dụng kháng sinh gây hậu quả nghiêm trọng.
+E 公司 的 规定 对 所有 人 都 有 约束。 = Quy định công ty ràng buộc tất cả mọi người.
+E 岂能 因为 害怕 失败 而 不 尝试？ = Há có thể vì sợ thất bại mà không thử?
+E 人类 应当 敬畏 自然。 = Con người nên kính sợ thiên nhiên.
+E 车辆 失控，撞 上 了 路边 的 树。 = Xe mất kiểm soát, đâm vào cây ven đường.
+E 法律 赋予 每 个 公民 平等 的 权利。 = Pháp luật trao cho mỗi công dân quyền bình đẳng.
+E 做人 要 有 底线。 = Làm người phải có giới hạn cuối cùng.
+E 做 决定 前 要 权衡 利弊。 = Trước khi quyết định phải cân nhắc lợi hại.
+E 专家 对 这 种 新药 持 审慎 态度。 = Chuyên gia giữ thái độ thận trọng với loại thuốc mới này.
+E 保护 孩子 是 全 社会 责无旁贷 的 义务。 = Bảo vệ trẻ em là nghĩa vụ không thể thoái thác của toàn xã hội.
+B 辩论 赛：校园 该 不 该 装 人脸 识别？ = Tranh biện: trường học có nên lắp nhận diện khuôn mặt?
+D 主持人: 今天 的 辩题 是："校园 该 不 该 安装 人脸 识别 系统？" 请 正方 先 发言。 = Đề tranh biện hôm nay: "Trường học có nên lắp hệ thống nhận diện khuôn mặt không?" Mời bên ủng hộ phát biểu trước.
+D 正方: 谢谢 主持人。我方 认为 应该 安装。校园 安全 重于 泰山，人脸 识别 能 有效 阻止 陌生人 进入。 = Cảm ơn người dẫn chương trình. Bên tôi cho rằng nên lắp. An toàn trường học nặng tựa Thái Sơn, nhận diện khuôn mặt ngăn hiệu quả người lạ vào.
+D 反方: 请问 对方 辩友，学生 的 面部 信息 由 谁 保管？密码 丢 了 可以 换，脸 丢 了 怎么 换？ = Xin hỏi đối phương, thông tin khuôn mặt học sinh do ai giữ? Mật khẩu mất có thể đổi, khuôn mặt mất thì đổi thế nào?
+D 正方: 只要 加强 监管、明确 责任，就 不至于 出现 您 所 担心 的 情况。 = Chỉ cần tăng cường giám sát, phân rõ trách nhiệm thì không đến mức xảy ra tình huống bạn lo.
+D 反方: "只要" 二字，说 来 容易。去年 就 有 学校 的 数据 被 泄露。岂能 以 学生 的 隐私 为{wéi} 代价，换取 一时 的 方便？ = Hai chữ "chỉ cần" nói thì dễ. Năm ngoái đã có trường bị rò rỉ dữ liệu. Há có thể lấy sự riêng tư của học sinh làm cái giá đổi chút tiện lợi nhất thời?
+D 正方: 难道 因为 有 风险，就 要 拒绝 一切 新 技术 吗？ = Chẳng lẽ vì có rủi ro mà phải từ chối mọi công nghệ mới sao?
+D 反方: 我方 并非 拒绝 技术，而 是 主张 审慎。门卫 加 学生证，同样 可以 保证 安全。 = Bên tôi không từ chối công nghệ mà chủ trương thận trọng. Bảo vệ cộng thẻ học sinh cũng đảm bảo được an toàn.
+D 主持人: 双方 的 交锋 十分 精彩。技术 的 边界 究竟 在 哪里？请 各 位 观众 投票。 = Cuộc đối đầu của hai bên rất hay. Ranh giới của công nghệ rốt cuộc ở đâu? Mời quý vị bỏ phiếu.
+S 正方的主要理由是什么？ / 保证校园安全 / 节省时间 / 价格便宜 / 学生喜欢 | 能有效阻止陌生人进入.
+S 反方最担心什么？ / 学生的隐私泄露 / 系统太贵 / 门卫失业 / 学生迟到 | 学生的面部信息由谁保管.
+S 反方提出的替代办法是什么？ / 门卫加学生证 / 装更多摄像头 / 不让人进校园 / 换密码 | 门卫加学生证，同样可以保证安全.
+H 1
+- 岂不是 = 难道不是, câu hỏi tu từ mang nghĩa khẳng định. 岂能 mang nghĩa phủ định "không thể".
+> 这样 做 岂不是 更 省事？ = Làm thế chẳng phải đỡ việc hơn sao?
+H 2
+> 以 牺牲 环境 为{wéi} 代价 的 发展 是 不 可持续 的。 = Phát triển với cái giá hy sinh môi trường là không bền vững.
+H 3
+- 不至于: sự việc không đến mức tệ như vậy. Có thể đứng một mình để đáp: 不至于吧！ (không đến nỗi thế chứ!).
+> 早 点儿 出门，就 不至于 迟到 了。 = Ra khỏi nhà sớm thì đã không đến nỗi muộn.
+H 4
+- Kết bài nên gọi lại hình ảnh ở mở bài. Câu ngắn, có nhịp đôi, dễ đọc to: 技术 向 前，人 心 向 善.
+> 综上所述，技术 需要 自由，更 需要 底线。 = Tóm lại, công nghệ cần tự do, càng cần giới hạn.
+G Ngôn ngữ tranh biện
+= 我方 认为 …; 请问 对方 辩友, …?; 对方 刚才 提到 …, 然而 …
+= 退 一步 说, 即使 …, 也 …
+- Kỹ thuật "lùi một bước" (退一步说): tạm thừa nhận lý lẽ đối phương rồi vẫn chứng minh mình đúng.
+> 退 一步 说，即使 系统 很 安全，也 应该 先 征求 学生 的 同意。 = Lùi một bước mà nói, dù hệ thống an toàn thì cũng nên xin ý kiến học sinh trước.
+> 对方 刚才 提到 效率，然而 效率 并 不 等于 公平。 = Đối phương vừa nhắc đến hiệu suất, nhưng hiệu suất không đồng nghĩa với công bằng.
+F 我们岂能不可以放弃。 / 我们岂能放弃？ | 岂能 đã là phủ định (không thể), không thêm 不可以.
+F 以健康代价赚钱不值得。 / 以健康为代价赚钱不值得。 | Khung đủ: 以…为代价.
+F 他不至于很好。 / 他不至于那么差。 | 不至于 đi với mức độ xấu.
+F 法律赋予给公民权利。 / 法律赋予公民权利。 | 赋予 mang hai tân ngữ trực tiếp, không thêm 给.
+P 恕我直言。 = Xin thứ lỗi cho tôi nói thẳng.
+P 事实 胜于 雄辩。 = Sự thật hơn hùng biện.
+P 此言差矣。 = Lời ấy sai rồi.
+P 两害相权取其轻。 = Hai cái hại cân nhau, chọn cái nhẹ hơn.
+P 未雨绸缪。 = Lo trước khi trời mưa (phòng xa).
+C Tranh biện kiểu Trung Quốc: Các cuộc thi tranh biện đại học và chương trình 《奇葩说》 làm giới trẻ mê môn này. Hai bên gọi nhau là 对方辩友 (bạn biện luận bên kia). Về pháp luật, Trung Quốc có Luật Bảo vệ thông tin cá nhân (个人信息保护法), có hiệu lực từ ngày 1/11/2021.
+M 各 位 老师，各 位 同学：大家 上午 好！ = Kính thưa thầy cô, các bạn: chào buổi sáng!
+M 请 大家 回想 一下：今天 早上 醒来，你 做 的 第一 件 事 是 什么？是 不 是 伸手 去 拿 手机？ = Mời mọi người nhớ lại: sáng nay tỉnh dậy, việc đầu tiên bạn làm là gì? Có phải đưa tay lấy điện thoại không?
+M 今天 我 演讲 的 题目 是《把 注意力 还给 自己》。 = Đề tài bài nói hôm nay của em là "Trả sự chú ý về cho mình".
+M 首先，短视频 的 算法 了解 我们 的 喜好，它 的 目的 却 只有 一 个：让 我们 停 不 下来。 = Thứ nhất, thuật toán video ngắn hiểu sở thích của ta, nhưng mục đích chỉ có một: làm ta không dừng được.
+M 其次，我们 付出 的 代价 不仅 是 时间，更 是 思考 的 能力。 = Thứ hai, cái giá ta trả không chỉ là thời gian, mà còn là khả năng suy nghĩ.
+M 也许 有人 会 说，看看 视频 不至于 这么 严重。然而，一天 三 个 小时，一 年 便 是 四十五 天！ = Có lẽ có người nói xem video không đến nỗi nghiêm trọng thế. Nhưng mỗi ngày ba tiếng, một năm là bốn mươi lăm ngày!
+M 我们 岂能 把 一 年 中 的 四十五 天 拱手 让 给 一 块 屏幕？ = Ta há có thể dâng bốn mươi lăm ngày trong năm cho một tấm màn hình?
+M 各 位 同学，从 今晚 开始，睡觉 前 把 手机 放 在 门外，把 时间 留给 一 本 书、一 位 家人，或者 一 个 安静 的 自己。谢谢 大家！ = Các bạn, bắt đầu từ tối nay, trước khi ngủ hãy để điện thoại ngoài cửa, dành thời gian cho một cuốn sách, một người thân, hay chính mình trong yên tĩnh. Xin cảm ơn!
+Q 你这样做，___更麻烦了吗？ / 岂不是 / 岂能 / 不至于 / 而非 | Chẳng phải … sao: 岂不是.
+Q 只是小感冒，还___住院。 / 不至于 / 岂能 / 责无旁贷 / 为代价 | Không đến mức: 不至于.
+@ 4
+E 文章 已经 很 好 了，再 改 就 是 画蛇添足。 = Bài đã hay rồi, sửa nữa là vẽ rắn thêm chân.
+E 不 出去 看看 世界，就 会 变成 井底之蛙。 = Không ra ngoài nhìn thế giới sẽ thành ếch ngồi đáy giếng.
+E 找 工作 不能 守株待兔，要 主动 出击。 = Tìm việc không thể ôm cây đợi thỏ, phải chủ động.
+E 这 次 没 考好，现在 努力 是 亡羊补牢，还 不 晚。 = Lần này thi không tốt, giờ cố gắng là mất bò mới lo làm chuồng, vẫn chưa muộn.
+E 跟 三 岁 的 孩子 讲 哲学，简直 是 对牛弹琴。 = Giảng triết học cho đứa trẻ ba tuổi thì đúng là đàn gảy tai trâu.
+E 学 汉语 最 怕 半途而废。 = Học tiếng Trung sợ nhất bỏ cuộc giữa chừng.
+E 骑车 上班 既 省钱 又 锻炼 身体，真 是 一举两得。 = Đạp xe đi làm vừa tiết kiệm vừa rèn sức khoẻ, đúng là một công đôi việc.
+E 他 前后 说 的 话 自相矛盾。 = Lời anh ta nói trước sau tự mâu thuẫn.
+E 抄 答案 骗 老师，其实 是 掩耳盗铃。 = Chép đáp án lừa thầy thật ra là bịt tai trộm chuông.
+E 让 五 岁 的 孩子 学 高中 数学，无异于 拔苗助长。 = Bắt trẻ năm tuổi học toán cấp ba chẳng khác nào kéo mạ cho mau lớn.
+E 他 破釜沉舟，辞掉 工作 专心 创业。 = Anh ấy đập nồi dìm thuyền, bỏ việc chuyên tâm khởi nghiệp.
+E 每天 背{bèi} 十 个 词，水滴石穿，三 年 就 是 一万 个。 = Mỗi ngày thuộc mười từ, nước chảy đá mòn, ba năm là một vạn từ.
+B 狐狸 和 老虎 = Cáo và hổ
+D 老虎 在 森林 里 抓 到 了 一 只 狐狸，正 要 吃掉 它。 = Hổ bắt được một con cáo trong rừng, đang định ăn thịt.
+D 狐狸 眼珠 一 转{zhuàn}，大声 说："你 敢 吃 我？我 是 天帝 派来 的 百兽 之 王！" = Cáo đảo mắt, nói to: "Ngươi dám ăn ta? Ta là vua của muôn thú do Thiên Đế phái xuống!"
+D 老虎 半信半疑。狐狸 又 说："你 不 信？跟 在 我 后面 走 一 圈，看看 动物们 怕 不 怕 我。" = Hổ nửa tin nửa ngờ. Cáo lại nói: "Không tin à? Đi sau ta một vòng, xem muông thú có sợ ta không."
+D 于是 狐狸 大摇大摆 地 走 在 前面，老虎 紧紧 跟 在 后面。 = Thế là cáo nghênh ngang đi trước, hổ bám sát theo sau.
+D 果然，兔子、鹿、猴子 一 见 它们，无不 拔腿 就 跑。 = Quả nhiên thỏ, hươu, khỉ vừa thấy chúng đều co giò chạy.
+D 老虎 信以为真，却 没有 想到，动物们 怕 的 其实 是 它 自己。 = Hổ tin là thật, nào ngờ muông thú sợ chính là nó.
+D 这 就 是 成语 "狐假虎威" 的 来历，比喻 借 别人 的 势力 来 欺负 人。 = Đó là nguồn gốc thành ngữ "cáo mượn oai hùm", ví việc mượn thế người khác để bắt nạt.
+D 可见，看 一 个 人 有 没有 本事，不能 只{zhǐ} 看 他 身后 站着 谁。 = Có thể thấy, xét một người có bản lĩnh hay không, không thể chỉ nhìn ai đứng sau lưng họ.
+S 动物们为什么跑了？ / 害怕老虎 / 害怕狐狸 / 要下雨了 / 看见了猎人 | 动物们怕的其实是老虎.
+S "狐假虎威"的"假"是什么意思？ / 借 / 不真 / 放假 / 如果 | 假 nghĩa cổ là mượn (借).
+S 这个成语比喻什么？ / 借别人的势力欺负人 / 做事不认真 / 朋友互相帮助 / 做多余的事 | 比喻借别人的势力来欺负人.
+H 1
+- Khi làm vị ngữ, nhiều thành ngữ đứng thẳng sau chủ ngữ, không cần 是: 他 半途而废 了. Làm định ngữ phải có 的, làm trạng ngữ có 地.
+> 他 自相矛盾 的 话 让 人 怀疑。 = Lời nói tự mâu thuẫn của anh ta khiến người ta nghi ngờ.
+H 2
+- Nhóm khen: 水滴石穿, 破釜沉舟, 一举两得. Nhóm chê: 画蛇添足, 掩耳盗铃, 井底之蛙, 狐假虎威. Dùng nhóm chê cho người đối diện là rất nặng lời.
+> 我 对 音乐 一窍不通，您 跟 我 讲 是 对牛弹琴。 = Tôi mù tịt về âm nhạc, ông giảng cho tôi là đàn gảy tai trâu. (tự nói về mình thì khiêm tốn, hài hước)
+H 3
+> 连 专家 都 弄错 了，可见 这 个 问题 有 多 难。 = Đến chuyên gia cũng nhầm, đủ thấy vấn đề khó thế nào.
+G 无不, 无异于 và 简直
+= 无不 + động từ: không ai không, tất cả đều
+= A 无异于 B: A chẳng khác nào B
+= 简直 + (是) + cách nói quá: quả thực, đúng là
+> 听到 这 个 消息，大家 无不 高兴。 = Nghe tin này ai nấy đều vui.
+> 不 复习 就 考试，无异于 碰 运气。 = Không ôn mà đi thi chẳng khác nào cầu may.
+F 你真是对牛弹琴！(khen người nói dễ hiểu) / 你讲得真清楚！ | 对牛弹琴 mang nghĩa chê, không dùng để khen.
+F 他一举两得了学习。 / 他这样做一举两得。 | Thành ngữ này không mang tân ngữ.
+F 他半途而废了考试。 / 他学汉语半途而废了。 | Nêu việc trước, thành ngữ làm vị ngữ sau.
+F 大家无不都高兴。 / 大家无不高兴。 | 无不 đã bao hàm 都.
+P 有眼不识泰山。 = Có mắt không thấy Thái Sơn.
+P 吃一堑，长一智。 = Ngã một lần khôn thêm một chút.
+P 说曹操，曹操到。 = Vừa nhắc Tào Tháo, Tào Tháo đến.
+P 三个臭皮匠，顶个诸葛亮。 = Ba ông thợ da hôi bằng một Gia Cát Lượng.
+P 天下没有免费的午餐。 = Trên đời không có bữa trưa miễn phí.
+C Trò nối thành ngữ: 成语接龙 (nối rồng thành ngữ) là trò chơi quen thuộc: chữ cuối của thành ngữ trước là chữ đầu của thành ngữ sau, cho phép đồng âm. Ví dụ: 一举两得 rồi 得心应手 rồi 手忙脚乱. Nhiều thành ngữ trong bài lấy từ sách thời Chiến Quốc: 自相矛盾 và 守株待兔 đều ở 《韩非子》.
+M 上 学期，我们 班 要 参加 校园 汉语 节，老师 让 我们 排 一 个 短剧。 = Học kỳ trước lớp em tham gia ngày hội tiếng Trung, cô bảo tập một vở kịch ngắn.
+M 起初，大家 都 守株待兔，等着 别人 出 主意，两 个 星期 过去 了，连 剧本 都 没有。 = Ban đầu ai cũng ôm cây đợi thỏ, chờ người khác nghĩ, hai tuần trôi qua đến kịch bản cũng không có.
+M 有人 提议 干脆 退出。班长 却 说："现在 半途而废，太 可惜 了。亡羊补牢，还 来得及！" = Có người đề nghị rút luôn. Lớp trưởng lại nói: "Giờ bỏ giữa chừng thì tiếc quá. Mất bò mới lo làm chuồng, vẫn còn kịp!"
+M 于是 我们 分工 合作：有的 写 剧本，有的 做 衣服，有的 练 台词。 = Thế là chúng em chia việc: người viết kịch bản, người làm trang phục, người tập lời thoại.
+M 每天 放学 后 练 一 个 小时，从 不 间断。 = Mỗi ngày tan học tập một tiếng, không gián đoạn.
+M 演出 那 天，台下 掌声 不断，我们 获得 了 一等奖。 = Hôm diễn, khán đài vỗ tay không ngớt, chúng em được giải nhất.
+M 可见，水滴石穿 并 不 是 一 句 空话。 = Có thể thấy, nước chảy đá mòn không phải lời nói suông.
+Q 看到这么感人的场面，在场的人___流泪。 / 无不 / 可见 / 简直 / 无异于 | Ai nấy đều: 无不.
+Q 酒后开车___拿生命开玩笑。 / 无异于 / 无不 / 可见 / 毫无 | Chẳng khác nào: 无异于.
+@ 5
+E 据 统计，全校 共有 两千 名 学生。 = Theo thống kê, toàn trường có 2.000 học sinh.
+E 房价 有 下降 的 趋势。 = Giá nhà có xu hướng giảm.
+E 近年 来，游客 数量 呈 增长 趋势。 = Mấy năm gần đây lượng du khách có xu thế tăng.
+E 气温 上升 了 三 度。 = Nhiệt độ tăng ba độ.
+E 今年 的 销售量 比 去年 下降 了 一成。 = Lượng bán năm nay giảm một phần mười so với năm ngoái.
+E 工资 上涨 的 幅度 不 大。 = Mức tăng lương không lớn.
+E 日本 是 老龄化 程度 最高 的 国家 之一。 = Nhật Bản là một trong những nước già hoá nhất.
+E 服务业 在 经济 中 的 比重 越来越 大。 = Tỉ trọng dịch vụ trong nền kinh tế ngày càng lớn.
+E 今年 的 产量 是 十 年 前 的 三 倍。 = Sản lượng năm nay gấp ba lần mười năm trước.
+E 工程 预计 明年 完工。 = Công trình dự kiến sang năm hoàn thành.
+E 这些 数据 来自 国家 统计局。 = Số liệu này lấy từ Cục Thống kê quốc gia.
+E 今年 冬天 较 往年 暖和。 = Mùa đông năm nay ấm hơn mọi năm.
+E 十 年 间，城市 人口 翻一番，从 五十 万 增至 一百 万。 = Trong mười năm dân số thành phố tăng gấp đôi, từ 500 nghìn lên một triệu.
+E 本 月 的 用电量 与 上月 基本 持平。 = Lượng điện tháng này về cơ bản ngang tháng trước.
+E 不知 什么 缘故，他 今天 没 来。 = Không rõ duyên cớ gì hôm nay anh ấy không đến.
+E 这 篇 文章 的 结构 很 清楚。 = Kết cấu bài viết này rất rõ.
+B 年轻人 的 早餐 去 哪儿 了？ = Bữa sáng của người trẻ đi đâu mất?
+D 某 大学 近日 对 一千 名 学生 的 早餐 习惯 进行 了 调查。 = Một trường đại học gần đây khảo sát thói quen ăn sáng của một nghìn sinh viên.
+D 数据 显示，每天 坚持 吃 早餐 的 学生 仅 占 百分之四十二，较 五 年 前 下降 了 十三 个 百分点。 = Số liệu cho thấy sinh viên ăn sáng đều mỗi ngày chỉ chiếm 42%, giảm 13 điểm phần trăm so với năm năm trước.
+D 从来 不 吃 早餐 的 比例 则 由 百分之九 上升 至 百分之十八，正好 翻 了 一番。 = Tỉ lệ không bao giờ ăn sáng thì tăng từ 9% lên 18%, vừa đúng gấp đôi.
+D 在 问及 原因 时，六成 学生 选择 了 "起不来"，两成 学生 表示 "没有 胃口"，其余 的 则 是 为了 减肥。 = Khi hỏi nguyên nhân, sáu phần mười chọn "không dậy nổi", hai phần mười nói "không muốn ăn", số còn lại là để giảm cân.
+D 值得 注意 的 是，晚上 十二 点 以前 睡觉 的 学生 中，吃 早餐 的 比例 高达 百分之七十。 = Đáng chú ý, trong số sinh viên ngủ trước mười hai giờ đêm, tỉ lệ ăn sáng lên tới 70%.
+D 由此可见，问题 的 根源 不 在 早上，而 在 前 一天 晚上。 = Từ đó có thể thấy gốc vấn đề không ở buổi sáng mà ở tối hôm trước.
+D 专家 指出，长期 不 吃 早餐 所 造成 的 影响 不容忽视。 = Chuyên gia chỉ ra ảnh hưởng do lâu dài không ăn sáng không thể xem nhẹ.
+S 五年前每天吃早餐的学生占多少？ / 55% / 42% / 29% / 13% | 42% + 13 điểm = 55%.
+S 学生不吃早餐最主要的原因是什么？ / 起不来 / 没有胃口 / 减肥 / 太贵 | 六成学生选择了"起不来".
+S 作者认为问题的根源在哪儿？ / 晚上睡得太晚 / 早餐不好吃 / 学校太远 / 课太多 | 而在前一天晚上.
+H 1
+- Trình tự mô tả: nguồn số liệu, xu thế chung, điểm cao nhất và thấp nhất, so sánh, nguyên nhân. 百分点 (điểm phần trăm) khác 百分之: từ 10% lên 15% là tăng 5 个 百分点.
+> 如 图 所 示，用户 数量 逐年 增加。 = Như biểu đồ cho thấy, số người dùng tăng theo từng năm.
+H 2
+> 价格 从 十 元 降 到 八 元，下降 了 百分之二十。 = Giá từ 10 xuống 8 tệ, giảm 20%.
+H 3
+- 所 + động từ + 的 + danh từ: trang trọng, bỏ 所 câu vẫn đúng. Cũng thấy trong 为 … 所 + động từ (bị động văn viết).
+> 他 所 说 的 都 是 事实。 = Những điều anh ấy nói đều là sự thật.
+G Số ước lượng và phần mười trong văn viết
+= 近 / 约 / 逾 + số: gần / khoảng / hơn
+= 高达 / 仅 + số: cao tới / chỉ
+= 成: phần mười (六成 = 60%)
+> 约 三成 的 受访者 表示 反对。 = Khoảng 30% người được hỏi phản đối.
+> 参加 人数 高达 五万。 = Số người tham gia lên tới năm vạn.
+F 人口增长了到一百万。 / 人口增长到了一百万。 | 增长到 + số cuối; 了 đứng sau 到.
+F 价格下降了两倍。 / 价格下降了一半。 | 倍 chỉ dùng cho tăng. Giảm dùng phần trăm hoặc phân số.
+F 从10%上升到15%，上升了5%。 / 从10%上升到15%，上升了5个百分点。 | Chênh lệch giữa hai tỉ lệ là 百分点.
+F 数量呈增长。 / 数量呈增长趋势。 | 呈 … 趋势 / 状态: khung hai đầu.
+P 数据 显示 … = Số liệu cho thấy…
+P 由此可见。 = Từ đó có thể thấy.
+P 总体 来看，形势 良好。 = Nhìn chung tình hình tốt.
+P 仅供参考。 = Chỉ để tham khảo.
+P 数字 会 说话。 = Con số biết nói.
+C Đếm theo vạn: Tiếng Trung nhóm số theo 万 (mười nghìn) và 亿 (trăm triệu), không theo nghìn và triệu: 1.000.000 là 一百万, 1.400.000.000 là 十四亿. Mẹo đổi: tách số từ phải sang theo nhóm bốn chữ số. Trong bài thi, đây là chỗ mất điểm nhiều nhất khi dịch số liệu.
+M 下面 的 数据 是 对 我们 班 四十 名 同学 上学 方式 的 统计。 = Số liệu dưới đây là thống kê cách đi học của 40 bạn lớp em.
+M 骑 电动车 的 有 二十 人，占 百分之五十，所占 比重 最大。 = Đi xe đạp điện có 20 bạn, chiếm 50%, tỉ trọng lớn nhất.
+M 骑 自行车 的 有 十 人，坐 公共汽车 的 有 六 人，分别 占 百分之二十五 和 百分之十五。 = Đi xe đạp 10 bạn, đi xe buýt 6 bạn, lần lượt chiếm 25% và 15%.
+M 其余 四 人 由 父母 接送，仅 占 百分之十。 = Bốn bạn còn lại do bố mẹ đưa đón, chỉ chiếm 10%.
+M 与 去年 相比，骑 电动车 的 人数 增加 了 八 人，而 骑 自行车 的 则 有所 减少。 = So với năm ngoái, số đi xe điện tăng 8 bạn, còn đi xe đạp thì giảm.
+M 究其原因，一 是 电动车 更 省力，二 是 不少 同学 家 离 学校 较 远。 = Xét nguyên nhân, một là xe điện đỡ mệt hơn, hai là nhà nhiều bạn cách trường khá xa.
+M 由此可见，学校 应当 加强 交通 安全 教育，并 要求 骑 电动车 的 同学 一律 戴 头盔。 = Từ đó thấy nhà trường nên tăng cường giáo dục an toàn giao thông và yêu cầu mọi bạn đi xe điện đội mũ bảo hiểm.
+Q 从20%上升到30%，上升了10个___。 / 百分点 / 百分之 / 倍 / 成 | 百分点.
+Q ___八成的家庭有汽车。 / 约 / 较 / 呈 / 所 | Khoảng: 约.
+@ 6
+E 茶馆 里 坐满 了 听 戏 的 客人。 = Quán trà ngồi kín khách nghe hát.
+E 奶奶 家 住 在 一 条 窄窄 的 胡同 里。 = Nhà bà ở trong một ngõ nhỏ hẹp.
+E 远处 传来 卖 豆腐 的 吆喝 声。 = Xa xa vọng lại tiếng rao bán đậu phụ.
+E 街坊 们 晚饭 后 都 爱 出来 聊天儿。 = Hàng xóm láng giềng ăn tối xong đều thích ra trò chuyện.
+E 他 说 一 口 地道 的 北京 话。 = Anh ấy nói giọng Bắc Kinh chính gốc.
+E 老人 悠闲 地 喂 着 小 鸟。 = Cụ già thong thả cho chim ăn.
+E 这 座 小镇 很 有 江南 韵味。 = Thị trấn này đậm phong vị Giang Nam.
+E 夜市 上 人来人往，熙熙攘攘。 = Chợ đêm người qua kẻ lại tấp nập.
+E 画 上 的 马 栩栩如生。 = Con ngựa trên tranh sống động như thật.
+E 小说 深刻 地 刻画 了 一 个 母亲 的 形象。 = Tiểu thuyết khắc hoạ sâu sắc hình tượng một người mẹ.
+E 夕阳 把 湖水 染 成 了 金色。 = Nắng chiều nhuộm vàng mặt hồ.
+E 他 的 眼神 里 满 是 沧桑。 = Ánh mắt ông đầy vẻ từng trải.
+E 猫 眯 着 眼睛 晒 太阳。 = Con mèo lim dim mắt sưởi nắng.
+E 泡 着 热茶，听 着 雨声，真 是 惬意。 = Pha chén trà nóng, nghe tiếng mưa, thật khoan khoái.
+B 剃头 的 刘师傅 = Bác Lưu cắt tóc
+D 胡同 口 的 槐树 下，摆着 一 把 旧 椅子、一 面 镜子，这 就 是 刘师傅 的 "店"。 = Dưới gốc hoè đầu ngõ bày một chiếc ghế cũ, một tấm gương, đó là "tiệm" của bác Lưu.
+D 他 在 这儿 剃 了 四十 年 头，街坊 们 的 脑袋，没有 一 个 是 他 不 熟 的。 = Bác cạo đầu ở đây bốn mươi năm, đầu của hàng xóm không cái nào bác không thuộc.
+D "您 来 啦！还是 老 样子？"话音 未 落，白布 已经 围 上 了。 = "Bác đến đấy à! Vẫn kiểu cũ chứ?" Chưa dứt lời, tấm vải trắng đã quàng lên.
+D 剪子 在 他 手里 仿佛 有 了 生命，咔嚓 咔嚓，像 在 唱 一 支 老歌。 = Cây kéo trong tay bác như có sự sống, xoèn xoẹt, như đang hát một bài ca cũ.
+D 对面 新 开 的 理发店 灯火通明，音乐 震耳；这 边 却 只有 树叶 的 沙沙 声 和 老人们 的 闲话。 = Tiệm tóc mới mở đối diện đèn đuốc sáng trưng, nhạc inh tai; bên này chỉ có tiếng lá xào xạc và chuyện phiếm của các cụ.
+D 有人 劝 他 涨{zhǎng} 点儿 价，他 摆摆手："得{dé} 了 吧，都 是 老 街坊，图 的 就 是 个 热闹。" = Có người khuyên bác tăng giá chút, bác xua tay: "Thôi đi, toàn hàng xóm cũ, vui là chính."
+D 夕阳 西下，他 收起 椅子，槐树 的 影子 越 拉 越 长，仿佛 舍不得 他 走。 = Nắng xế tây, bác cất ghế, bóng cây hoè càng kéo càng dài, như không nỡ để bác đi.
+S 刘师傅是做什么的？ / 理发的 / 卖椅子的 / 唱歌的 / 开茶馆的 | 他在这儿剃了四十年头.
+S 刘师傅为什么不涨价？ / 他看重邻居的情分 / 他很有钱 / 怕顾客骂 / 新理发店更便宜 | 都是老街坊，图的就是个热闹.
+S 作者怎样写出新旧的对比？ / 新店很吵，老摊很安静 / 新店更便宜 / 老摊人更多 / 新店没有客人 | 灯火通明、音乐震耳 đối với 树叶的沙沙声.
+H 1
+- Âm uốn lưỡi 儿 (儿化音) làm lời nói thân mật: 胡同儿, 味儿, 慢慢儿. 您 là cách xưng kính, dùng cả với người trẻ. 得{dé} 了 = thôi, được rồi; 甭 = 不用; 倍儿 = rất.
+> 甭 客气，都 是 街坊。 = Khỏi khách sáo, đều là hàng xóm cả.
+H 2
+- Trong bài, nhân hoá: 剪子 在 唱歌, 影子 舍不得 他 走. Tương phản: tiệm mới sáng ồn và gốc cây yên tĩnh.
+> 风 轻轻 地 推 开 了 窗户，想 进来 坐坐。 = Gió khẽ đẩy cửa sổ, muốn vào ngồi chơi.
+H 3
+- 仿佛 … 似的 / 一般 là khung đầy đủ. Khẩu ngữ dùng 好像.
+> 时间 仿佛 停止 了 一般。 = Thời gian như thể ngừng trôi.
+G Câu tồn tại để tả cảnh
+= nơi chốn + động từ + 着 / 了 + (số lượng) + danh từ
+- Không dùng 在 trước nơi chốn đầu câu. Động từ hay gặp: 摆, 挂, 放, 坐, 站, 停, 贴.
+> 墙 上 挂着 一 幅 老 照片。 = Trên tường treo một tấm ảnh cũ.
+> 门口 停着 几 辆 自行车。 = Trước cửa đỗ vài chiếc xe đạp.
+F 在桌子上放着一杯茶。 / 桌子上放着一杯茶。 | Câu tồn tại bỏ 在 đầu câu.
+F 仿佛他是老师。(suy đoán có căn cứ) / 他好像是老师。 | 仿佛 dùng cho so sánh, cảm giác trong văn chương.
+F 街上很熙熙攘攘。 / 街上熙熙攘攘。 | Thành ngữ tả trạng thái không thêm 很.
+F 这个菜很地道的味道。 / 这个菜味道很地道。 | Chủ ngữ + 味道 + 很地道.
+P 您 吃 了 吗？ = Bác ăn chưa ạ? (câu chào)
+P 回见！ = Gặp lại sau nhé! (Bắc Kinh)
+P 您 慢 走。 = Bác đi thong thả.
+P 劳驾，借过 一下。 = Làm phiền, cho tôi đi nhờ.
+P 远亲不如近邻。 = Bán anh em xa mua láng giềng gần.
+C Lão Xá và "Quán trà": 老舍 (Lão Xá, 1899 đến 1966) là nhà văn viết hay nhất về dân nghèo Bắc Kinh. Vở kịch 《茶馆》 (1957) chỉ dùng một quán trà qua ba thời kỳ để kể nửa thế kỷ lịch sử. Tác phẩm khác của ông: 《骆驼祥子》 (Tường Lạc Đà) và 《四世同堂》 (Tứ thế đồng đường).
+M 我 家 楼下 有 一 条 小巷，巷口 摆着 一 个 卖 米粉 的 小摊。 = Dưới nhà em có một ngõ nhỏ, đầu ngõ bày một gánh phở.
+M 天 还 没 亮，炉火 就 醒 了，大 锅 咕嘟 咕嘟 地 跟 早起 的 人 打招呼。 = Trời chưa sáng, bếp lửa đã thức, nồi nước lớn sùng sục chào những người dậy sớm.
+M 老板娘 阿香 不用 问，就 知道 谁 要 加 辣，谁 不 吃 葱。 = Cô Hương chủ quán không cần hỏi cũng biết ai thêm ớt, ai không ăn hành.
+M 几 张 矮矮 的 塑料 凳子 上，坐着 穿 西装 的 职员、背着 书包 的 学生，还 有 刚 下 夜班 的 工人。 = Trên mấy chiếc ghế nhựa thấp có nhân viên mặc vest, học sinh đeo cặp, và cả công nhân vừa tan ca đêm.
+M 巷外 的 大街 上，车 流 熙熙攘攘，喇叭 声 此起彼伏；巷 里 的 时间 却 仿佛 走 得 很 慢。 = Ngoài phố lớn xe cộ tấp nập, còi vang khắp nơi; trong ngõ thời gian dường như trôi rất chậm.
+M 吃完 最后 一 口 热汤，人们 擦擦 嘴，各自 走进 新 的 一天。 = Húp hết ngụm nước nóng cuối, người ta lau miệng, mỗi người bước vào một ngày mới.
+M 将来 无论 走 到 哪里，我 想，那 股 香味 都 会 替 我 记住 回家 的 路。 = Sau này dù đi đến đâu, em nghĩ mùi thơm ấy sẽ nhớ hộ em đường về nhà.
+Q 门口___着一辆黑色的汽车。 / 停 / 在 / 有 / 是 | Câu tồn tại: động từ + 着.
+Q 湖面___一面镜子。 / 仿佛 / 因为 / 甭 / 得了 | So sánh: 仿佛.
+X 停产|tíng chǎn|ngừng sản xuất
+X 雨林|yǔ lín|rừng mưa
+X 谋|móu|mưu cầu
+X 西原|Xī yuán|Tây Nguyên
+X 晾晒|liàng shài|phơi
+X 胡志明市|Hú zhì míng shì|Thành phố Hồ Chí Minh
+X 运往|yùn wǎng|chở đến
+X 手中|shǒu zhōng|trong tay
+X 获益|huò yì|được lợi
+X 种植者|zhòng zhí zhě|người trồng
+X 首当其冲|shǒu dāng qí chōng|chịu trận đầu tiên
+X 农户|nóng hù|hộ nông dân
+X 不可否认|bù kě fǒu rèn|không thể phủ nhận
+X 节水|jié shuǐ|tiết kiệm nước
+X 令人|lìng rén|khiến người ta
+X 利|lì|lợi
+X 弊|bì|hại
+X 牵一发而动全身|qiān yí fà ér dòng quán shēn|rứt dây động rừng
+X 渔村|yú cūn|làng chài
+X 背井离乡|bèi jǐng lí xiāng|rời bỏ quê hương
+X 随之|suí zhī|theo đó
+X 织网|zhī wǎng|đan lưới
+X 本地人|běn dì rén|người địa phương
+X 所用|suǒ yòng|(được) dùng
+X 李白|Lǐ bái|Lý Bạch
+X 东方人|dōng fāng rén|người phương Đông
+X 上千|shàng qiān|hơn nghìn
+X 雪景|xuě jǐng|cảnh tuyết
+X 爱国|ài guó|yêu nước
+X 孟浩然|Mèng hào rán|Mạnh Hạo Nhiên
+X 春晓|chūn xiǎo|sớm xuân (tên bài thơ)
+X 最早|zuì zǎo|sớm nhất
+X 春眠|chūn mián|giấc ngủ xuân
+X 不觉|bù jué|không hay
+X 晓|xiǎo|trời sáng
+X 啼鸟|tí niǎo|chim hót
+X 夜来|yè lái|đêm qua
+X 知|zhī|biết
+X 闭上|bì shàng|nhắm lại
+X 醒来|xǐng lái|tỉnh dậy
+X 变为|biàn wéi|biến thành
+X 昨夜|zuó yè|đêm qua
+X 打落|dǎ luò|đánh rụng
+X 春|chūn|xuân
+X 惜|xī|tiếc
+X 极点|jí diǎn|tột cùng
+X 唐诗|Táng shī|thơ Đường
+X 落花|luò huā|hoa rơi
+X 夜景|yè jǐng|cảnh đêm
+X 全诗|quán shī|toàn bài thơ
+X 每逢佳节倍思亲|měi féng jiā jié bèi sī qīn|mỗi dịp lễ tết càng nhớ người thân
+X 但愿人长久|dàn yuàn rén cháng jiǔ|chỉ mong người mãi bình an
+X 只可意会|zhǐ kě yì huì|chỉ có thể cảm nhận
+X 不可言传|bù kě yán chuán|không thể nói thành lời
+X 诗中有画|shī zhōng yǒu huà|trong thơ có hoạ
+X 画中有诗|huà zhōng yǒu shī|trong hoạ có thơ
+X 熟读唐诗三百首|shú dú Táng shī sān bǎi shǒu|thuộc ba trăm bài thơ Đường
+X 不会作诗也会吟|bú huì zuò shī yě huì yín|không biết làm thơ cũng biết ngâm
+X 空心菜|kōng xīn cài|rau muống
+X 茄子|qié zi|quả cà
+X 一个|yí gè|một, một bên
+X 桌上|zhuō shàng|trên bàn
+X 饭菜|fàn cài|cơm canh
+X 两者|liǎng zhě|cả hai
+X 人心|rén xīn|lòng người
+X 新药|xīn yào|thuốc mới
+X 人脸|rén liǎn|khuôn mặt người
+X 辩题|biàn tí|đề tranh biện
+X 正方|zhèng fāng|bên ủng hộ
+X 我方|wǒ fāng|bên tôi
+X 重于|zhòng yú|nặng hơn
+X 泰山|Tài shān|Thái Sơn
+X 辩友|biàn yǒu|bạn tranh biện
+X 二字|èr zì|hai chữ
+X 门卫|mén wèi|bảo vệ cổng
+X 岂不是|qǐ bú shì|chẳng phải … sao
+X 可持续|kě chí xù|bền vững
+X 综上所述|zōng shàng suǒ shù|tóm lại những điều trên
+X 恕我直言|shù wǒ zhí yán|thứ lỗi cho tôi nói thẳng
+X 胜于|shèng yú|hơn
+X 雄辩|xióng biàn|hùng biện
+X 此言差矣|cǐ yán chà yǐ|lời ấy sai rồi
+X 两害相权取其轻|liǎng hài xiāng quán qǔ qí qīng|hai cái hại chọn cái nhẹ
+X 未雨绸缪|wèi yǔ chóu móu|lo trước, phòng xa
+X 还给|huán gěi|trả lại cho
+X 拱手|gǒng shǒu|chắp tay (dâng)
+X 留给|liú gěi|để lại cho
+X 出击|chū jī|xuất kích, chủ động
+X 考好|kǎo hǎo|thi tốt
+X 骑车|qí chē|đi xe đạp
+X 无异于|wú yì yú|chẳng khác nào
+X 一万|yí wàn|một vạn
+X 吃掉|chī diào|ăn mất
+X 眼珠|yǎn zhū|con ngươi
+X 天帝|tiān dì|Thiên Đế
+X 派来|pài lái|phái đến
+X 百兽|bǎi shòu|muôn thú
+X 大摇大摆|dà yáo dà bǎi|nghênh ngang
+X 拔腿|bá tuǐ|co giò
+X 信以为真|xìn yǐ wéi zhēn|tin là thật
+X 狐假虎威|hú jiǎ hǔ wēi|cáo mượn oai hùm
+X 身后|shēn hòu|sau lưng
+X 一窍不通|yí qiào bù tōng|mù tịt
+X 弄错|nòng cuò|nhầm
+X 有眼不识泰山|yǒu yǎn bù shí Tài shān|có mắt không thấy Thái Sơn
+X 吃一堑|chī yí qiàn|ngã một lần
+X 长一智|zhǎng yí zhì|khôn thêm một chút
+X 说曹操|shuō Cáo cāo|nhắc Tào Tháo
+X 曹操到|Cáo cāo dào|Tào Tháo đến
+X 三个臭皮匠|sān gè chòu pí jiàng|ba ông thợ da
+X 顶个诸葛亮|dǐng gè Zhū gě liàng|bằng một Gia Cát Lượng
+X 天下没有免费的午餐|tiān xià méi yǒu miǎn fèi de wǔ cān|đời không có bữa trưa miễn phí
+X 短剧|duǎn jù|kịch ngắn
+X 班长|bān zhǎng|lớp trưởng
+X 台词|tái cí|lời thoại
+X 一等奖|yī děng jiǎng|giải nhất
+X 空话|kōng huà|lời nói suông
+X 全校|quán xiào|toàn trường
+X 共有|gòng yǒu|có tất cả
+X 近年|jìn nián|mấy năm gần đây
+X 销售量|xiāo shòu liàng|lượng bán
+X 一成|yì chéng|một phần mười
+X 服务业|fú wù yè|ngành dịch vụ
+X 完工|wán gōng|hoàn thành công trình
+X 统计局|tǒng jì jú|cục thống kê
+X 用电量|yòng diàn liàng|lượng điện dùng
+X 上月|shàng yuè|tháng trước
+X 不知|bù zhī|không biết
+X 百分之四十二|bǎi fēn zhī sì shí èr|42%
+X 百分之九|bǎi fēn zhī jiǔ|9%
+X 百分之十八|bǎi fēn zhī shí bā|18%
+X 问及|wèn jí|hỏi đến
+X 六成|liù chéng|sáu phần mười
+X 起不来|qǐ bu lái|không dậy nổi
+X 两成|liǎng chéng|hai phần mười
+X 高达|gāo dá|cao tới
+X 由此可见|yóu cǐ kě jiàn|từ đó có thể thấy
+X 示|shì|cho thấy
+X 三成|sān chéng|ba phần mười
+X 受访者|shòu fǎng zhě|người được hỏi
+X 五万|wǔ wàn|năm vạn
+X 仅供参考|jǐn gōng cān kǎo|chỉ để tham khảo
+X 百分之五十|bǎi fēn zhī wǔ shí|50%
+X 所占|suǒ zhàn|chiếm
+X 最大|zuì dà|lớn nhất
+X 百分之二十五|bǎi fēn zhī èr shí wǔ|25%
+X 百分之十五|bǎi fēn zhī shí wǔ|15%
+X 接送|jiē sòng|đưa đón
+X 有所|yǒu suǒ|có phần
+X 究其原因|jiū qí yuán yīn|xét nguyên nhân
+X 省力|shěng lì|đỡ tốn sức
+X 头盔|tóu kuī|mũ bảo hiểm
+X 坐满|zuò mǎn|ngồi kín
+X 远处|yuǎn chù|đằng xa
+X 传来|chuán lái|vọng lại
+X 小镇|xiǎo zhèn|thị trấn nhỏ
+X 江南|Jiāng nán|Giang Nam
+X 人来人往|rén lái rén wǎng|người qua kẻ lại
+X 湖水|hú shuǐ|nước hồ
+X 金色|jīn sè|màu vàng kim
+X 雨声|yǔ shēng|tiếng mưa
+X 剃头|tì tóu|cạo đầu, cắt tóc
+X 刘师傅|Liú shī fu|bác thợ Lưu
+X 话音|huà yīn|lời nói
+X 白布|bái bù|vải trắng
+X 剪子|jiǎn zi|cái kéo
+X 咔嚓|kā chā|xoẹt (tượng thanh)
+X 理发店|lǐ fà diàn|tiệm cắt tóc
+X 灯火通明|dēng huǒ tōng míng|đèn đuốc sáng trưng
+X 震耳|zhèn ěr|inh tai
+X 沙沙|shā shā|xào xạc
+X 摆摆手|bǎi bai shǒu|xua tay
+X 西下|xī xià|lặn về tây
+X 收起|shōu qǐ|cất đi
+X 甭|béng|không cần, đừng
+X 回见|huí jiàn|gặp lại sau
+X 远亲不如近邻|yuǎn qīn bù rú jìn lín|bán anh em xa mua láng giềng gần
+X 楼下|lóu xià|dưới nhà
+X 小巷|xiǎo xiàng|ngõ nhỏ
+X 巷口|xiàng kǒu|đầu ngõ
+X 米粉|mǐ fěn|bún, phở
+X 小摊|xiǎo tān|sạp nhỏ
+X 炉火|lú huǒ|lửa bếp
+X 咕嘟|gū dū|sùng sục (tượng thanh)
+X 老板娘|lǎo bǎn niáng|bà chủ
+X 阿香|Ā xiāng|Hương (tên người)
+X 巷外|xiàng wài|ngoài ngõ
+X 大街|dà jiē|phố lớn
+X 热汤|rè tāng|nước dùng nóng
+X 走进|zǒu jìn|bước vào

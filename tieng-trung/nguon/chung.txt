@@ -1,7 +1,7 @@
 X 王|Wáng|(họ) Vương
-X 小王|Xiǎo Wáng|Tiểu Vương (cách gọi thân mật)
-X 小兰|Xiǎo Lán|Lan (tên người)
-X 小明|Xiǎo Míng|Minh (tên người)
+X 小王|Xiǎo wáng|Tiểu Vương (cách gọi thân mật)
+X 小兰|Xiǎo lán|Lan (tên người)
+X 小明|Xiǎo míng|Minh (tên người)
 X 您好|nín hǎo|xin chào (lễ phép)
 X 你们好|nǐ men hǎo|chào các bạn
 X 没|méi|không, chưa

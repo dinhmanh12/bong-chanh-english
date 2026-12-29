@@ -494,7 +494,7 @@ R 哪一项是从外国传入中国的？ / 葡萄 / 造纸 / 瓷器 / 茶叶 | 
 W Viết 150 chữ giới thiệu một tuyến đường hoặc thương cảng lịch sử của Việt Nam.
 X 公元前|gōng yuán qián|trước Công nguyên
 X 汉朝|Hàn cháo|nhà Hán
-X 张骞|Zhāng Qiān|Trương Khiên
+X 张骞|Zhāng qiān|Trương Khiên
 X 奉命|fèng mìng|vâng mệnh
 X 出使|chū shǐ|đi sứ
 X 西域|Xī yù|Tây Vực

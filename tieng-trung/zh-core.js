@@ -20,7 +20,7 @@ const ZH = {
   L: {}, G: {}, W: {}, C: {}, index: {}, _p: {},
   put(n, l, g) { this.L[n] = l; this.G[n] = g; }, words(n, w, c) { this.W[n] = w.map(x => ({ h: x[0], p: x[1], hv: x[2], m: x[3], t: x[4], l: n })); this.C[n] = [...c]; },
   js(src) { return this._p[src] ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete this._p[src]; no(new Error(src)); }; document.head.append(s); }); },
-  lessons(n) { return this.js(`data/l${n}.js?v=1`); }, vocab(n) { return this.js(`data/w${n}.js?v=1`); },
+  lessons(n) { return this.js(`data/l${n}.js?v=2`); }, vocab(n) { return this.js(`data/w${n}.js?v=2`); },
   allVocab() { return Promise.all([1, 2, 3, 4, 5, 6, 7].map(n => this.vocab(n))).then(() => [1, 2, 3, 4, 5, 6, 7].flatMap(n => this.W[n])); },
   gl(n, t) { const g = this.G[n][t] || ['', '', '', 0]; return { h: t.split('|')[0], p: g[0], hv: g[1], m: g[2], l: g[3] }; }
 };

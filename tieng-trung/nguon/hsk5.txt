@@ -30,7 +30,7 @@ R 李阳为什么离开城市？ / 生活太忙，想做喜欢的事 / 找不到
 R 父母开始时为什么不支持？ / 城里的工作稳定 / 老房子太旧 / 村里没有客人 / 他们不喜欢旅馆 | 毕竟城里的工作稳定.
 R 李阳的看法是什么？ / 要看你想要的生活 / 乡村比城市好 / 城市比乡村好 / 年轻人应该留在城市 | 关键在于你想要什么样的生活.
 W Em muốn sống ở thành phố hay nông thôn? Viết 120 chữ, dùng 与其…不如….
-X 李阳|Lǐ Yáng|Lý Dương (tên người)
+X 李阳|Lǐ yáng|Lý Dương (tên người)
 X 上下班|shàng xià bān|đi làm và tan làm
 X 忙忙碌碌|máng máng lù lù|tất bật, bận rộn
 X 下决心|xià jué xīn|hạ quyết tâm
@@ -202,7 +202,7 @@ R 林华小时候有什么问题？ / 说话结巴 / 学习不好 / 身体不好
 R 他第几次比赛拿到第一名？ / 第七次 / 第一次 / 第二次 / 第三次 | 直到第七次.
 R 他认为什么最可怕？ / 不敢再试 / 失败 / 被人笑话 / 参加比赛 | 可怕的是不敢再试一次.
 W Kể về một lần em thất bại và bài học, 120 chữ.
-X 林华|Lín Huá|Lâm Hoa (tên người)
+X 林华|Lín huá|Lâm Hoa (tên người)
 X 结巴|jiē ba|nói lắp
 X 笑话|xiào hua|chế giễu; truyện cười
 X 名|míng|(lượng từ) người; danh, tên
