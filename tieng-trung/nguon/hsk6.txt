@@ -1,0 +1,626 @@
+@ 慢下来的勇气 | Lối sống hiện đại
+O Đọc văn nghị luận có luận điểm; Dùng 固然, 以至于, 莫过于
+V 固然 焦虑 节奏 追赶 疲惫 停顿 片刻 心态 平衡 忽略 奔波 欣赏 盲目 富裕
+T 慢 下来 的 勇气 = Dũng khí để sống chậm
+D 在 这个 讲究 效率 的 时代，"快" 几乎 成 了 一种 美德。 = Trong thời đại coi trọng hiệu suất này, "nhanh" gần như đã thành một đức tính.
+D 我们 快速 地 吃饭，快速 地 走 路，以至于 忘记 了 上 一次 抬头 看 天空 是 什么 时候。 = Ta ăn nhanh, đi nhanh, đến mức quên mất lần cuối ngẩng đầu nhìn trời là khi nào.
+D 追求 效率 固然 没有 错，但 如果 一味 追赶，人 就 会 陷入 焦虑 和 疲惫 之中。 = Theo đuổi hiệu suất cố nhiên không sai, nhưng nếu cứ mải miết đuổi theo, con người sẽ rơi vào lo âu và mệt mỏi.
+D 有 一 位 钢琴家 说 过，音乐 中 最 动人 的 莫过于 音符 之间 的 停顿。 = Một nghệ sĩ dương cầm từng nói, điều lay động nhất trong âm nhạc không gì bằng quãng lặng giữa các nốt.
+D 人生 又 何尝 不 是 如此？ = Đời người há chẳng phải cũng vậy sao?
+D 慢 并 不 意味着 懒惰，而是 给 自己 留 出 思考 的 空间。 = Chậm không có nghĩa là lười biếng, mà là chừa cho mình khoảng trống để suy nghĩ.
+D 不妨 每天 抽出 片刻，放下 手机，认真 地 喝 一 杯 茶，听 一 听 雨 声。 = Hãy thử mỗi ngày dành ra giây lát, đặt điện thoại xuống, chăm chú uống một chén trà, lắng nghe tiếng mưa.
+D 当 你 慢 下来，你 会 发现，生活 从来 没有 催促 过 你，催促 你 的 是 你 自己。 = Khi bạn chậm lại, bạn sẽ thấy cuộc sống chưa từng thúc giục bạn, kẻ thúc giục bạn chính là bạn.
+G 固然 … 但 …
+= A 固然 + ưu điểm / sự thật, 但 (是) / 可是 + ý chính
+- Thừa nhận một ý trước rồi mới nêu ý chính. Trang trọng hơn 虽然.
+> 钱 固然 重要，但 不 是 一切。 = Tiền cố nhiên quan trọng, nhưng không phải tất cả.
+G 以至于
+= Mức độ cao, 以至于 + hậu quả
+- "Đến mức". Đặt ở đầu vế sau.
+> 他 太 专心 了，以至于 没 听见 电话 响。 = Anh ấy tập trung đến mức không nghe thấy chuông điện thoại.
+G 莫过于
+= Phạm vi + 最 / 的 + 莫过于 + đối tượng
+- "Không gì bằng". Cách so sánh nhất trong văn viết.
+> 最 幸福 的 事 莫过于 一家人 在 一起。 = Hạnh phúc nhất không gì bằng cả nhà bên nhau.
+Q 经验___重要，但态度更重要。 / 固然 / 居然 / 果然 / 既然 | Thừa nhận trước: 固然…但….
+Q 他忙得很，___好几天没回家。 / 以至于 / 以便 / 从而 / 至于 | Đến mức: 以至于.
+Q 最让人难忘的___第一次见面。 / 莫过于 / 不至于 / 无非 / 在于是 | Không gì bằng: 莫过于.
+Q 这___着我们要重新开始。 / 意味 / 意思 / 意见 / 意外 | Có nghĩa là: 意味着.
+Q 不要___跟风，要有自己的判断。 / 盲目 / 片刻 / 疲惫 / 停顿 | Mù quáng: 盲目.
+R 作者怎么看"追求效率"？ / 没有错，但不能一味追赶 / 完全错误 / 是最重要的美德 / 跟焦虑没有关系 | 追求效率固然没有错，但….
+R 钢琴家的话在文中起什么作用？ / 说明停顿的重要 / 介绍音乐知识 / 批评音乐家 / 说明音乐很快 | Ví quãng lặng âm nhạc với việc sống chậm.
+W Viết 150 chữ: em có đang sống quá nhanh không?
+X 美德|měi dé|đức tính tốt
+X 快速|kuài sù|nhanh chóng
+X 抬头|tái tóu|ngẩng đầu
+X 一味|yí wèi|một mực, cứ mải
+X 陷入|xiàn rù|rơi vào
+X 之中|zhī zhōng|trong
+X 钢琴家|gāng qín jiā|nghệ sĩ dương cầm
+X 动人|dòng rén|cảm động
+X 莫过于|mò guò yú|không gì bằng
+X 音符|yīn fú|nốt nhạc
+X 停顿|tíng dùn|ngừng, quãng lặng
+X 何尝|hé cháng|há chẳng, nào đâu
+X 如此|rú cǐ|như thế
+X 意味着|yì wèi zhe|có nghĩa là
+X 懒惰|lǎn duò|lười biếng
+X 抽出|chōu chū|dành ra, rút ra
+X 片刻|piàn kè|giây lát
+X 催促|cuī cù|thúc giục
+X 以至于|yǐ zhì yú|đến mức
+X 专心|zhuān xīn|chuyên tâm
+X 响|xiǎng|kêu, vang
+X 一切|yí qiè|tất cả
+X 焦虑|jiāo lǜ|lo âu
+X 疲惫|pí bèi|mệt mỏi
+X 钢琴|gāng qín|đàn dương cầm
+X 听见|tīng jiàn|nghe thấy
+X 追赶|zhuī gǎn|đuổi theo
+X 盲目|máng mù|mù quáng
+X 奔波|bēn bō|bôn ba
+X 心态|xīn tài|tâm thái
+X 声|shēng|tiếng
+
+@ 愚公移山 | Ngụ ngôn và nghị lực
+O Đọc truyện ngụ ngôn; Dùng 何必, 尚且, 不禁
+V 愚公移山 何必 尚且 不禁 毅力 嘲笑 固执 阻挡 子孙 坚定 感动 毫不 搬运 寓言
+T 愚公 移 山 = Ngu Công dời núi
+D 传说 古代 有 一 位 将近 九十 岁 的 老人，名叫 愚公。 = Tương truyền thời xưa có một ông lão gần chín mươi tuổi tên là Ngu Công.
+D 他 家 门前 有 两 座 大山，挡住 了 去路，出入 极其 不便。 = Trước cửa nhà ông có hai ngọn núi lớn chắn lối, ra vào vô cùng bất tiện.
+D 一 天，他 召集 全家人 商量，决定 把 山 搬走。 = Một hôm ông họp cả nhà bàn bạc, quyết định dời núi đi.
+D 从此，他 带领 儿孙 挖 土 运 石，不论 寒暑，从不 间断。 = Từ đó ông dẫn con cháu đào đất chở đá, bất kể nóng lạnh, không hề gián đoạn.
+D 邻居 智叟 嘲笑 他："你 这么 大 年纪，连 一 棵 草 都 难以 拔掉，何必 自讨苦吃 呢？" = Ông hàng xóm Trí Tẩu chế giễu: "Ông già thế này, một ngọn cỏ còn khó nhổ, hà tất tự chuốc khổ vào thân?"
+D 愚公 毫不 动摇："我 死 了 还有 儿子，儿子 死 了 还有 孙子，子子孙孙 没有 穷尽，而 山 却 不会 再 长高，还 怕 挖 不 平 吗？" = Ngu Công không hề lay chuyển: "Tôi chết còn con, con chết còn cháu, con cháu đời đời không dứt, mà núi thì không cao thêm, lo gì không san bằng được?"
+D 智叟 听 后，无言以对。 = Trí Tẩu nghe xong không biết đáp sao.
+D 这个 寓言 告诉 人们：只要 有 恒心，再 大 的 困难 也 能 克服。 = Truyện ngụ ngôn này cho ta biết: chỉ cần bền lòng, khó khăn lớn đến đâu cũng vượt qua được.
+G 何必 … (呢)
+= (Chủ ngữ) + 何必 + động từ + (呢)？
+- "Hà tất phải …?", khuyên không cần làm.
+> 一 件 小事，何必 生气 呢？ = Chuyện nhỏ thôi, hà tất phải giận?
+G 再 … 也 …
+= 再 + tính từ (+ 的 + danh từ) + 也 + kết quả
+> 再 忙 也 要 吃饭。 = Bận đến mấy cũng phải ăn.
+G 毫不 / 毫无
+= 毫不 + động từ, tính từ hai âm tiết
+= 毫无 + danh từ
+- "Không hề, không chút".
+> 他 毫不 犹豫 地 答应 了。 = Anh ấy đồng ý không chút do dự.
+> 这 件 事 毫无 意义。 = Việc này không có chút ý nghĩa nào.
+Q 都是老朋友了，___这么客气呢？ / 何必 / 未必 / 何况 / 势必 | Hà tất: 何必.
+Q ___难的题，他也能做出来。 / 再 / 很 / 太 / 最 | Cặp 再…也….
+Q 他对这件事___兴趣。 / 毫无 / 毫不 / 不禁 / 无非 | 兴趣 là danh từ nên dùng 毫无.
+Q "愚公移山"比喻什么？ / 做事有毅力，不怕困难 / 做事很慢 / 不听别人的话 / 老人力气大 | Ví với lòng kiên trì không ngại khó.
+Q 谁也不能___我们前进。 / 阻挡 / 嘲笑 / 感动 / 搬运 | Ngăn cản: 阻挡.
+R 愚公为什么要移山？ / 山挡住了路，出入不便 / 邻居要求他 / 山上有石头 / 他想锻炼身体 | 挡住了去路，出入极其不便.
+R 智叟是什么态度？ / 嘲笑愚公 / 支持愚公 / 帮助愚公 / 羡慕愚公 | 邻居智叟嘲笑他.
+W Có người nói Ngu Công nên dọn nhà chứ không nên dời núi. Em nghĩ sao? Viết 150 chữ.
+X 愚公|Yú gōng|Ngu Công
+X 愚公移山|yú gōng yí shān|Ngu Công dời núi
+X 移|yí|dời
+X 传说|chuán shuō|truyền thuyết
+X 将近|jiāng jìn|gần
+X 名叫|míng jiào|tên là
+X 门前|mén qián|trước cửa
+X 大山|dà shān|núi lớn
+X 挡住|dǎng zhù|chắn mất
+X 去路|qù lù|lối đi
+X 出入|chū rù|ra vào
+X 不便|bú biàn|bất tiện
+X 召集|zhào jí|triệu tập
+X 全家人|quán jiā rén|cả nhà
+X 搬走|bān zǒu|dời đi
+X 儿孙|ér sūn|con cháu
+X 挖|wā|đào
+X 土|tǔ|đất
+X 运|yùn|chở
+X 石|shí|đá
+X 不论|bú lùn|bất kể
+X 寒暑|hán shǔ|nóng lạnh
+X 从不|cóng bù|không bao giờ
+X 间断|jiàn duàn|gián đoạn
+X 智叟|Zhì sǒu|Trí Tẩu
+X 棵|kē|cây (lượng từ)
+X 拔掉|bá diào|nhổ đi
+X 自讨苦吃|zì tǎo kǔ chī|tự chuốc khổ
+X 动摇|dòng yáo|lay chuyển
+X 孙子|sūn zi|cháu trai
+X 子子孙孙|zǐ zǐ sūn sūn|con cháu đời đời
+X 穷尽|qióng jìn|cùng tận
+X 长高|zhǎng gāo|cao lên
+X 无言以对|wú yán yǐ duì|không lời đối đáp
+X 恒心|héng xīn|sự bền lòng
+X 毫无|háo wú|không hề có
+X 毫不|háo bù|không hề
+X 犹豫|yóu yù|do dự
+X 答应|dā ying|đồng ý
+X 从此|cóng cǐ|từ đó
+X 平|píng|bằng phẳng
+X 嘲笑|cháo xiào|chế giễu
+X 毅力|yì lì|nghị lực
+X 寓言|yù yán|ngụ ngôn
+X 还有|hái yǒu|còn có
+X 阻挡|zǔ dǎng|ngăn cản
+X 固执|gù zhi|cố chấp
+
+@ 老城区要不要拆？ | Tranh luận xã hội
+O Trình bày hai quan điểm đối lập; Dùng 鉴于, 之所以…是因为…, 不得不
+V 鉴于 拆 遗产 保存 改造 居民 开发 争议 协调 历史 建筑 不得不 前提 利益 规划 特色
+T 老 城区 的 命运 = Số phận khu phố cổ
+D 近日，某 市 计划 拆除 一 片 百年 老 街区，引发 了 激烈 的 争议。 = Gần đây một thành phố định phá bỏ khu phố cổ trăm năm, gây tranh cãi gay gắt.
+D 支持者 认为，老 房子 设施 落后，存在 安全 隐患，居民 早就 盼着 搬进 新楼。 = Người ủng hộ cho rằng nhà cũ cơ sở lạc hậu, có nguy cơ mất an toàn, người dân từ lâu mong dọn vào nhà mới.
+D 反对者 则 指出，这些 建筑 之所以 珍贵，是 因为 它们 承载着 一 座 城市 的 记忆。 = Người phản đối chỉ ra rằng những công trình này sở dĩ quý giá là vì chúng mang ký ức của cả thành phố.
+D 一旦 拆掉，再 高明 的 工匠 也 无法 复原。 = Một khi đã phá, thợ giỏi đến mấy cũng không khôi phục được.
+D 鉴于 双方 意见 分歧 较 大，市 政府 不得不 暂停 计划，重新 征求 市民 的 意见。 = Xét thấy ý kiến hai bên khác biệt lớn, chính quyền thành phố buộc phải tạm dừng kế hoạch, lấy lại ý kiến người dân.
+D 专家 提出 了 折中 的 方案：在 保留 外观 的 前提 下，对 内部 设施 进行 改造。 = Chuyên gia đưa ra phương án dung hoà: với tiền đề giữ nguyên bề ngoài, tiến hành cải tạo cơ sở bên trong.
+D 发展 与 保护 并非 不可 兼得，考验 的 是 城市 管理者 的 智慧。 = Phát triển và bảo tồn không phải không thể vẹn cả đôi đường, điều được thử thách là trí tuệ của nhà quản lý.
+G 之所以 … 是 因为 …
+= Chủ ngữ + 之所以 + kết quả, 是 因为 + nguyên nhân
+- Đưa kết quả lên trước để nhấn mạnh nguyên nhân.
+> 他 之所以 成功，是 因为 从不 放弃。 = Anh ấy sở dĩ thành công là vì không bao giờ bỏ cuộc.
+G 鉴于
+= 鉴于 + tình hình thực tế, + quyết định
+- "Xét thấy". Dùng trong thông báo, văn bản.
+> 鉴于 天气 恶劣，活动 取消。 = Xét thấy thời tiết xấu, hoạt động bị huỷ.
+G 在 … 的 前提 下
+= 在 + điều kiện + 的 前提 下, + việc được làm
+> 在 不 影响 学习 的 前提 下，可以 打工。 = Với điều kiện không ảnh hưởng học tập thì có thể đi làm thêm.
+G 不得不
+= 不得不 + động từ
+- "Buộc phải". Hai lần phủ định thành khẳng định.
+> 下 大雪 了，我们 不得不 留 下来。 = Tuyết rơi dày, chúng tôi buộc phải ở lại.
+Q 他___迟到，是因为路上堵车。 / 之所以 / 所以 / 因此 / 以至于 | Cặp 之所以…是因为….
+Q ___目前的情况，会议改期举行。 / 鉴于 / 至于 / 关于是 / 莫过于 | Xét thấy: 鉴于.
+Q 车坏了，我们___走路回去。 / 不得不 / 不由得 / 不至于 / 不见得 | Buộc phải: 不得不.
+Q 在保证质量的___下，降低成本。 / 前提 / 前途 / 前景 / 前后 | 在…的前提下.
+Q 双方的意见有很大的___。 / 分歧 / 分别人 / 分配 / 分析 | Bất đồng: 分歧.
+R 居民为什么想搬进新楼？ / 老房子设施落后 / 老房子太珍贵 / 新楼便宜 / 政府要求 | 老房子设施落后，存在安全隐患.
+R 专家的方案是什么？ / 保留外观，改造内部 / 全部拆除 / 完全不动 / 让居民自己决定 | 在保留外观的前提下，对内部设施进行改造.
+W Khu phố cổ ở quê em nên giữ hay nên xây mới? Viết 150 chữ, nêu cả hai phía.
+X 近日|jìn rì|gần đây
+X 某|mǒu|nào đó
+X 拆除|chāi chú|phá dỡ
+X 百年|bǎi nián|trăm năm
+X 街区|jiē qū|khu phố
+X 城区|chéng qū|khu nội thành
+X 引发|yǐn fā|gây ra
+X 激烈|jī liè|gay gắt
+X 争议|zhēng yì|tranh cãi
+X 支持者|zhī chí zhě|người ủng hộ
+X 反对者|fǎn duì zhě|người phản đối
+X 落后|luò hòu|lạc hậu
+X 隐患|yǐn huàn|nguy cơ tiềm ẩn
+X 盼着|pàn zhe|mong ngóng
+X 搬进|bān jìn|dọn vào
+X 新楼|xīn lóu|nhà mới
+X 之所以|zhī suǒ yǐ|sở dĩ
+X 珍贵|zhēn guì|quý giá
+X 承载着|chéng zài zhe|mang trong mình
+X 拆掉|chāi diào|phá bỏ
+X 高明|gāo míng|tài giỏi
+X 工匠|gōng jiàng|thợ thủ công
+X 复原|fù yuán|khôi phục
+X 分歧|fēn qí|bất đồng
+X 较|jiào|tương đối
+X 不得不|bù dé bù|buộc phải
+X 暂停|zàn tíng|tạm dừng
+X 征求|zhēng qiú|trưng cầu
+X 市民|shì mín|người dân thành phố
+X 折中|zhé zhōng|dung hoà
+X 方案|fāng àn|phương án
+X 保留|bǎo liú|giữ lại
+X 外观|wài guān|bề ngoài
+X 内部|nèi bù|bên trong
+X 并非|bìng fēi|không phải
+X 不可|bù kě|không thể
+X 兼得|jiān dé|được cả hai
+X 考验|kǎo yàn|thử thách
+X 管理者|guǎn lǐ zhě|nhà quản lý
+X 恶劣|è liè|xấu, khắc nghiệt
+X 取消|qǔ xiāo|huỷ bỏ
+X 打工|dǎ gōng|làm thêm
+X 鉴于|jiàn yú|xét thấy
+X 市|shì|thành phố
+X 无法|wú fǎ|không thể
+X 改期|gǎi qī|đổi ngày
+X 举行|jǔ xíng|tổ chức
+X 成本|chéng běn|chi phí
+X 降低|jiàng dī|giảm
+
+@ 记忆与遗忘 | Khoa học phổ thông
+O Đọc bài khoa học thường thức; Dùng 倘若, 进而, 诸如
+V 倘若 遗忘 规律 大脑 储存 信息 实验 间隔 巩固 科学家 证明 睡眠 有效 曲线 刺激
+T 我们 为什么 会 忘记 = Vì sao chúng ta quên
+D 十九 世纪，一 位 德国 心理学家 以 自己 为{wéi} 实验 对象，记录 了 遗忘 的 规律。 = Thế kỷ 19, một nhà tâm lý học người Đức lấy chính mình làm đối tượng thí nghiệm, ghi lại quy luật của sự quên.
+D 他 发现，新 学 的 内容 如果 不 复习，一 天 之后 便 会 忘掉 一大半。 = Ông phát hiện nội dung mới học nếu không ôn lại thì sau một ngày sẽ quên quá nửa.
+D 然而，遗忘 并非 坏事。 = Thế nhưng quên không phải là chuyện xấu.
+D 倘若 大脑 记住 每 一 个 细节，诸如 每 一 张 路人 的 面孔、每 一 句 闲话，我们 反而 无法 思考。 = Nếu bộ não nhớ từng chi tiết, chẳng hạn từng gương mặt người qua đường, từng câu chuyện phiếm, thì ta lại không thể suy nghĩ.
+D 大脑 会 自动 筛选 信息，把 重要 的 内容 储存 起来，进而 形成 长期 记忆。 = Não tự động sàng lọc thông tin, lưu lại nội dung quan trọng, từ đó hình thành trí nhớ dài hạn.
+D 研究 证明，间隔 复习 远 比 一次性 突击 有效。 = Nghiên cứu chứng minh ôn tập giãn cách hiệu quả hơn hẳn học dồn một lần.
+D 也 就 是 说，当天、三 天 后、一 周 后 各 复习 一次，效果 最 佳。 = Nói cách khác, ôn lại vào ngày hôm đó, sau ba ngày và sau một tuần thì hiệu quả nhất.
+D 此外，充足 的 睡眠 有助于 巩固 记忆，熬夜 背书 往往 得不偿失。 = Ngoài ra, ngủ đủ giấc giúp củng cố trí nhớ, thức khuya học thuộc thường lợi bất cập hại.
+G 倘若 … 便 / 就 …
+= 倘若 + giả thiết, 便 / 就 + kết quả
+- Nghĩa như 如果, dùng trong văn viết. 便 là cách nói văn viết của 就.
+> 倘若 有 困难，请 与 我们 联系。 = Nếu có khó khăn, xin liên hệ với chúng tôi.
+G 诸如
+= Danh từ chung, 诸如 + ví dụ (之类 / 等)
+> 他 爱 吃 水果，诸如 苹果、香蕉 等。 = Anh ấy thích ăn hoa quả như táo, chuối…
+G 进而
+= Việc một, 进而 + bước tiếp theo cao hơn
+- "Rồi tiến tới". Khác 从而 (nhờ đó đạt kết quả).
+> 先 学会 发音，进而 学习 对话。 = Trước hết học phát âm, rồi tiến tới học hội thoại.
+Q ___你改变主意，请告诉我。 / 倘若 / 固然 / 诸如 / 鉴于是 | Nếu: 倘若.
+Q 他会很多乐器，___钢琴、小提琴等。 / 诸如 / 进而 / 倘若 / 例外 | Chẳng hạn như: 诸如.
+Q 先提出问题，___分析原因。 / 进而 / 然而 / 反而 / 甚而是 | Rồi tiến tới: 进而.
+Q 运动有助___提高记忆力。 / 于 / 为 / 以 / 从 | 有助于.
+Q "得不偿失"的意思是什么？ / 得到的比不上失去的 / 得到很多 / 没有失去什么 / 不想得到 | Lợi bất cập hại.
+R 作者认为遗忘是坏事吗？ / 不是，它帮助大脑思考 / 是，应该避免 / 是，说明睡得少 / 没有说明 | 遗忘并非坏事.
+R 哪种复习方法最有效？ / 间隔复习 / 考试前突击 / 熬夜背书 / 只复习一次 | 间隔复习远比一次性突击有效.
+W Dựa vào bài đọc, viết 150 chữ về kế hoạch ôn từ vựng của em.
+X 世纪|shì jì|thế kỷ
+X 德国|Dé guó|nước Đức
+X 心理学家|xīn lǐ xué jiā|nhà tâm lý học
+X 对象|duì xiàng|đối tượng
+X 忘掉|wàng diào|quên mất
+X 一大半|yí dà bàn|quá nửa
+X 然而|rán ér|thế nhưng
+X 倘若|tǎng ruò|nếu
+X 记住|jì zhù|ghi nhớ
+X 细节|xì jié|chi tiết
+X 诸如|zhū rú|chẳng hạn như
+X 路人|lù rén|người qua đường
+X 面孔|miàn kǒng|gương mặt
+X 闲话|xián huà|chuyện phiếm
+X 筛选|shāi xuǎn|sàng lọc
+X 进而|jìn ér|rồi tiến tới
+X 一次性|yí cì xìng|một lần
+X 突击|tū jī|học dồn, đánh úp
+X 当天|dàng tiān|ngay hôm đó
+X 佳|jiā|tốt
+X 充足|chōng zú|đầy đủ
+X 有助于|yǒu zhù yú|giúp ích cho
+X 巩固|gǒng gù|củng cố
+X 熬夜|áo yè|thức khuya
+X 背书|bèi shū|học thuộc
+X 得不偿失|dé bù cháng shī|lợi bất cập hại
+X 香蕉|xiāng jiāo|chuối
+X 发音|fā yīn|phát âm
+X 便|biàn|thì, liền (văn viết)
+X 之后|zhī hòu|sau khi
+X 遗忘|yí wàng|quên lãng
+X 自动|zì dòng|tự động
+X 间隔|jiàn gé|giãn cách
+X 一次|yí cì|một lần
+X 十九|shí jiǔ|mười chín
+X 各|gè|mỗi, các
+X 周|zhōu|tuần
+X 记忆力|jì yì lì|trí nhớ
+X 对话|duì huà|hội thoại
+X 储存|chǔ cún|lưu trữ
+X 乐器|yuè qì|nhạc cụ
+X 小提琴|xiǎo tí qín|vĩ cầm
+X 失去|shī qù|mất đi
+X 曲线|qū xiàn|đường cong
+
+@ 诚信是一笔财富 | Kinh doanh và đạo đức
+O Đọc câu chuyện kinh doanh; Dùng 宁愿, 以免, 不惜
+V 诚信 财富 信誉 损失 不惜 以免 赔偿 质量 客户 利润 合同 签订 诱惑 破产 赢得 良心
+T 砸 掉 的 冰箱 = Những chiếc tủ lạnh bị đập bỏ
+D 上世纪 八十 年代，一 家 冰箱 厂 收到 了 一 封 顾客 的 投诉 信。 = Những năm 80 thế kỷ trước, một nhà máy tủ lạnh nhận được thư khiếu nại của khách.
+D 厂长 立即 派 人 检查 仓库，发现 有 七十多 台 冰箱 存在 各种 缺陷。 = Giám đốc lập tức cho kiểm tra kho, phát hiện hơn bảy mươi chiếc tủ có đủ loại lỗi.
+D 有人 建议 便宜 点儿 卖给 职工，以免 造成 损失。 = Có người đề nghị bán rẻ cho công nhân để khỏi bị thiệt hại.
+D 厂长 却 坚决 反对："今天 放过 这 七十多 台，明天 就 会 出现 七百 台。" = Giám đốc kiên quyết phản đối: "Hôm nay bỏ qua hơn bảy mươi chiếc này, mai sẽ có bảy trăm chiếc."
+D 他 当众 宣布，把 这些 冰箱 全部 砸掉，由 生产 者 亲手 砸。 = Ông tuyên bố trước mọi người sẽ đập bỏ toàn bộ, do chính tay người sản xuất đập.
+D 当时 一 台 冰箱 的 价格 相当 于 工人 两 年 的 工资，不少 人 流下 了 眼泪。 = Khi ấy giá một chiếc tủ bằng hai năm lương công nhân, không ít người rơi nước mắt.
+D 正 是 这 不惜 代价 的 一 锤，砸醒 了 全厂 的 质量 意识。 = Chính nhát búa bất chấp cái giá ấy đã đập cho cả nhà máy tỉnh ra về ý thức chất lượng.
+D 几年 之后，该 厂 的 产品 赢得 了 国内外 客户 的 信赖。 = Vài năm sau, sản phẩm của nhà máy giành được niềm tin của khách trong và ngoài nước.
+D 事实 说明，诚信 看似 让 人 吃亏，实则 是 最 宝贵 的 财富。 = Thực tế cho thấy chữ tín tưởng như khiến ta chịu thiệt, kỳ thực là tài sản quý giá nhất.
+G 以免 và 以便
+= A，以免 + việc không mong muốn: để khỏi
+= A，以便 + mục đích tốt: để tiện
+> 多 穿 点儿，以免 感冒。 = Mặc thêm vào để khỏi bị cảm.
+> 请 留下 电话，以便 联系。 = Xin để lại số điện thoại để tiện liên lạc.
+G 不惜
+= 不惜 + cái giá phải trả (+ hành động)
+> 他 不惜 一切 代价 救 孩子。 = Ông bất chấp mọi giá để cứu đứa bé.
+G 看似 … 实则 …
+= 看似 + vẻ ngoài, 实则 + thực chất
+> 这 道 题 看似 简单，实则 很 难。 = Câu này trông thì đơn giản, thực ra rất khó.
+G 由 chỉ người phụ trách
+= Việc + 由 + người + động từ
+> 这 件 事 由 我 负责。 = Việc này do tôi phụ trách.
+Q 请提前出发，___迟到。 / 以免 / 以便 / 以及 / 以至于 | Để khỏi muộn: 以免.
+Q 请写清楚地址，___我们寄给您。 / 以便 / 以免 / 免得 / 不惜 | Để tiện: 以便.
+Q 会议___王经理主持。 / 由 / 被 / 把 / 向 | Do ai làm: 由.
+Q 这份工作___轻松，实则压力很大。 / 看似 / 看来是 / 好在 / 似乎不 | Cặp 看似…实则….
+Q 双方___了合同。 / 签订 / 赢得 / 赔偿 / 破产 | Ký hợp đồng: 签订合同.
+R 厂长为什么不同意把冰箱便宜卖？ / 怕以后出现更多有问题的产品 / 职工不想买 / 冰箱太贵 / 顾客反对 | 今天放过七十多台，明天就会出现七百台.
+R 砸冰箱带来了什么结果？ / 提高了质量意识 / 工厂破产了 / 工人离开了 / 顾客更少了 | 砸醒了全厂的质量意识.
+W Viết 150 chữ kể một chuyện về chữ tín trong học tập hoặc buôn bán.
+X 砸|zá|đập
+X 砸掉|zá diào|đập bỏ
+X 掉|diào|mất, bỏ; rơi
+X 上世纪|shàng shì jì|thế kỷ trước
+X 年代|nián dài|niên đại, thập niên
+X 厂|chǎng|nhà máy
+X 投诉|tóu sù|khiếu nại
+X 厂长|chǎng zhǎng|giám đốc nhà máy
+X 立即|lì jí|lập tức
+X 派|pài|cử
+X 仓库|cāng kù|nhà kho
+X 七十多|qī shí duō|hơn bảy mươi
+X 缺陷|quē xiàn|khiếm khuyết
+X 卖给|mài gěi|bán cho
+X 职工|zhí gōng|công nhân viên
+X 放过|fàng guò|bỏ qua
+X 当众|dāng zhòng|trước mọi người
+X 宣布|xuān bù|tuyên bố
+X 亲手|qīn shǒu|tận tay
+X 于|yú|ở, với
+X 流下|liú xià|chảy xuống
+X 眼泪|yǎn lèi|nước mắt
+X 不惜|bù xī|không tiếc
+X 代价|dài jià|cái giá
+X 锤|chuí|búa, nhát búa
+X 砸醒|zá xǐng|đập cho tỉnh ra
+X 全厂|quán chǎng|cả nhà máy
+X 意识|yì shi|ý thức
+X 该|gāi|này, ấy (văn viết); nên
+X 国内外|guó nèi wài|trong và ngoài nước
+X 信赖|xìn lài|tin cậy
+X 看似|kàn sì|trông có vẻ
+X 实则|shí zé|thực ra
+X 吃亏|chī kuī|chịu thiệt
+X 宝贵|bǎo guì|quý báu
+X 救|jiù|cứu
+X 留下|liú xià|để lại
+X 几年|jǐ nián|vài năm
+X 收到|shōu dào|nhận được
+X 工人|gōng rén|công nhân
+X 诚信|chéng xìn|chữ tín
+X 当时|dāng shí|lúc đó
+X 生产|shēng chǎn|sản xuất
+X 者|zhě|người (hậu tố)
+X 地址|dì zhǐ|địa chỉ
+X 寄|jì|gửi
+X 主持|zhǔ chí|chủ trì
+X 合同|hé tong|hợp đồng
+
+@ 一位老教师的来信 | Thư từ và tình cảm
+O Đọc văn bản dạng thư; Dùng 恨不得, 不由得, 哪怕, từ ngữ trang trọng
+V 寄 鼓励 牵挂 不由得 恨不得 惦记 皱纹 沧桑 感激 祝愿 岁月 遗憾 陪伴 回忆 珍惜
+T 写给 毕业生 的 信 = Thư gửi học trò ra trường
+D 亲爱 的 同学们：当 你们 读到 这 封 信 时，我 已经 离开 讲台 了。 = Các em thân mến: khi các em đọc lá thư này, thầy đã rời bục giảng.
+D 整理 书桌 时，我 翻出 了 你们 当年 的 作文本，不由得 笑 出 声 来。 = Lúc dọn bàn, thầy lật ra vở tập làm văn ngày ấy của các em, bất giác bật cười.
+D 有人 写道："我 恨不得 明天 就 长大。" = Có bạn viết: "Em chỉ mong ngày mai lớn luôn."
+D 如今 你们 真 的 长大 了，也许 又 会 怀念 当初 那 间 小小 的 教室。 = Giờ các em lớn thật rồi, có lẽ lại nhớ căn phòng học nhỏ ngày nào.
+D 我 教 了 四十 年 书，头发 白 了，皱纹 多 了，却 从未 后悔 过 自己 的 选择。 = Thầy dạy học bốn mươi năm, tóc bạc, nếp nhăn nhiều, nhưng chưa bao giờ hối hận về lựa chọn của mình.
+D 若 问 我 有 什么 遗憾，那 便 是 没能 多 夸 你们 几 句。 = Nếu hỏi thầy có gì tiếc nuối, thì đó là đã không khen các em nhiều hơn.
+D 人生 的 路 很 长，难免 会 有 跌倒 的 时候。 = Đường đời rất dài, khó tránh có lúc vấp ngã.
+D 请 记住，无论 走 到 哪里，都 有 一 位 老人 在 为 你们 祝福。 = Hãy nhớ, dù đi đến đâu, vẫn luôn có một ông già chúc phúc cho các em.
+G 不由得
+= Chủ ngữ + 不由得 + động từ
+- "Bất giác, không kìm được", do cảm xúc tự nhiên.
+> 听到 这 首 歌，我 不由得 想起 了 童年。 = Nghe bài hát này, mình bất giác nhớ tuổi thơ.
+G 恨不得
+= 恨不得 + điều rất muốn mà khó làm được ngay
+> 我 恨不得 马上 飞 回家。 = Mình chỉ mong bay ngay về nhà.
+G 难免
+= 难免 + (会) + động từ
+- "Khó tránh khỏi".
+> 第一 次 做，难免 会 出错。 = Lần đầu làm, khó tránh khỏi sai sót.
+G Từ văn viết hay gặp trong thư
+= 若 = 如果; 便 = 就; 从未 = 从来 没有; 如今 = 现在
+> 若 有 时间，请 来 看 我。 = Nếu có thời gian, hãy đến thăm thầy.
+Q 看到这张照片，她___流下了眼泪。 / 不由得 / 恨不得 / 不得不是 / 舍不得 | Bất giác: 不由得.
+Q 孩子___一口气把蛋糕吃完。 / 恨不得 / 不由得 / 难免 / 从未 | Chỉ mong được làm ngay: 恨不得.
+Q 年轻人___会犯错误。 / 难免 / 从未 / 不惜 / 以免 | Khó tránh: 难免.
+Q 从未 có nghĩa là: / 从来没有 / 从现在起 / 未来 / 一直都 | Chưa bao giờ.
+Q 我们要___和家人在一起的时间。 / 珍惜 / 遗憾 / 惦记 / 感激 | Trân trọng: 珍惜.
+R 老师为什么写这封信？ / 他退休了，想对学生说说心里话 / 他要换工作 / 学生没交作文 / 学校要求的 | 我已经离开讲台了.
+R 老师的遗憾是什么？ / 夸学生太少 / 教书时间太长 / 头发白了 / 没有好学生 | 没能多夸你们几句.
+W Viết thư 150 chữ gửi một thầy cô cũ, có 不由得 và 难免.
+X 寄|jì|gửi
+X 亲爱|qīn ài|thân yêu
+X 读到|dú dào|đọc được
+X 讲台|jiǎng tái|bục giảng
+X 整理|zhěng lǐ|sắp xếp
+X 书桌|shū zhuō|bàn học
+X 翻出|fān chū|lật ra
+X 当年|dāng nián|năm ấy
+X 作文本|zuò wén běn|vở tập làm văn
+X 写道|xiě dào|viết rằng
+X 恨不得|hèn bu de|chỉ mong
+X 不由得|bù yóu de|bất giác
+X 长大|zhǎng dà|lớn lên
+X 怀念|huái niàn|hoài niệm
+X 当初|dāng chū|lúc ban đầu
+X 间|jiān|gian, phòng (lượng từ)
+X 小小|xiǎo xiǎo|nho nhỏ
+X 从未|cóng wèi|chưa từng
+X 若|ruò|nếu (văn viết)
+X 没能|méi néng|đã không thể
+X 夸|kuā|khen
+X 难免|nán miǎn|khó tránh
+X 跌倒|diē dǎo|vấp ngã
+X 祝福|zhù fú|chúc phúc
+X 想起|xiǎng qǐ|nhớ đến
+X 童年|tóng nián|tuổi thơ
+X 飞|fēi|bay
+X 出错|chū cuò|mắc lỗi
+X 听到|tīng dào|nghe thấy
+X 写给|xiě gěi|viết cho
+X 毕业生|bì yè shēng|học sinh tốt nghiệp
+X 同学们|tóng xué men|các em, các bạn
+X 一口气|yì kǒu qì|một mạch
+X 错误|cuò wù|sai lầm
+X 犯|fàn|phạm
+X 皱纹|zhòu wén|nếp nhăn
+
+@ 丝绸之路 | Lịch sử và giao lưu
+O Đọc văn bản lịch sử; Dùng 以…著称, 于 trong văn viết, 乃至
+V 丝绸 贸易 沿线 商队 起点 往来 繁荣 途经 传播 交流 乃至 沙漠 宗教 桥梁 使者 开辟
+T 丝绸 之 路 = Con đường tơ lụa
+D 公元前 二 世纪，汉朝 使者 张骞 奉命 出使 西域，开辟 了 一 条 通往 中亚 的 道路。 = Thế kỷ 2 trước Công nguyên, sứ giả nhà Hán là Trương Khiên vâng mệnh đi sứ Tây Vực, mở ra con đường thông sang Trung Á.
+D 这 条 路 起点 位于 长安，途经 茫茫 沙漠，最终 抵达 地中海 沿岸。 = Con đường này bắt đầu ở Trường An, đi qua sa mạc mênh mông, cuối cùng tới bờ Địa Trung Hải.
+D 由于 中国 的 丝绸 以 精美 著称，深 受 各国 欢迎，后人 便 称 之 为 "丝绸之路"。 = Vì tơ lụa Trung Quốc nổi tiếng tinh xảo, được các nước rất ưa chuộng, người đời sau gọi nó là "Con đường tơ lụa".
+D 商队 带去 的 不仅 是 丝绸、茶叶 和 瓷器，还 有 造纸 等 先进 技术。 = Đoàn buôn mang đi không chỉ tơ lụa, trà và đồ sứ, mà còn cả kỹ thuật tiên tiến như làm giấy.
+D 与此同时，葡萄、核桃 乃至 异国 的 音乐 舞蹈 也 传入 了 中国。 = Đồng thời, nho, óc chó, thậm chí cả âm nhạc và vũ điệu nước ngoài cũng truyền vào Trung Quốc.
+D 可以 说，它 既 是 一 条 贸易 之 路，也 是 一 座 连接 东西方 文明 的 桥梁。 = Có thể nói nó vừa là con đường buôn bán, vừa là cây cầu nối văn minh Đông Tây.
+D 千年 之后，驼铃声 早已 远去，但 交流 与 互鉴 的 精神 依然 闪耀。 = Nghìn năm sau, tiếng lục lạc đã xa, nhưng tinh thần giao lưu và học hỏi lẫn nhau vẫn toả sáng.
+G 以 … 著称 / 闻名
+= Chủ ngữ + 以 + đặc điểm + 著称 / 闻名
+> 杭州 以 西湖 闻名。 = Hàng Châu nổi tiếng nhờ Tây Hồ.
+G 于 trong văn viết
+= Động từ + 于 + nơi chốn / thời gian
+- 位于 (nằm ở), 生于 (sinh ở / năm), 成立 于 (thành lập năm).
+> 他 生于 1990 年。 = Ông sinh năm 1990.
+> 学校 位于 市中心。 = Trường nằm ở trung tâm thành phố.
+G 乃至
+= A、B 乃至 C (phạm vi rộng dần)
+- "Thậm chí cả".
+> 他 的 作品 在 全国 乃至 全世界 都 有名。 = Tác phẩm của ông nổi tiếng cả nước, thậm chí cả thế giới.
+G 既 … 也 / 又 …
+= 既 + A + 也 / 又 + B
+> 她 既 会 唱歌，也 会 跳舞。 = Cô ấy vừa biết hát vừa biết múa.
+Q 这座城市以美食___。 / 著称 / 称为 / 名叫 / 号称是 | 以…著称.
+Q 我们学校位___河边。 / 于 / 在于 / 为 / 自 | 位于: nằm ở.
+Q 他在全国___全世界都很有名。 / 乃至 / 以免 / 倘若 / 至于 | Thậm chí cả: 乃至.
+Q 这本书___有意思，也有用。 / 既 / 即 / 若 / 却 | Cặp 既…也….
+Q 桥梁___了两岸。 / 连接 / 传播 / 开辟 / 途经 | Nối liền: 连接.
+R 丝绸之路的起点在哪儿？ / 长安 / 中亚 / 地中海 / 西域 | 起点位于长安.
+R 哪一项是从外国传入中国的？ / 葡萄 / 造纸 / 瓷器 / 茶叶 | 葡萄、核桃…也传入了中国.
+W Viết 150 chữ giới thiệu một tuyến đường hoặc thương cảng lịch sử của Việt Nam.
+X 公元前|gōng yuán qián|trước Công nguyên
+X 汉朝|Hàn cháo|nhà Hán
+X 张骞|Zhāng Qiān|Trương Khiên
+X 奉命|fèng mìng|vâng mệnh
+X 出使|chū shǐ|đi sứ
+X 西域|Xī yù|Tây Vực
+X 通往|tōng wǎng|dẫn đến
+X 中亚|Zhōng yà|Trung Á
+X 道路|dào lù|con đường
+X 位于|wèi yú|nằm ở
+X 长安|Cháng ān|Trường An (nay là Tây An)
+X 茫茫|máng máng|mênh mông
+X 最终|zuì zhōng|cuối cùng
+X 抵达|dǐ dá|đến nơi
+X 地中海|Dì zhōng hǎi|Địa Trung Hải
+X 沿岸|yán àn|ven bờ
+X 精美|jīng měi|tinh xảo
+X 著称|zhù chēng|nổi tiếng
+X 深|shēn|sâu, rất
+X 受|shòu|được, chịu
+X 各国|gè guó|các nước
+X 后人|hòu rén|người đời sau
+X 称|chēng|gọi
+X 之|zhī|của (văn viết); nó
+X 丝绸之路|sī chóu zhī lù|Con đường tơ lụa
+X 带去|dài qù|mang đi
+X 茶叶|chá yè|lá trà
+X 瓷器|cí qì|đồ sứ
+X 造纸|zào zhǐ|làm giấy
+X 先进|xiān jìn|tiên tiến
+X 与此同时|yǔ cǐ tóng shí|đồng thời
+X 葡萄|pú tao|nho
+X 核桃|hé tao|óc chó
+X 乃至|nǎi zhì|thậm chí cả
+X 异国|yì guó|nước ngoài
+X 舞蹈|wǔ dǎo|vũ đạo
+X 传入|chuán rù|truyền vào
+X 既|jì|đã; vừa … (vừa)
+X 连接|lián jiē|nối liền
+X 东西方|dōng xī fāng|Đông và Tây
+X 文明|wén míng|văn minh
+X 千年|qiān nián|nghìn năm
+X 驼铃声|tuó líng shēng|tiếng lục lạc lạc đà
+X 早已|zǎo yǐ|từ lâu đã
+X 远去|yuǎn qù|đi xa
+X 互鉴|hù jiàn|học hỏi lẫn nhau
+X 精神|jīng shén|tinh thần
+X 依然|yī rán|vẫn
+X 闪耀|shǎn yào|toả sáng
+X 杭州|Háng zhōu|Hàng Châu
+X 西湖|Xī hú|Tây Hồ
+X 闻名|wén míng|nổi tiếng
+X 生于|shēng yú|sinh vào, sinh ở
+X 市中心|shì zhōng xīn|trung tâm thành phố
+X 作品|zuò pǐn|tác phẩm
+X 全国|quán guó|cả nước
+X 全世界|quán shì jiè|cả thế giới
+X 沙漠|shā mò|sa mạc
+X 商队|shāng duì|đoàn buôn
+X 途经|tú jīng|đi qua
+X 使者|shǐ zhě|sứ giả
+X 美食|měi shí|món ngon
+X 河边|hé biān|bờ sông
+X 桥梁|qiáo liáng|cầu nối
+
+@ 幽默的力量 | Tâm lý và giao tiếp
+O Nhận ra hàm ý, giọng văn; Dùng 与其说…不如说…, 恰恰, 化…为…
+V 幽默 尴尬 机智 化解 恰恰 讽刺 场合 气氛 反应 嘲讽 自嘲 智慧 分寸 拉近 乐观
+T 幽默 的 分寸 = Chừng mực của sự hài hước
+D 一次 演讲 中，一 位 作家 刚 走上 台 就 不慎 摔 了 一 跤，全场 顿时 鸦雀无声。 = Trong một buổi diễn thuyết, một nhà văn vừa bước lên bục thì sơ ý ngã, cả hội trường lập tức im phăng phắc.
+D 他 从容 地 站 起来，对着 话筒 说："看来，是 大家 的 热情 让 我 倾倒 了。" = Ông ung dung đứng dậy, nói vào micro: "Xem ra chính sự nhiệt tình của mọi người đã khiến tôi đổ gục."
+D 台下 立刻 爆发 出 热烈 的 掌声。 = Bên dưới lập tức vang lên tràng pháo tay nồng nhiệt.
+D 与其 说 幽默 是 一种 技巧，不如 说 它 是 一种 胸怀。 = Nói hài hước là một kỹ xảo, chi bằng nói đó là một tấm lòng rộng mở.
+D 懂得 自嘲 的 人，恰恰 是 最 自信 的 人。 = Người biết tự giễu mình lại chính là người tự tin nhất.
+D 不过，幽默 也 要 讲究 分寸：拿 别人 的 缺陷 开 玩笑，便 不 再 是 幽默，而是 伤害。 = Tuy nhiên hài hước cũng cần chừng mực: lấy khiếm khuyết của người khác ra đùa thì không còn là hài hước, mà là làm tổn thương.
+D 真正 的 幽默 能 化 尴尬 为{wéi} 轻松，化 对立 为{wéi} 理解。 = Hài hước chân chính có thể biến ngượng ngùng thành nhẹ nhõm, biến đối lập thành thấu hiểu.
+G 与其 说 A，不如 说 B
+= 与其 说 + A, 不如 说 + B
+- Không phủ định A hoàn toàn, nhưng B chính xác hơn.
+> 与其 说 他 聪明，不如 说 他 努力。 = Nói anh ấy thông minh, chi bằng nói anh ấy chăm chỉ.
+G 恰恰
+= 恰恰 + 是 / 相反 / động từ
+- "Lại chính là, đúng là", thường trái điều người ta nghĩ.
+> 事实 恰恰 相反。 = Sự thật lại hoàn toàn ngược lại.
+G 化 A 为 B
+= 化 + A + 为 + B
+> 化 压力 为{wéi} 动力。 = Biến áp lực thành động lực.
+G 拿 … 开 玩笑
+= 拿 + người / việc + 开 玩笑
+> 别 拿 我 开 玩笑 了。 = Đừng lấy mình ra đùa nữa.
+Q 与其说是失败，___是一次学习。 / 不如说 / 不但说 / 也就是 / 而且说 | Cặp 与其说…不如说….
+Q 你想错了，情况___相反。 / 恰恰 / 刚刚 / 仅仅 / 往往是 | Lại hoàn toàn ngược: 恰恰相反.
+Q 我们要化悲痛___力量。 / 为 / 成为 / 于 / 作是 | 化…为….
+Q 不要___别人的名字开玩笑。 / 拿 / 用以 / 替 / 向 | 拿…开玩笑.
+Q 顾客笑了，___一下子轻松了。 / 气氛 / 分寸 / 场合 / 讽刺 | Bầu không khí: 气氛.
+R 作家说"让我倾倒"有什么双关意思？ / 摔倒，也表示佩服喜欢 / 他生病了 / 他很生气 / 他想离开 | 倾倒 vừa là "ngã đổ" vừa là "say mê, ngưỡng mộ".
+R 作者反对什么样的幽默？ / 拿别人的缺陷开玩笑 / 自嘲 / 在台上讲笑话 / 化解尴尬 | 那是伤害，不是幽默.
+W Kể 150 chữ về một lần sự hài hước cứu nguy cho một tình huống khó xử.
+X 作家|zuò jiā|nhà văn
+X 走上|zǒu shàng|bước lên
+X 不慎|bú shèn|sơ ý
+X 跤|jiāo|cú ngã
+X 摔|shuāi|ngã
+X 全场|quán chǎng|cả hội trường
+X 顿时|dùn shí|lập tức
+X 鸦雀无声|yā què wú shēng|im phăng phắc
+X 从容|cóng róng|ung dung
+X 话筒|huà tǒng|micro
+X 看来|kàn lái|xem ra
+X 倾倒|qīng dǎo|ngã đổ; say mê, ngưỡng mộ
+X 台下|tái xià|dưới sân khấu
+X 热烈|rè liè|nồng nhiệt
+X 掌声|zhǎng shēng|tiếng vỗ tay
+X 技巧|jì qiǎo|kỹ xảo
+X 胸怀|xiōng huái|tấm lòng
+X 自嘲|zì cháo|tự giễu
+X 恰恰|qià qià|lại chính là, đúng là
+X 自信|zì xìn|tự tin
+X 分寸|fēn cun|chừng mực
+X 玩笑|wán xiào|trò đùa
+X 开玩笑|kāi wán xiào|đùa
+X 伤害|shāng hài|làm tổn thương
+X 化|huà|biến thành
+X 对立|duì lì|đối lập
+X 动力|dòng lì|động lực
+X 事实|shì shí|sự thật
+X 而是|ér shì|mà là
+X 讲笑话|jiǎng xiào hua|kể chuyện cười
+X 佩服|pèi fú|khâm phục
+X 机智|jī zhì|cơ trí
+X 悲痛|bēi tòng|đau buồn
+X 力量|lì liàng|sức mạnh

@@ -1,0 +1,462 @@
+@ 全球化的两面 | Nghị luận chuyên sâu
+O Phân tích lập luận nhiều lớp; Dùng 无疑, 有鉴于此, 不容忽视; dịch câu dài
+V 全球化 无疑 依赖 冲击 供应链 本土 壁垒 倡导 共识 失衡 脆弱 契机 弊端 福祉
+T 全球化 的 两面 = Hai mặt của toàn cầu hoá
+D 毋庸置疑，全球化 极大 地 促进 了 资本、技术 与 人才 的 流动。 = Không còn nghi ngờ gì, toàn cầu hoá đã thúc đẩy mạnh mẽ sự lưu chuyển của vốn, công nghệ và nhân tài.
+D 一 部 手机 的 诞生，往往 凝聚着 十几 个 国家 的 智慧 与 劳动。 = Một chiếc điện thoại ra đời thường kết tinh trí tuệ và lao động của hơn chục quốc gia.
+D 然而，其 弊端 同样 不容忽视。 = Tuy nhiên, mặt trái của nó cũng không thể xem nhẹ.
+D 一方面，过度 依赖 单一 供应链 使 各国 经济 变 得 异常 脆弱； = Một mặt, quá phụ thuộc vào một chuỗi cung ứng khiến kinh tế các nước trở nên hết sức mong manh;
+D 另一方面，强势 文化 的 涌入 令 不少 地方 传统 濒临 消亡。 = mặt khác, sự tràn vào của các nền văn hoá mạnh khiến không ít truyền thống địa phương bên bờ mai một.
+D 有鉴于此，有 学者 主张 在 开放 与 自主 之间 寻求 平衡，而非 简单 地 肯定 或 否定。 = Xét điều này, có học giả chủ trương tìm sự cân bằng giữa mở cửa và tự chủ, chứ không đơn giản khẳng định hay phủ định.
+D 归根结底，全球化 只是 手段，增进 人类 的 福祉 才 是 目的 所在。 = Suy cho cùng, toàn cầu hoá chỉ là phương tiện, nâng cao phúc lợi của nhân loại mới là mục đích.
+G Mở đầu lập luận
+= 毋庸置疑 / 无疑 + luận điểm được thừa nhận
+= 然而 / 诚然 … 但 … + phản đề
+> 教育 无疑 是 国家 发展 的 基础。 = Giáo dục hiển nhiên là nền tảng phát triển của đất nước.
+G 有鉴于此
+= [Nêu vấn đề]。有鉴于此，+ đề xuất
+- "Xét điều này". 此 thay cho toàn bộ ý vừa nói.
+> 有鉴于此，学校 决定 调整 课程。 = Xét điều đó, nhà trường quyết định điều chỉnh chương trình.
+G 而非
+= A，而非 B
+- Văn viết của 而 不 是.
+> 我们 需要 行动，而非 空谈。 = Chúng ta cần hành động chứ không phải nói suông.
+G 令 / 使 + đối tượng + động từ
+= Nguyên nhân + 令 / 使 + người, vật + trạng thái
+> 这 个 消息 令 人 震惊。 = Tin này khiến người ta kinh ngạc.
+Q 环境问题___。 / 不容忽视 / 不容易看 / 不言自明白 / 不可开交 | Không thể xem nhẹ: 不容忽视.
+Q 我们要解决问题，___回避问题。 / 而非 / 并非 / 除非 / 莫非 | Chứ không phải: 而非.
+Q 他的成就___人敬佩。 / 令 / 把 / 由 / 以 | Khiến: 令.
+Q ___，家庭教育最重要。 / 归根结底 / 有鉴于是 / 不容忽视 / 濒临 | Suy cho cùng: 归根结底.
+Q 这种动物已___灭绝。 / 濒临 / 面对着是 / 来临 / 光临 | Bên bờ: 濒临灭绝.
+R 作者对全球化的态度是什么？ / 辩证地看待，寻求平衡 / 完全支持 / 坚决反对 / 不感兴趣 | 在开放与自主之间寻求平衡.
+R 文中举手机的例子想说明什么？ / 各国共同合作 / 手机很贵 / 技术很复杂 / 手机质量好 | 凝聚着十几个国家的智慧与劳动.
+W Viết 200 chữ: toàn cầu hoá ảnh hưởng thế nào đến quê hương em? Sau đó dịch đoạn mở bài sang tiếng Việt.
+X 毋庸置疑|wú yōng zhì yí|không còn nghi ngờ gì
+X 全球化|quán qiú huà|toàn cầu hoá
+X 极大|jí dà|cực lớn
+X 十几|shí jǐ|hơn chục
+X 凝聚着|níng jù zhe|kết tinh
+X 其|qí|của nó
+X 不容忽视|bù róng hū shì|không thể xem nhẹ
+X 单一|dān yī|đơn nhất
+X 供应链|gōng yìng liàn|chuỗi cung ứng
+X 强势|qiáng shì|mạnh, áp đảo
+X 涌入|yǒng rù|tràn vào
+X 濒临|bīn lín|bên bờ, sắp
+X 消亡|xiāo wáng|tiêu vong
+X 有鉴于此|yǒu jiàn yú cǐ|xét điều này
+X 学者|xué zhě|học giả
+X 自主|zì zhǔ|tự chủ
+X 寻求|xún qiú|tìm kiếm
+X 而非|ér fēi|chứ không phải
+X 归根结底|guī gēn jié dǐ|suy cho cùng
+X 增进|zēng jìn|tăng cường
+X 福祉|fú zhǐ|phúc lợi
+X 所在|suǒ zài|nơi, chỗ
+X 空谈|kōng tán|nói suông
+X 震惊|zhèn jīng|kinh ngạc
+X 弊端|bì duān|mặt trái
+X 诞生|dàn shēng|ra đời
+X 灭绝|miè jué|tuyệt chủng
+X 令|lìng|khiến
+
+@ 读懂古诗 | Thơ Đường
+O Cảm thụ hai bài thơ Đường; Nhận ra từ cổ và ý cảnh; đọc thuộc lòng
+V 诗人 意境 思乡 明月 故乡 含蓄 韵律 流传 千古 描绘 寄托 情怀 凝练 朴素 共鸣
+T 床前 明月 光 = Ánh trăng trước giường
+D 床前 明月 光，疑 是 地上 霜。 = Đầu giường ánh trăng rọi, ngỡ mặt đất phủ sương. (Lý Bạch, Tĩnh dạ tứ)
+D 举 头 望 明月，低 头 思 故乡。 = Ngẩng đầu nhìn trăng sáng, cúi đầu nhớ cố hương.
+D 白日 依 山 尽，黄河 入 海 流。 = Mặt trời lặn sau núi, Hoàng Hà chảy vào biển. (Vương Chi Hoán, Đăng Quán Tước lâu)
+D 欲 穷 千 里 目，更 上 一 层 楼。 = Muốn nhìn xa nghìn dặm, hãy lên thêm một tầng lầu.
+D 《静夜思》 仅 二十 个 字，却 道尽 了 天下 游子 的 思乡 之 情。 = "Tĩnh dạ tứ" chỉ hai mươi chữ mà nói hết nỗi nhớ quê của mọi kẻ xa nhà.
+D 诗人 没有 直接 说 自己 如何 孤独，而是 借 月光 来 寄托 情感，含蓄 而 动人。 = Nhà thơ không nói thẳng mình cô đơn ra sao, mà mượn ánh trăng gửi gắm tình cảm, kín đáo mà lay động.
+D 《登鹳雀楼》 的 后 两 句，则 由 写 景 转入 说理：站 得 高，才能 看 得 远。 = Hai câu cuối "Đăng Quán Tước lâu" thì từ tả cảnh chuyển sang nói lý: đứng cao mới nhìn được xa.
+D 这些 诗句 之所以 流传 千古，正 在于 语言 朴素 而 意境 深远。 = Những câu thơ ấy lưu truyền nghìn đời chính là nhờ lời lẽ mộc mạc mà ý cảnh sâu xa.
+G Từ cổ trong thơ
+= 疑 = 以为 (ngỡ); 举 头 = 抬头 (ngẩng đầu); 思 = 想念 (nhớ); 欲 = 想要 (muốn); 目 = 目光 (tầm mắt)
+- Thơ cổ hay lược chủ ngữ và hư từ; đọc theo nhịp 2/3 với câu năm chữ.
+> 欲 穷 千 里 目，更 上 一 层 楼。 = Muốn nhìn hết tầm nghìn dặm, lên thêm một tầng lầu.
+G 借 A 来 B
+= 借 + phương tiện + 来 + mục đích
+- "Mượn … để …". Hay dùng khi phân tích văn học.
+> 作者 借 梅花 来 表达 坚强 的 品格。 = Tác giả mượn hoa mai để nói phẩm chất kiên cường.
+G A 而 B (nối hai tính từ)
+= Tính từ + 而 + tính từ
+> 语言 简洁 而 有力。 = Lời lẽ ngắn gọn mà mạnh mẽ.
+Q "疑是地上霜"中"疑"的意思是： / 以为 / 怀疑别人 / 问题 / 害怕 | 疑: ngỡ là.
+Q "欲穷千里目"中"欲"的意思是： / 想要 / 已经 / 不能 / 应该 | 欲: muốn.
+Q 诗人___月光来表达思乡之情。 / 借 / 被 / 替 / 由 | 借…来….
+Q "更上一层楼"现在常用来比喻什么？ / 取得更大的进步 / 住得更高 / 走楼梯 / 买新房子 | Tiến thêm một bậc.
+Q 这首诗语言朴素___意境深远。 / 而 / 且是 / 则 / 乃 | 而 nối hai tính từ.
+R 《静夜思》表达了什么感情？ / 思乡 / 高兴 / 愤怒 / 爱情 | 道尽了天下游子的思乡之情.
+R 《登鹳雀楼》的后两句说明了什么？ / 站得高才能看得远 / 楼很高 / 黄河很长 / 天快黑了 | 站得高，才能看得远.
+W Viết 200 chữ so sánh một bài thơ Đường với một câu ca dao Việt Nam về nỗi nhớ quê.
+X 床前|chuáng qián|trước giường
+X 明月|míng yuè|trăng sáng
+X 光|guāng|ánh sáng
+X 疑|yí|ngỡ (cổ)
+X 霜|shuāng|sương
+X 举|jǔ|giơ, ngẩng
+X 望|wàng|trông, nhìn xa
+X 低|dī|cúi, thấp
+X 思|sī|nhớ, nghĩ
+X 故乡|gù xiāng|quê hương
+X 白日|bái rì|mặt trời
+X 依|yī|tựa vào
+X 尽|jìn|hết, khuất
+X 黄河|Huáng hé|Hoàng Hà
+X 入|rù|vào
+X 流|liú|chảy
+X 欲|yù|muốn (cổ)
+X 穷|qióng|tận cùng (cổ); nghèo
+X 里|lǐ|dặm; trong
+X 目|mù|tầm mắt
+X 静夜思|Jìng yè sī|Tĩnh dạ tứ
+X 登鹳雀楼|Dēng guàn què lóu|Đăng Quán Tước lâu
+X 仅|jǐn|chỉ
+X 道尽|dào jìn|nói hết
+X 天下|tiān xià|thiên hạ
+X 游子|yóu zǐ|kẻ xa nhà
+X 思乡|sī xiāng|nhớ quê
+X 借|jiè|mượn
+X 月光|yuè guāng|ánh trăng
+X 景|jǐng|cảnh
+X 转入|zhuǎn rù|chuyển sang
+X 说理|shuō lǐ|giảng lý lẽ
+X 诗句|shī jù|câu thơ
+X 千古|qiān gǔ|nghìn đời
+X 正|zhèng|chính
+X 意境|yì jìng|ý cảnh
+X 深远|shēn yuǎn|sâu xa
+X 才能|cái néng|mới có thể
+X 梅花|méi huā|hoa mai
+X 品格|pǐn gé|phẩm chất
+X 简洁|jiǎn jié|ngắn gọn
+X 有力|yǒu lì|mạnh mẽ
+X 诗人|shī rén|nhà thơ
+X 情|qíng|tình
+X 寄托|jì tuō|gửi gắm
+X 怀疑|huái yí|nghi ngờ
+X 比喻|bǐ yù|ví von
+
+@ 科技伦理的边界 | Diễn thuyết và tranh biện
+O Viết bài phát biểu có sức thuyết phục; Dùng 岂, 与其, 固然, câu hỏi tu từ
+V 伦理 边界 隐私 算法 监管 滥用 约束 岂能 敬畏 失控 赋予 底线 权衡 审慎 责无旁贷
+T 技术 需要 底线 = Công nghệ cần có giới hạn
+D 尊敬 的 各位 评委，亲爱 的 同学们，大家 好！ = Kính thưa các vị giám khảo, các bạn thân mến, xin chào mọi người!
+D 今天 我 想 谈 的 是：技术 跑 得 越 快，越 需要 方向盘。 = Hôm nay tôi muốn nói về điều này: công nghệ chạy càng nhanh càng cần tay lái.
+D 算法 知道 我们 爱 看 什么、爱 买 什么，甚至 比 我们 自己 更 了解 自己。 = Thuật toán biết ta thích xem gì, thích mua gì, thậm chí hiểu ta hơn cả chính ta.
+D 便利 固然 令 人 欣喜，但 倘若 以 牺牲 隐私 为{wéi} 代价，我们 岂能 坐视不管？ = Tiện lợi cố nhiên đáng mừng, nhưng nếu phải trả giá bằng sự riêng tư, lẽ nào ta ngồi yên mặc kệ?
+D 有人 说，监管 会 扼杀 创新。 = Có người nói quản lý sẽ bóp nghẹt đổi mới.
+D 我 不敢苟同。 = Tôi không dám đồng tình.
+D 堤坝 从来 不 是 河流 的 敌人，恰恰 是 堤坝 让 河水 造福 两岸，而 不至于 泛滥成灾。 = Con đê chưa bao giờ là kẻ thù của dòng sông, chính con đê giúp nước sông làm lợi cho đôi bờ mà không đến nỗi tràn lan thành hoạ.
+D 作为 年轻 的 一代，守住 科技 的 底线，我们 责无旁贷。谢谢 大家！ = Là thế hệ trẻ, giữ vững giới hạn của công nghệ là trách nhiệm chúng ta không thể thoái thác. Xin cảm ơn!
+G 岂 (岂能, 岂不是)
+= 岂能 + động từ？ = 怎么 能 …？
+= 岂不 (是) + …？ = 难道 不 是 …？
+- Câu hỏi tu từ rất mạnh, dùng khi diễn thuyết.
+> 做 人 岂能 言而无信？ = Làm người sao có thể nói mà không giữ lời?
+G 以 … 为 代价
+= 以 + thứ mất đi + 为 代价
+> 不能 以 破坏 环境 为{wéi} 代价 发展 经济。 = Không thể phát triển kinh tế bằng cái giá phá hoại môi trường.
+G 不至于
+= 不至于 + hậu quả nghiêm trọng
+- "Không đến nỗi".
+> 你 要是 早 说，我 也 不至于 白 跑 一趟。 = Bạn nói sớm thì mình đã không đến nỗi đi công cốc.
+G Bố cục bài phát biểu
+= Chào → nêu luận điểm bằng hình ảnh → dẫn chứng → phản bác → kêu gọi
+- Mẫu phản bác lịch sự: 有人 说 … ，我 不敢苟同。
+> 有人 说 学 汉语 没 用，我 不敢苟同。 = Có người nói học tiếng Trung vô ích, tôi không dám đồng tình.
+Q 答应了的事，___反悔？ / 岂能 / 不至于 / 以免 / 何尝不是 | Sao có thể: 岂能.
+Q 他以健康___代价换来了成功。 / 为 / 成 / 作为 / 是 | 以…为代价.
+Q 虽然考得不好，但也___哭吧。 / 不至于 / 至于是 / 不由得 / 不得不 | Không đến nỗi: 不至于.
+Q "不敢苟同"表示： / 不同意 / 非常同意 / 不敢说话 / 不清楚 | Cách nói lịch sự khi không đồng ý.
+Q 保护文化遗产，我们___。 / 责无旁贷 / 坐视不管 / 泛滥成灾 / 不敢苟同 | Trách nhiệm không thể thoái thác.
+R 演讲者把监管比作什么？ / 堤坝 / 河流 / 敌人 / 方向 | 堤坝从来不是河流的敌人.
+R 演讲者的观点是什么？ / 技术发展需要底线 / 应该停止创新 / 隐私不重要 / 监管没有用 | 守住科技的底线.
+W Viết bài phát biểu 200 chữ theo bố cục trên, chủ đề tự chọn, rồi đọc to và ghi âm.
+X 尊敬|zūn jìng|tôn kính
+X 各位|gè wèi|các vị
+X 评委|píng wěi|giám khảo
+X 亲爱|qīn ài|thân mến
+X 同学们|tóng xué men|các bạn
+X 方向盘|fāng xiàng pán|vô lăng, tay lái
+X 欣喜|xīn xǐ|vui mừng
+X 牺牲|xī shēng|hy sinh
+X 岂能|qǐ néng|sao có thể
+X 坐视不管|zuò shì bù guǎn|ngồi yên mặc kệ
+X 扼杀|è shā|bóp nghẹt
+X 不敢苟同|bù gǎn gǒu tóng|không dám đồng tình
+X 堤坝|dī bà|đê đập
+X 河流|hé liú|sông ngòi
+X 河水|hé shuǐ|nước sông
+X 造福|zào fú|đem lại lợi ích
+X 两岸|liǎng àn|đôi bờ
+X 不至于|bú zhì yú|không đến nỗi
+X 泛滥成灾|fàn làn chéng zāi|tràn lan thành hoạ
+X 一代|yí dài|một thế hệ
+X 守住|shǒu zhù|giữ vững
+X 责无旁贷|zé wú páng dài|trách nhiệm không thể thoái thác
+X 言而无信|yán ér wú xìn|nói mà không giữ lời
+X 一趟|yí tàng|một chuyến
+X 白|bái|uổng công; trắng
+X 敌人|dí rén|kẻ thù
+X 反悔|fǎn huǐ|nuốt lời
+X 倘若|tǎng ruò|nếu
+X 算法|suàn fǎ|thuật toán
+X 底线|dǐ xiàn|giới hạn cuối cùng
+
+@ 成语里的智慧 | Thành ngữ
+O Hiểu và dùng 12 thành ngữ thường gặp; Phân biệt nghĩa khen, chê
+V 画蛇添足 井底之蛙 守株待兔 亡羊补牢 对牛弹琴 半途而废 一举两得 自相矛盾 掩耳盗铃 拔苗助长 破釜沉舟 水滴石穿
+T 小 故事，大 道理 = Chuyện nhỏ, đạo lý lớn
+D 古人 赛 画蛇，一人 先 画完，却 多此一举，给 蛇 添 上 了 脚，结果 反而 输 了，这 就 是 "画蛇添足"。 = Người xưa thi vẽ rắn, một người vẽ xong trước lại làm chuyện thừa, thêm chân cho rắn, kết quả lại thua, đó là "vẽ rắn thêm chân".
+D 青蛙 住 在 井底，以为 天空 只有 井口 那么 大，于是 有 了 "井底之蛙" 的 说法。 = Con ếch sống dưới đáy giếng, tưởng bầu trời chỉ bằng miệng giếng, từ đó có câu "ếch ngồi đáy giếng".
+D 农夫 捡到 一 只 撞死 的 兔子，从此 不再 种田，天天 "守株待兔"，田地 都 荒芜 了。 = Bác nông dân nhặt được con thỏ đâm chết, từ đó không cày cấy nữa, ngày ngày "ôm cây đợi thỏ", ruộng đồng bỏ hoang.
+D 羊 丢 了 才 修 羊圈，虽说 晚 了 些，却 还 能 减少 损失，所以 说 "亡羊补牢，为时未晚"。 = Mất dê rồi mới sửa chuồng, tuy hơi muộn nhưng vẫn giảm được thiệt hại, nên có câu "mất bò mới lo làm chuồng, vẫn chưa muộn".
+D 为了 让 禾苗 长{zhǎng} 得 快，有人 把 苗 一 棵 棵 拔高，结果 全 枯死 了，可见 "拔苗助长" 只会 适得其反。 = Để mạ lớn nhanh, có người kéo từng cây cao lên, kết quả chết khô hết, đủ thấy "kéo mạ cho mau lớn" chỉ phản tác dụng.
+D 而 "水滴石穿" 则 提醒 我们：力量 不 在 大小，贵 在 坚持。 = Còn "nước chảy đá mòn" nhắc ta: sức mạnh không ở lớn nhỏ, quý ở chỗ kiên trì.
+G Vai trò của thành ngữ trong câu
+= Vị ngữ: 他 做事 总 是 半途而废。
+= Định ngữ: 一举两得 的 办法
+= Trạng ngữ: 理直气壮 地 说
+> 做 事情 不能 半途而废。 = Làm việc không được bỏ dở giữa chừng.
+> 走 路 上班，既 省钱 又 锻炼，真 是 一举两得。 = Đi bộ đi làm vừa tiết kiệm vừa rèn luyện, đúng là một công đôi việc.
+G Sắc thái khen, chê
+= Khen: 水滴石穿, 破釜沉舟, 一举两得
+= Chê: 井底之蛙, 守株待兔, 掩耳盗铃, 半途而废
+- Dùng sai sắc thái là lỗi hay gặp ở phần viết.
+G 可见
+= Dẫn chứng, 可见 + kết luận
+> 他 天天 练习，可见 决心 很 大。 = Ngày nào anh ấy cũng luyện, đủ thấy quyết tâm rất lớn.
+Q 文章已经写得很好了，再加一段就是___。 / 画蛇添足 / 水滴石穿 / 一举两得 / 破釜沉舟 | Làm thừa, hỏng việc.
+Q 他学什么都___，学了三天就不学了。 / 半途而废 / 亡羊补牢 / 对牛弹琴 / 守株待兔 | Bỏ dở giữa chừng.
+Q 跟不懂音乐的人谈古典音乐，简直是___。 / 对牛弹琴 / 自相矛盾 / 井底之蛙 / 掩耳盗铃 | Đàn gảy tai trâu.
+Q 他一会儿说去，一会儿说没去，___。 / 自相矛盾 / 一举两得 / 拔苗助长 / 水滴石穿 | Tự mâu thuẫn.
+Q 哪一个成语是褒义？(nghĩa khen) / 水滴石穿 / 守株待兔 / 掩耳盗铃 / 井底之蛙 | Nước chảy đá mòn: khen sự bền bỉ.
+R "守株待兔"批评什么样的人？ / 不努力，只想靠运气 / 爱动物的人 / 太忙的人 / 粗心的人 | Chỉ trông chờ may rủi.
+R "亡羊补牢"告诉我们什么？ / 出了问题及时改正还不晚 / 不要养羊 / 损失不能减少 / 应该修房子 | 为时未晚.
+W Chọn 3 thành ngữ trong bài, viết một câu chuyện 200 chữ về lớp em.
+X 画蛇添足|huà shé tiān zú|vẽ rắn thêm chân, làm chuyện thừa
+X 井底之蛙|jǐng dǐ zhī wā|ếch ngồi đáy giếng
+X 守株待兔|shǒu zhū dài tù|ôm cây đợi thỏ
+X 亡羊补牢|wáng yáng bǔ láo|mất bò mới lo làm chuồng
+X 对牛弹琴|duì niú tán qín|đàn gảy tai trâu
+X 半途而废|bàn tú ér fèi|bỏ dở giữa chừng
+X 一举两得|yì jǔ liǎng dé|một công đôi việc
+X 自相矛盾|zì xiāng máo dùn|tự mâu thuẫn
+X 掩耳盗铃|yǎn ěr dào líng|bịt tai trộm chuông, tự lừa mình
+X 拔苗助长|bá miáo zhù zhǎng|kéo mạ cho mau lớn, nóng vội hỏng việc
+X 破釜沉舟|pò fǔ chén zhōu|đập nồi dìm thuyền, quyết không lùi
+X 水滴石穿|shuǐ dī shí chuān|nước chảy đá mòn
+X 理直气壮|lǐ zhí qì zhuàng|đường hoàng, đầy lý lẽ
+X 古人|gǔ rén|người xưa
+X 赛|sài|thi
+X 画蛇|huà shé|vẽ rắn
+X 蛇|shé|rắn
+X 一人|yì rén|một người
+X 画完|huà wán|vẽ xong
+X 多此一举|duō cǐ yì jǔ|làm chuyện thừa
+X 添|tiān|thêm
+X 输|shū|thua
+X 青蛙|qīng wā|con ếch
+X 井底|jǐng dǐ|đáy giếng
+X 井口|jǐng kǒu|miệng giếng
+X 说法|shuō fǎ|cách nói
+X 农夫|nóng fū|nông dân
+X 捡到|jiǎn dào|nhặt được
+X 撞死|zhuàng sǐ|đâm chết
+X 兔子|tù zi|con thỏ
+X 种田|zhòng tián|làm ruộng
+X 天天|tiān tiān|ngày ngày
+X 田地|tián dì|ruộng đất
+X 荒芜|huāng wú|hoang hoá
+X 羊|yáng|dê, cừu
+X 修|xiū|sửa
+X 羊圈|yáng juàn|chuồng dê
+X 虽说|suī shuō|tuy rằng
+X 为时未晚|wéi shí wèi wǎn|vẫn chưa muộn
+X 禾苗|hé miáo|cây mạ
+X 苗|miáo|mầm, mạ
+X 棵棵|kē kē|từng cây
+X 拔高|bá gāo|kéo cao
+X 枯死|kū sǐ|chết khô
+X 可见|kě jiàn|đủ thấy
+X 只会|zhǐ huì|chỉ có thể
+X 适得其反|shì dé qí fǎn|phản tác dụng
+X 贵|guì|quý; đắt
+X 总|zǒng|luôn luôn
+X 做事|zuò shì|làm việc
+X 省钱|shěng qián|tiết kiệm tiền
+X 事情|shì qing|sự việc
+X 古典|gǔ diǎn|cổ điển
+X 简直|jiǎn zhí|quả thực là
+X 运气|yùn qi|may mắn
+X 改正|gǎi zhèng|sửa chữa
+
+@ 从统计图看社会 | Mô tả số liệu và dịch
+O Mô tả biểu đồ bằng tiếng Trung; Dùng 呈…趋势, 较…有所…, 据…统计; luyện dịch hai chiều
+V 统计 趋势 呈 上升 下降 幅度 老龄化 比重 倍 预计 数据 较 翻一番 持平 缘故 结构
+T 老龄化 社会 = Xã hội già hoá
+D 据 有关 部门 统计，该 市 六十 岁 以上 人口 所 占 比重 呈 逐年 上升 的 趋势。 = Theo thống kê của cơ quan hữu quan, tỉ trọng dân số trên 60 tuổi của thành phố có xu hướng tăng dần qua từng năm.
+D 2015 年 这 一 比例 仅 为{wéi} 百分之十二，到 2025 年 已 增至 百分之二十四，十 年间 翻 了 一番。 = Năm 2015 tỉ lệ này chỉ là 12%, đến năm 2025 đã tăng lên 24%, mười năm tăng gấp đôi.
+D 与 此 相反，新生儿 数量 较 十 年前 下降 了 近 三 成。 = Ngược lại, số trẻ sơ sinh giảm gần 30% so với mười năm trước.
+D 造成 这 一 现象 的 原因 是 多方面 的，其中 既 有 生活 成本 上涨 的 缘故，也 与 婚育 观念 的 转变 密切 相关。 = Nguyên nhân của hiện tượng này đến từ nhiều phía, trong đó vừa do chi phí sinh hoạt tăng, vừa liên quan mật thiết đến sự thay đổi quan niệm hôn nhân và sinh con.
+D 预计 未来 五 年，这 一 趋势 仍 将 延续。 = Dự kiến năm năm tới xu hướng này vẫn sẽ tiếp diễn.
+D 如何 让 老年人 老有所养、老有所乐，已 成为 全 社会 亟待 解决 的 课题。 = Làm sao để người già được chăm sóc, được vui sống đã trở thành vấn đề cả xã hội cần giải quyết gấp.
+G Khung mô tả số liệu
+= 据 … 统计 / 显示, + số liệu
+= 呈 (逐年) 上升 / 下降 趋势
+= 较 / 比 + mốc so sánh + 增长 / 下降 了 + con số
+> 据 统计，去年 游客 数量 较 前年 增长 了 百分之十。 = Theo thống kê, lượng khách năm ngoái tăng 10% so với năm kia.
+G 增长 了 và 增长 到
+= 增长 了 10%: tăng thêm 10%
+= 增长 到 / 增至 10%: tăng lên mức 10%
+- 翻 一番 là gấp đôi, 翻 两番 là gấp bốn. 三 成 là 30%.
+> 产量 从 五十 吨 增至 一百 吨，翻 了 一番。 = Sản lượng từ 50 tấn tăng lên 100 tấn, gấp đôi.
+G 所 + động từ
+= (Chủ ngữ) + 所 + động từ + (的)
+- Biến cụm động từ thành danh từ: 所 占 比重 (tỉ trọng chiếm).
+> 这 正 是 我 所 担心 的。 = Đây chính là điều tôi lo.
+Q 房价___逐年上升趋势。 / 呈 / 为了 / 以 / 由 | 呈…趋势.
+Q "翻一番"的意思是： / 增加到两倍 / 增加到四倍 / 减少一半 / 没有变化 | Gấp đôi.
+Q "下降了三成"就是下降了： / 30% / 3% / 13% / 33% | 一成 = 10%.
+Q 今年的产量___去年增长了5%。 / 较 / 从 / 以 / 据 | 较: so với.
+Q 从10%增至15%，也就是增长到___。 / 15% / 5% / 25% / 10% | 增至 / 增长到 chỉ mức cuối.
+R 2025年该市六十岁以上人口的比例是多少？ / 24% / 12% / 30% / 60% | 已增至百分之二十四.
+R 新生儿减少的原因不包括哪一项？ / 医院太少 / 生活成本上涨 / 婚育观念转变 / 多方面的原因 | Bài không nhắc bệnh viện.
+W Tìm một bảng số liệu bất kỳ, mô tả bằng 150 chữ tiếng Trung, rồi dịch sang tiếng Việt.
+X 据|jù|theo, căn cứ
+X 有关|yǒu guān|hữu quan, liên quan
+X 所|suǒ|(trước động từ) điều mà
+X 比重|bǐ zhòng|tỉ trọng
+X 呈|chéng|hiện ra, có (xu hướng)
+X 逐年|zhú nián|qua từng năm
+X 增至|zēng zhì|tăng lên đến
+X 百分之十二|bǎi fēn zhī shí èr|12%
+X 百分之二十四|bǎi fēn zhī èr shí sì|24%
+X 百分之十|bǎi fēn zhī shí|10%
+X 年间|nián jiān|trong khoảng … năm
+X 翻|fān|lật; tăng gấp
+X 一番|yì fān|(翻一番) gấp đôi
+X 此|cǐ|này, điều này
+X 新生儿|xīn shēng ér|trẻ sơ sinh
+X 年前|nián qián|… năm trước
+X 成|chéng|mười phần trăm; thành
+X 多方面|duō fāng miàn|nhiều mặt
+X 上涨|shàng zhǎng|tăng (giá)
+X 婚育|hūn yù|hôn nhân và sinh con
+X 转变|zhuǎn biàn|chuyển biến
+X 密切|mì qiè|mật thiết
+X 相关|xiāng guān|liên quan
+X 仍|réng|vẫn
+X 延续|yán xù|tiếp diễn
+X 老年人|lǎo nián rén|người già
+X 老有所养|lǎo yǒu suǒ yǎng|tuổi già được chăm sóc
+X 老有所乐|lǎo yǒu suǒ lè|tuổi già được vui sống
+X 亟待|jí dài|cần gấp
+X 课题|kè tí|vấn đề, đề tài
+X 老龄化|lǎo líng huà|già hoá dân số
+X 前年|qián nián|năm kia
+X 吨|dūn|tấn
+X 产量|chǎn liàng|sản lượng
+X 近|jìn|gần
+X 已|yǐ|đã
+X 房价|fáng jià|giá nhà
+X 增长|zēng zhǎng|tăng trưởng
+
+@ 茶馆里的老北京 | Văn học và khẩu ngữ địa phương
+O Đọc đoạn văn miêu tả giàu hình ảnh; Cảm nhận khẩu ngữ Bắc Kinh; phân tích thủ pháp
+V 茶馆 胡同 吆喝 街坊 地道 悠闲 韵味 熙熙攘攘 栩栩如生 刻画 夕阳 沧桑 眯 惬意
+T 胡同 深处 = Sâu trong ngõ nhỏ
+D 清晨，胡同 里 飘着 豆汁儿 的 味道，卖 早点 的 吆喝声 拖着 长长 的 尾音，把 整 条 巷子 都 叫醒 了。 = Sáng sớm, trong ngõ thoảng mùi nước đậu chua, tiếng rao đồ ăn sáng kéo dài âm cuối, đánh thức cả con ngõ.
+D 街角 的 茶馆 刚 开门，几 位 老 街坊 就 熟门熟路 地 坐 到 了 靠 窗 的 位置。 = Quán trà góc phố vừa mở cửa, mấy ông hàng xóm cũ đã quen đường quen lối ngồi vào chỗ bên cửa sổ.
+D "哟，您 来 啦！还是 老样子？" 伙计 一边 招呼，一边 麻利 地 沏上 一 壶 花茶。 = "Ồ, bác đến rồi! Vẫn như mọi khi chứ ạ?" Anh phục vụ vừa đon đả vừa nhanh nhẹn pha một ấm trà hoa.
+D 老人们 眯着 眼，一 口 茶，一 段 往事，不慌不忙，仿佛 时间 在 这里 打 了 个 盹儿。 = Các cụ lim dim mắt, một ngụm trà, một đoạn chuyện xưa, thong thả không vội, như thể thời gian ngủ gật ở nơi này.
+D 门外 高楼 林立，车水马龙；门内 棋子 落 在 木 盘 上，发出 清脆 的 声响。 = Ngoài cửa nhà cao san sát, xe cộ như nước; trong cửa quân cờ rơi trên bàn gỗ, vang tiếng lách cách trong trẻo.
+D 有人 感慨 老 北京 正在 消失，掌柜 却 摆摆 手："只要 这 壶 水 还 开着，老 北京 就 还 在。" = Có người than Bắc Kinh xưa đang biến mất, ông chủ quán lại xua tay: "Chỉ cần ấm nước này còn sôi thì Bắc Kinh xưa vẫn còn."
+G Khẩu ngữ Bắc Kinh
+= 儿化: 豆汁儿, 打盹儿, 这儿
+= 您 / 哟 / 来 啦 / 老样子
+- 儿 không đọc thành âm tiết riêng mà làm cong vần trước nó.
+> 您 慢走，回头 见！ = Bác đi cẩn thận, hẹn gặp lại ạ!
+G Thủ pháp nhân hoá và tương phản
+= 时间 + 打盹儿: gán hành động của người cho vật (拟人)
+= 门外 … ；门内 …: đặt hai cảnh cạnh nhau (对比)
+> 风 轻轻 地 唱着 歌。 = Gió khe khẽ hát.
+G 仿佛
+= 仿佛 + hình ảnh (+ 似的 / 一样)
+- Văn viết của 好像.
+> 他 仿佛 什么 都 没 听见 似的。 = Anh ấy như thể không nghe thấy gì.
+Q "时间在这里打了个盹儿"用了什么修辞？ / 拟人 / 对比 / 夸大数字 / 反问 | Gán hành động ngủ gật cho thời gian: nhân hoá.
+Q 路上___，非常热闹。 / 车水马龙 / 不慌不忙 / 鸦雀无声 / 对牛弹琴 | Xe cộ như nước: 车水马龙.
+Q 她安静地坐着，___一幅画。 / 仿佛 / 反正 / 纷纷 / 分明有 | Như thể: 仿佛.
+Q "还是老样子？"的意思是： / 跟以前一样吗 / 您变老了吗 / 这是旧的吗 / 您不高兴吗 | Vẫn như mọi khi chứ?
+Q "熟门熟路"形容： / 对地方很熟悉 / 门很旧 / 路很长 / 朋友很多 | Quen đường quen lối.
+R 掌柜的话表达了什么？ / 只要生活方式还在，老北京就在 / 水快开了 / 茶馆要关门了 / 他想离开北京 | Tinh thần xưa vẫn sống trong nếp sinh hoạt.
+R 文中"门外"和"门内"的描写有什么作用？ / 对比现代的喧闹与传统的悠闲 / 说明茶馆很大 / 介绍交通 / 批评老人 | Tương phản hiện đại ồn ã với nhịp sống xưa thong thả.
+W Viết 200 chữ tả một góc phố hay quán quen ở quê em, dùng một phép nhân hoá và một phép tương phản.
+X 胡同|hú tòng|ngõ nhỏ (Bắc Kinh)
+X 深处|shēn chù|nơi sâu
+X 清晨|qīng chén|sáng sớm
+X 飘着|piāo zhe|thoảng, bay
+X 豆汁儿|dòu zhīr|nước đậu chua (đặc sản Bắc Kinh)
+X 早点|zǎo diǎn|đồ ăn sáng
+X 吆喝声|yāo he shēng|tiếng rao
+X 吆喝|yāo he|rao hàng
+X 拖着|tuō zhe|kéo dài
+X 长长|cháng cháng|dài dài
+X 尾音|wěi yīn|âm cuối
+X 整|zhěng|cả, toàn bộ
+X 巷子|xiàng zi|ngõ
+X 叫醒|jiào xǐng|đánh thức
+X 街角|jiē jiǎo|góc phố
+X 茶馆|chá guǎn|quán trà
+X 开门|kāi mén|mở cửa
+X 街坊|jiē fang|hàng xóm
+X 熟门熟路|shú mén shú lù|quen đường quen lối
+X 窗|chuāng|cửa sổ
+X 位置|wèi zhì|vị trí
+X 哟|yō|ồ (thán từ)
+X 啦|la|rồi, nhé (trợ từ)
+X 老样子|lǎo yàng zi|như mọi khi
+X 伙计|huǒ ji|người phục vụ (cũ)
+X 招呼|zhāo hu|chào hỏi, đon đả
+X 麻利|má li|nhanh nhẹn
+X 沏上|qī shàng|pha (trà)
+X 壶|hú|ấm
+X 花茶|huā chá|trà hoa
+X 老人们|lǎo rén men|các cụ
+X 眯着|mī zhe|lim dim
+X 往事|wǎng shì|chuyện cũ
+X 不慌不忙|bù huāng bù máng|thong thả
+X 仿佛|fǎng fú|dường như
+X 打|dǎ|đánh, làm
+X 盹儿|dǔnr|giấc ngủ gật
+X 打盹儿|dǎ dǔnr|ngủ gật
+X 门外|mén wài|ngoài cửa
+X 门内|mén nèi|trong cửa
+X 高楼|gāo lóu|nhà cao tầng
+X 林立|lín lì|san sát
+X 车水马龙|chē shuǐ mǎ lóng|xe cộ như nước
+X 棋子|qí zǐ|quân cờ
+X 落|luò|rơi
+X 木|mù|gỗ
+X 盘|pán|bàn (cờ), đĩa
+X 清脆|qīng cuì|trong trẻo
+X 声响|shēng xiǎng|tiếng động
+X 感慨|gǎn kǎi|cảm khái
+X 掌柜|zhǎng guì|chủ quán (cũ)
+X 摆摆|bǎi bai|xua, vẫy
+X 发出|fā chū|phát ra
+X 慢走|màn zǒu|đi cẩn thận (lời tiễn)
+X 回头|huí tóu|lát nữa, hẹn dịp
+X 似的|shì de|như thể
+X 轻轻|qīng qīng|khe khẽ
+X 开着|kāi zhe|đang mở, đang sôi
+X 高楼大厦|gāo lóu dà shà|nhà cao tầng
+X 熙熙攘攘|xī xī rǎng rǎng|tấp nập
+X 栩栩如生|xǔ xǔ rú shēng|sống động như thật
+X 地道|dì dao|chính gốc, chuẩn vị
+X 悠闲|yōu xián|thong dong

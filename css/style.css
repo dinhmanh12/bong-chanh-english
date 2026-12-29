@@ -237,3 +237,8 @@ dialog{border:0;border-radius:34px 34px 34px 8px;padding:26px;width:min(560px,10
 .pjs{margin:10px 0 0;padding-left:22px;display:grid;gap:8px}
 .gm .ms{padding:6px 0 0;display:flex;align-items:center;gap:8px}
 .pp td a{font-weight:600}
+
+/* Dải dẫn sang trang tiếng Trung */
+.zhband{background:linear-gradient(100deg,#7d1a1a,#c8281f 60%,#e2621a)}.zhband a{display:flex;align-items:center;gap:28px;padding-block:30px;color:#fff;text-decoration:none;flex-wrap:wrap}
+.zhband .zl{display:flex;gap:10px}.zhband i{font:700 30px/64px "Kaiti SC",KaiTi,"Noto Sans SC",serif;width:64px;height:64px;border-radius:26px;background:#f4b431;color:#7d1a1a;text-align:center;transform-origin:50% -20px;animation:zsw 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.8s)}
+.zhband .zt{flex:1 1 300px;font-size:18px}.zhband b{display:block;font:800 28px/1.25 var(--disp)}@keyframes zsw{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}@media(prefers-reduced-motion:reduce){.zhband i{animation:none}}

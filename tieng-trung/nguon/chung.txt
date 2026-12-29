@@ -1,0 +1,55 @@
+X 王|Wáng|(họ) Vương
+X 小王|Xiǎo Wáng|Tiểu Vương (cách gọi thân mật)
+X 小兰|Xiǎo Lán|Lan (tên người)
+X 小明|Xiǎo Míng|Minh (tên người)
+X 您好|nín hǎo|xin chào (lễ phép)
+X 你们好|nǐ men hǎo|chào các bạn
+X 没|méi|không, chưa
+X 吃饭|chī fàn|ăn cơm
+X 回家|huí jiā|về nhà
+X 面条|miàn tiáo|mì sợi
+X 杯|bēi|cốc, chén (lượng từ)
+X 火车站|huǒ chē zhàn|ga tàu hoả
+X 好玩|hǎo wán|vui, thú vị
+X 打球|dǎ qiú|chơi bóng
+X 每天|měi tiān|mỗi ngày
+X 公共汽车|gōng gòng qì chē|xe buýt
+X 唱歌|chàng gē|hát
+X 女孩子|nǚ hái zi|cô gái, bé gái
+X 服务员|fú wù yuán|người phục vụ
+X 有时候|yǒu shí hou|có lúc, đôi khi
+X 找到|zhǎo dào|tìm thấy
+X 家里人|jiā lǐ rén|người trong nhà
+X 小狗|xiǎo gǒu|chó con
+X 雨伞|yǔ sǎn|ô, dù
+X 照相机|zhào xiàng jī|máy ảnh
+X 越来越|yuè lái yuè|ngày càng
+X 刮风|guā fēng|nổi gió
+X 爬山|pá shān|leo núi
+X 绿|lǜ|xanh lá
+X 英语|Yīng yǔ|tiếng Anh
+X 刷牙|shuā yá|đánh răng
+X 每个|měi gè|mỗi (cái, người)
+X 不少|bù shǎo|không ít
+X 抽烟|chōu yān|hút thuốc
+X 垃圾桶|lā jī tǒng|thùng rác
+X 不能|bù néng|không thể
+X 一趟|yī tàng|một chuyến
+X 点儿|diǎnr|một chút
+X 塑料袋|sù liào dài|túi ni lông
+X 有人|yǒu rén|có người
+X 话|huà|lời nói
+X 主|zhǔ|chính, chủ yếu
+X 一方面|yī fāng miàn|một mặt
+X 另一方面|lìng yī fāng miàn|mặt khác
+X 搬运|bān yùn|vận chuyển
+X 科学家|kē xué jiā|nhà khoa học
+X 大雪|dà xuě|tuyết lớn
+X 嘲讽|cháo fěng|châm chọc
+X 拉近|lā jìn|kéo lại gần
+X 失衡|shī héng|mất cân bằng
+X 两面|liǎng miàn|hai mặt
+X 韵律|yùn lǜ|vần luật
+X 凝练|níng liàn|cô đọng
+X 审慎|shěn shèn|thận trọng
+X 翻一番|fān yī fān|tăng gấp đôi

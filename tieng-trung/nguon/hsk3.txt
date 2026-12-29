@@ -1,0 +1,415 @@
+@ 把手机放在桌子上 | Việc nhà
+O Dùng câu 把 để sai khiến và kể việc xử lý đồ vật; Nói về việc nhà
+V 把 放 打扫 干净 洗澡 冰箱 盘子 筷子 碗 搬 客人 马上 关 灯 空调 刚才
+D 妈妈: 阿明，客人 马上 就 到 了，你 把 房间 打扫 干净 了 吗？ = Minh ơi, khách sắp đến rồi, con dọn phòng sạch chưa?
+D 阿明: 我 刚才 已经 打扫 了。还 要 做 什么？ = Con vừa dọn rồi ạ. Còn phải làm gì nữa ạ?
+D 妈妈: 你 把 水果 从 冰箱 里 拿 出来，洗 一 洗。 = Con lấy hoa quả trong tủ lạnh ra rửa đi.
+D 阿明: 好。盘子 放 在 哪儿？ = Vâng. Đĩa để ở đâu ạ?
+D 妈妈: 把 盘子 和 筷子 都 放 在 桌子 上。别 把 碗 打 坏 了！ = Để đĩa và đũa lên bàn. Đừng làm vỡ bát nhé!
+D 阿明: 妈妈，太 热 了，我 把 空调 打开 吧？ = Mẹ ơi, nóng quá, con bật điều hoà nhé?
+D 妈妈: 打开 吧。对 了，把 你 的 书包 也 拿 走。 = Bật đi. À, mang cả cặp sách của con đi chỗ khác nữa.
+D 阿明: 知道 了！有人 在 敲 门，客人 来 了！ = Con biết rồi! Có người gõ cửa, khách đến rồi!
+G Câu chữ 把
+= Chủ ngữ + 把 + vật + động từ + thành phần khác
+- Dùng khi tác động lên một vật cụ thể làm nó đổi chỗ hoặc đổi trạng thái.
+- Động từ không đứng một mình: phải có 了, bổ ngữ kết quả hoặc nơi chốn đi sau.
+- 不, 没, 别 đứng trước 把.
+> 我 把 作业 做 完 了。 = Mình làm xong bài tập rồi.
+> 他 没 把 门 关 上。 = Anh ấy không đóng cửa.
+G 把 … 放 在 …
+= 把 + vật + động từ + 在 / 到 / 给 + nơi hoặc người
+- Loại câu này gần như bắt buộc dùng 把.
+> 请 把 书 放 在 桌子 上。 = Hãy để sách lên bàn.
+> 把 手机 给 我。 = Đưa điện thoại cho mình.
+Q 请___门关上。 / 把 / 被 / 比 / 让我 | Tác động lên vật cụ thể: 把.
+Q Câu nào đúng? / 我没把作业做完。 / 我把作业没做完。 / 我把没作业做完。 / 没我把作业做完。 | 没 đứng trước 把.
+Q 我把衣服洗___了。 / 干净 / 高兴 / 漂亮 / 聪明 | Giặt sạch: 洗干净.
+Q Câu nào sai? / 我把书看。 / 我把书看完了。 / 我把书放在这儿。 / 我把书给他了。 | Động từ trong câu 把 không đứng một mình.
+Q 水果在___里，很凉。 / 冰箱 / 空调 / 盘子 / 灯 | Tủ lạnh: 冰箱.
+R 妈妈为什么让阿明打扫房间？ / 客人要来 / 房间太热 / 他要考试 / 他们要搬家 | 客人马上就到了.
+R 盘子应该放在哪儿？ / 桌子上 / 冰箱里 / 椅子上 / 厨房里 | 都放在桌子上.
+W Viết 6 câu chữ 把 dặn em trai hoặc em gái dọn nhà.
+X 敲|qiāo|gõ
+X 书包|shū bāo|cặp sách
+X 坏|huài|hỏng, vỡ; xấu
+X 有人|yǒu rén|có người
+X 凉|liáng|mát, nguội
+X 搬家|bān jiā|chuyển nhà
+X 厨房|chú fáng|nhà bếp
+
+@ 蛋糕被谁吃了？ | Câu bị động
+O Hiểu và dùng câu 被; Kể chuyện không may
+V 被 蛋糕 雨伞 忘记 借 还{huán} 丢 生气 弄 照相机 奇怪 一定 可能 起来 自己
+D 小兰: 真 奇怪，我 的 蛋糕 被 谁 吃 了？ = Lạ thật, bánh của mình bị ai ăn mất rồi?
+D 阿明: 不 是 我！可能 是 被 你 弟弟 吃 了。 = Không phải mình! Có thể bị em trai bạn ăn rồi.
+D 小兰: 他 去 上课 了，一定 不 是 他。 = Nó đi học rồi, chắc chắn không phải nó.
+D 阿明: 你 看，桌子 下面 有 什么？ = Bạn nhìn xem, dưới bàn có gì kìa?
+D 小兰: 啊！蛋糕 被 小 猫 弄 到 地上 了！ = A! Bánh bị con mèo làm rơi xuống đất rồi!
+D 阿明: 别 生气，我 请 你 吃 新 的。 = Đừng giận, mình mời bạn cái mới.
+D 小兰: 好 吧。外面 下雨 了，你 带 伞 了 吗？ = Thôi được. Ngoài trời mưa rồi, bạn mang ô không?
+D 阿明: 我 的 伞 被 同学 借 走 了，他 还 没 还{huán} 我。 = Ô của mình bị bạn cùng lớp mượn mất rồi, nó vẫn chưa trả.
+G Câu chữ 被
+= Vật + 被 + (người làm) + động từ + thành phần khác
+- Có thể bỏ người làm: 蛋糕 被 吃 了.
+- Thường dùng cho việc không mong muốn. Khi nói có thể thay bằng 叫 hoặc 让.
+> 自行车 被 他 骑 走 了。 = Xe đạp bị cậu ấy đi mất rồi.
+> 手机 没 被 弄 坏。 = Điện thoại không bị hỏng.
+G Đổi qua lại 把 và 被
+= A 把 B + động từ … ↔ B 被 A + động từ …
+> 小 猫 把 鱼 吃 了。 = Mèo con ăn mất cá rồi.
+> 鱼 被 小 猫 吃 了。 = Cá bị mèo con ăn mất rồi.
+Q 我的书___弟弟拿走了。 / 被 / 把 / 比 / 给我 | Vật đứng đầu, bị tác động: 被.
+Q Đổi 他把水喝完了 thành câu 被: / 水被他喝完了 / 他被水喝完了 / 水把他喝完了 / 被水他喝完了 | B 被 A + động từ.
+Q 雨伞被我___在车上了。(để quên) / 忘 / 借 / 还 / 带 | Để quên: 忘在.
+Q 我___他一本书，明天要还给他。 / 跟他借了 / 还了 / 送了 / 卖了 | Mai phải trả nên là đã mượn.
+Q 他今天没来，___是病了。 / 可能 / 忘记 / 奇怪 / 自己 | Phỏng đoán: 可能.
+R 蛋糕到底怎么了？ / 被小猫弄到地上了 / 被阿明吃了 / 被弟弟吃了 / 被小兰扔了 | 被小猫弄到地上了.
+R 阿明的伞在哪儿？ / 在同学那儿 / 在家里 / 在小兰家 / 丢了 | 被同学借走了.
+W Kể một chuyện không may của em bằng 5 câu, có ít nhất 3 câu 被.
+X 下面|xià miàn|phía dưới
+X 地上|dì shang|trên mặt đất
+X 伞|sǎn|ô, dù
+X 扔|rēng|vứt, ném
+X 到底|dào dǐ|rốt cuộc
+
+@ 天气越来越冷了 | Bốn mùa
+O Nói sự thay đổi dần; Tả mùa và khí hậu
+V 越来越 季节 春天 夏天 秋天 冬天 变化 刮风 太阳 月亮 草 树 爬山 选择 绿 除了
+D 阿明: 天气 越来越 冷 了，冬天 快 来 了。 = Trời càng ngày càng lạnh, mùa đông sắp đến rồi.
+D 小兰: 是 啊。北京 的 冬天 比 河内 冷 得 多。 = Ừ. Mùa đông Bắc Kinh lạnh hơn Hà Nội nhiều.
+D 阿明: 你 最 喜欢 哪个 季节？ = Bạn thích mùa nào nhất?
+D 小兰: 秋天。秋天 不 冷 也 不 热，树叶 都 变 黄 了，很 漂亮。 = Mùa thu. Mùa thu không lạnh cũng không nóng, lá cây vàng hết, rất đẹp.
+D 阿明: 除了 秋天，你 还 喜欢 什么 季节？ = Ngoài mùa thu, bạn còn thích mùa nào?
+D 小兰: 我 还 喜欢 春天，草 绿 了，花 也 开 了。 = Mình còn thích mùa xuân, cỏ xanh, hoa cũng nở.
+D 阿明: 秋天 最 适合 爬山。这个 周末 一起 去 吧？ = Mùa thu hợp leo núi nhất. Cuối tuần này cùng đi nhé?
+D 小兰: 好 啊！要是 不 刮风，我们 就 去。 = Hay đấy! Nếu không có gió thì mình đi.
+G 越来越 và 越 … 越 …
+= 越来越 + tính từ: ngày càng
+= 越 + A + 越 + B: càng A càng B
+> 她 的 汉语 越来越 好。 = Tiếng Trung của cô ấy ngày càng tốt.
+> 雨 越 下 越 大。 = Mưa càng lúc càng to.
+G 除了 … 还 / 都 …
+= 除了 A (以外)，还 / 也 B: ngoài A còn có B
+= 除了 A (以外)，都 …: trừ A ra, tất cả đều
+- Chỉ khác một chữ 还 hay 都 mà nghĩa ngược nhau.
+> 除了 汉语，他 还 会 说 英语。 = Ngoài tiếng Trung, anh ấy còn biết tiếng Anh.
+> 除了 小王，大家 都 来 了。 = Trừ Tiểu Vương, mọi người đều đến rồi.
+G 要是 / 如果 … 就 …
+= 如果 / 要是 + điều kiện, (chủ ngữ) + 就 + kết quả
+- 就 đứng sau chủ ngữ của vế hai.
+> 如果 下雨，我 就 不 去。 = Nếu mưa thì mình không đi.
+Q 天气___热了，夏天来了。 / 越来越 / 比较越 / 更越 / 太越 | Ngày càng: 越来越.
+Q 雨越下___大。 / 越 / 更 / 很 / 最 | Cặp 越…越….
+Q 除了星期天，我每天___上班。 / 都 / 还 / 也不 / 再 | Trừ chủ nhật, ngày nào cũng: 都.
+Q 如果你忙，我___自己去。 / 就 / 才 / 又 / 都 | Cặp 如果…就….
+Q 春、夏、秋、冬是四个___。 / 季节 / 天气 / 月亮 / 变化 | Mùa: 季节.
+R 小兰为什么喜欢秋天？ / 不冷不热，很漂亮 / 可以游泳 / 花都开了 / 常常下雪 | 不冷也不热，很漂亮.
+R 什么时候他们就不去爬山？ / 刮风的时候 / 下雪的时候 / 太冷的时候 / 周末的时候 | 要是不刮风就去.
+W Viết về mùa em thích nhất, 6 câu, có 越来越 và 除了.
+X 河内|Hé nèi|Hà Nội
+X 树叶|shù yè|lá cây
+X 适合|shì hé|thích hợp, hợp với
+X 变|biàn|biến đổi, trở nên
+X 黄|huáng|vàng
+X 是啊|shì a|đúng thế
+X 如果|rú guǒ|nếu
+X 要是|yào shi|nếu (khẩu ngữ)
+
+@ 你是怎么来的？ | Hỏi rõ một việc đã xảy ra
+O Dùng 是…的 để nhấn mạnh thời gian, nơi chốn, cách thức; Kể chuyến đi
+V 行李 护照 地铁 司机 出租车 结束 参加 会议 经理 终于 饿 渴 一般 层 电梯
+D 经理: 欢迎 欢迎！你 是 什么 时候 到 的？ = Chào mừng, chào mừng! Anh đến lúc nào thế?
+D 阿明: 我 是 昨天 晚上 到 的。 = Tôi đến tối hôm qua.
+D 经理: 你 是 怎么 来 的？坐 飞机 来 的 吗？ = Anh đến bằng gì? Đi máy bay à?
+D 阿明: 不 是，我 是 坐 火车 来 的。火车 票 比较 便宜。 = Không, tôi đi tàu hoả. Vé tàu tương đối rẻ.
+D 经理: 从 火车站 到 宾馆，你 是 一个人 来 的 吗？ = Từ ga đến khách sạn, anh đi một mình à?
+D 阿明: 是，我 打 了 一 辆 出租车。司机 很 热情，还 帮 我 拿 行李。 = Vâng, tôi gọi một chiếc taxi. Bác tài rất nhiệt tình, còn xách hành lý giúp tôi.
+D 经理: 会议 在 八 层，我们 坐 电梯 上去 吧。 = Cuộc họp ở tầng tám, mình đi thang máy lên nhé.
+D 阿明: 好。会议 几 点 结束？我 有点儿 饿 了。 = Vâng. Mấy giờ họp xong ạ? Tôi hơi đói rồi.
+G Cấu trúc 是 … 的
+= Chủ ngữ + 是 + thời gian / nơi chốn / cách thức + động từ + 的
+- Việc đã xảy ra rồi, người nghe chỉ hỏi rõ khi nào, ở đâu, bằng cách nào, với ai.
+- Có thể bỏ 是, nhưng không bỏ 的. Phủ định: 不 是 … 的.
+> 我 是 2020 年 开始 学 汉语 的。 = Mình bắt đầu học tiếng Trung từ năm 2020.
+> 这 件 衣服 是 在 哪儿 买 的？ = Chiếc áo này mua ở đâu vậy?
+G 才 và 就 với thời gian
+= Thời gian + 就: sớm, nhanh hơn dự tính
+= Thời gian + 才: muộn, chậm hơn dự tính
+- Câu có 才 thường không dùng 了 ở cuối.
+> 他 六 点 就 起床 了。 = Sáu giờ cậu ấy đã dậy rồi.
+> 他 十 点 才 起床。 = Mười giờ cậu ấy mới dậy.
+Q 你是___来的？坐地铁来的。 / 怎么 / 什么时候 / 哪儿 / 谁 | Trả lời cách đi nên hỏi 怎么.
+Q 我是在上海认识他___。 / 的 / 了 / 过 / 着 | Cấu trúc 是…的.
+Q 电影七点开始，他七点半___来。 / 才 / 就 / 再 / 都 | Đến muộn: 才.
+Q 我家很近，走五分钟___到了。 / 就 / 才 / 还 / 又 | Nhanh: 就.
+Q 办公室在十二___，我们坐电梯吧。 / 层 / 条 / 辆 / 种 | Tầng: 层.
+R 阿明是怎么来的？ / 坐火车 / 坐飞机 / 自己开车 / 坐船 | 我是坐火车来的.
+R 司机帮阿明做了什么？ / 拿行李 / 买票 / 找宾馆 / 打电话 | 还帮我拿行李.
+W Kể một chuyến đi của em, dùng ít nhất 4 câu 是…的.
+X 宾馆|bīn guǎn|khách sạn
+X 上去|shàng qù|đi lên
+X 一个人|yí gè rén|một mình; một người
+X 热情|rè qíng|nhiệt tình
+X 欢迎|huān yíng|hoan nghênh, chào mừng
+X 比较|bǐ jiào|tương đối; so sánh
+
+@ 我对历史感兴趣 | Sở thích và môn học
+O Nói quan tâm đến điều gì; Nói hai mặt cùng lúc với 不但…而且
+V 对 感兴趣 历史 数学 体育 音乐 文化 不但 而且 聪明 努力 水平 提高 比赛 其实 影响
+D 小兰: 你 最近 在 看 什么 书？ = Dạo này bạn đang đọc sách gì?
+D 阿明: 一 本 关于 中国 历史 的 书。我 对 历史 很 感 兴趣。 = Một quyển về lịch sử Trung Quốc. Mình rất hứng thú với lịch sử.
+D 小兰: 历史 不 难 吗？ = Lịch sử không khó à?
+D 阿明: 其实 不 难。这 本 书 不但 有意思，而且 写 得 很 简单。 = Thật ra không khó. Quyển này không những hay mà còn viết rất đơn giản.
+D 小兰: 我 对 音乐 更 感 兴趣。下 个 月 我 要 参加 唱歌 比赛。 = Mình thích âm nhạc hơn. Tháng sau mình sẽ dự thi hát.
+D 阿明: 真 的？你 是 从 什么 时候 开始 学 唱歌 的？ = Thật à? Bạn bắt đầu học hát từ khi nào?
+D 小兰: 小时候 就 开始 了。这 对 我 学 汉语 也 很 有 帮助。 = Từ hồi nhỏ. Việc này cũng giúp mình học tiếng Trung nhiều.
+D 阿明: 对，唱 中文 歌 能 提高 听力 水平。 = Đúng, hát bài tiếng Trung giúp nâng khả năng nghe.
+G 对 … 感 兴趣
+= Chủ ngữ + 对 + chủ đề + (很) 感 兴趣
+- 对 còn đi với 有 帮助, 有 影响, 好, 热情.
+> 我 对 体育 不 感 兴趣。 = Mình không hứng thú với thể thao.
+> 运动 对 身体 很 好。 = Vận động rất tốt cho sức khoẻ.
+G 不但 … 而且 …
+= Chủ ngữ + 不但 A，而且 (还 / 也) B
+- Hai vế khác chủ ngữ thì 不但 đứng trước chủ ngữ thứ nhất.
+> 她 不但 聪明，而且 很 努力。 = Cô ấy không những thông minh mà còn rất chăm chỉ.
+G 关于 nghĩa là "về"
+= 关于 + chủ đề + 的 + danh từ
+> 我 想 买 一 本 关于 茶 的 书。 = Mình muốn mua một quyển sách về trà.
+Q 他___音乐很感兴趣。 / 对 / 给 / 把 / 向 | 对…感兴趣.
+Q 她不但会唱歌，___会跳舞。 / 而且 / 但是 / 所以 / 或者 | Cặp 不但…而且….
+Q 这是一本___中国文化的书。 / 关于 / 对于我 / 除了 / 为了 | Sách về…: 关于.
+Q 多听多说能___汉语水平。 / 提高 / 影响 / 结束 / 参加 | Nâng cao trình độ: 提高水平.
+Q 睡得太少对身体有___。(không tốt) / 影响 / 比赛 / 兴趣 / 文化 | Có ảnh hưởng: 有影响.
+R 阿明觉得那本历史书怎么样？ / 又有意思又简单 / 太难了 / 没意思 / 很贵 | 不但有意思，而且写得很简单.
+R 小兰下个月要做什么？ / 参加唱歌比赛 / 参加数学比赛 / 去中国旅游 / 开始学唱歌 | 参加唱歌比赛.
+W Viết 6 câu về môn học em thích và lý do.
+X 感|gǎn|cảm thấy
+X 兴趣|xìng qù|hứng thú
+X 最近|zuì jìn|gần đây
+X 小时候|xiǎo shí hou|hồi nhỏ
+X 听力|tīng lì|khả năng nghe
+X 中文|zhōng wén|tiếng Trung
+X 唱|chàng|hát
+X 关于|guān yú|về, liên quan đến
+X 简单|jiǎn dān|đơn giản
+X 真的|zhēn de|thật à, thật sự
+
+@ 我听不清楚 | Bổ ngữ khả năng
+O Nói làm được hay không làm được; Xử lý khi nghe điện thoại không rõ
+V 清楚 声音 地图 眼镜 记得 相信 简单 楼 附近 银行 教 半天 重要 告诉
+D 阿明: 喂？小兰，你 说 什么？我 听 不 清楚。 = A lô? Lan ơi, bạn nói gì cơ? Mình nghe không rõ.
+D 小兰: 我 说，我 找 不 到 你 家！ = Mình nói là mình không tìm được nhà bạn!
+D 阿明: 你 现在 在 哪儿？看 得 见 银行 吗？ = Bạn đang ở đâu? Có nhìn thấy ngân hàng không?
+D 小兰: 看 得 见，银行 就 在 我 前面。 = Nhìn thấy, ngân hàng ở ngay trước mặt mình.
+D 阿明: 我 家 在 银行 后面 的 楼 里，五 层。 = Nhà mình ở toà nhà sau ngân hàng, tầng năm.
+D 小兰: 电梯 坏 了，五 层 我 走 不 上去 啊！ = Thang máy hỏng rồi, tầng năm mình không leo nổi đâu!
+D 阿明: 慢慢 走，我 下去 接 你。你 拿 的 东西 多 吗？ = Đi từ từ thôi, mình xuống đón bạn. Bạn mang nhiều đồ không?
+D 小兰: 很 多，我 一个人 拿 不 了{liǎo}！ = Nhiều lắm, một mình mình không mang hết được!
+G Bổ ngữ khả năng
+= Động từ + 得 + kết quả / hướng: làm được
+= Động từ + 不 + kết quả / hướng: không làm được
+- 听 不 懂 nghe không hiểu nổi, khác 没 听 懂 (lần đó đã không hiểu).
+> 你 看 得 清楚 黑板 吗？ = Bạn nhìn rõ bảng không?
+> 作业 太 多，我 今天 做 不 完。 = Bài tập nhiều quá, hôm nay mình làm không hết.
+G Động từ + 得 了 / 不 了
+= Động từ + 得 了 / 不 了 (liǎo)
+- Nói có đủ sức, đủ điều kiện làm hay không.
+> 这么 多 菜，我们 吃 不 了{liǎo}。 = Nhiều món thế này, chúng mình ăn không hết.
+Q 声音太小，我听不___。 / 清楚 / 完了 / 上去 / 干净 | Nghe không rõ: 听不清楚.
+Q 这么多饭，我一个人吃___。 / 不了 / 不懂 / 不见 / 不起来 | Ăn không hết: 吃不了.
+Q 没有眼镜，他看不___黑板上的字。 / 见 / 懂了 / 到了 / 上 | Nhìn không thấy: 看不见.
+Q 这本书很简单，我看___懂。 / 得 / 不 / 没 / 的 | Đọc hiểu được: 看得懂.
+Q Câu nào nghĩa là "Mình làm không xong"? / 我做不完。 / 我不做完。 / 我没做。 / 我做完了。 | Bổ ngữ khả năng: động từ + 不 + 完.
+R 阿明家在哪儿？ / 银行后面的楼里 / 银行前面 / 银行里 / 学校附近 | 在银行后面的楼里.
+R 小兰为什么拿不了？ / 东西太多 / 她病了 / 她没有时间 / 电梯太小 | Đồ nhiều quá, một mình không mang hết.
+W Viết hội thoại bạn bị lạc đường gọi điện cho em, 8 câu.
+X 前面|qián miàn|phía trước
+X 后面|hòu miàn|phía sau
+X 下去|xià qù|đi xuống
+X 接|jiē|đón; nghe (điện thoại)
+X 慢慢|màn màn|từ từ
+X 不了|bù liǎo|không nổi, không hết
+X 得见|de jiàn|(nhìn) thấy được
+
+@ 看病 | Ở bệnh viện
+O Kể triệu chứng, nghe lời dặn; Dùng 必须, 一 … 就 …
+V 疼 发烧 感冒 鼻子 耳朵 脚 腿 检查 必须 药 注意 健康 舒服 刷牙 忘记 几乎
+D 医生: 你 哪儿 不 舒服？ = Cháu khó chịu ở đâu?
+D 阿明: 我 头 疼，鼻子 也 不 舒服，昨天 晚上 开始 发烧。 = Cháu đau đầu, mũi cũng khó chịu, tối qua bắt đầu sốt ạ.
+D 医生: 我 给 你 检查 一下。嘴 张开，说 "啊"。 = Để cô khám cho cháu. Há miệng ra, nói "a" nào.
+D 阿明: 医生，我 的 病 严重 吗？ = Bác sĩ ơi, bệnh cháu có nặng không ạ?
+D 医生: 不 用 担心，只是 感冒。最近 天气 变化 大，一 不 注意 就 会 生病。 = Không cần lo, chỉ là cảm thôi. Dạo này thời tiết thay đổi nhiều, hễ không chú ý là ốm ngay.
+D 阿明: 要 打针 吗？我 最 怕 打针 了。 = Có phải tiêm không ạ? Cháu sợ tiêm nhất.
+D 医生: 不 用 打针。这个 药 一 天 吃 三 次，饭 后 吃。 = Không phải tiêm. Thuốc này uống ngày ba lần, uống sau bữa ăn.
+D 阿明: 明天 我 能 去 上学 吗？ = Mai cháu đi học được không ạ?
+D 医生: 你 必须 在 家 休息 两 天，多 喝 热 水。 = Cháu phải nghỉ ở nhà hai ngày, uống nhiều nước ấm.
+G 一 … 就 …
+= 一 + việc một + 就 + việc hai
+- "Hễ … là …" hoặc "vừa … đã …".
+> 我 一 回家 就 做 作业。 = Mình vừa về đến nhà là làm bài tập.
+> 他 一 喝 酒 就 脸 红。 = Anh ấy hễ uống rượu là đỏ mặt.
+G 必须, 得 và 不 用
+= 必须 / 得 (děi) + động từ: phải
+= 不 用 + động từ: không cần
+- Phủ định của "phải" là 不 用, không phải 不 必须.
+> 我 得{děi} 走 了。 = Mình phải đi rồi.
+> 你 不 用 来 接 我。 = Bạn không cần đến đón mình.
+Q 他一下课___回家了。 / 就 / 才 / 还 / 也 | Cặp 一…就….
+Q 你发烧了，___去医院。 / 必须 / 不用 / 别 / 几乎 | Phải: 必须.
+Q 今天是星期天，___早起。 / 不用 / 必须 / 不能 / 得 | Không cần: 不用.
+Q 我___疼，不能走路。 / 腿 / 鼻子 / 耳朵 / 嘴 | Không đi được vì đau chân.
+Q 这个药一天吃三___。 / 次 / 个 / 遍天 / 条 | Ba lần: 三次.
+R 阿明得了什么病？ / 感冒 / 腿疼 / 耳朵疼 / 没有病 | 只是感冒.
+R 药应该什么时候吃？ / 饭后 / 饭前 / 睡觉前 / 起床后 | 饭后吃.
+R 阿明要休息几天？ / 两天 / 三天 / 一天 / 不用休息 | 在家休息两天.
+W Viết lời dặn cho một bạn bị cảm, 5 câu có 必须, 不用, 一…就….
+X 头|tóu|đầu
+X 嘴|zuǐ|miệng
+X 张开|zhāng kāi|há ra, mở ra
+X 严重|yán zhòng|nghiêm trọng, nặng
+X 担心|dān xīn|lo lắng
+X 只是|zhǐ shì|chỉ là
+X 打针|dǎ zhēn|tiêm
+X 怕|pà|sợ
+X 上学|shàng xué|đi học
+X 脸红|liǎn hóng|đỏ mặt
+X 酒|jiǔ|rượu
+X 早起|zǎo qǐ|dậy sớm
+
+@ 为了实现梦想 | Kế hoạch và ước mơ
+O Nói mục đích với 为了; Nói lựa chọn với 还是 và 或者
+V 为了 决定 打算 毕业 机会 将来 愿意 需要 或者 还是 办法 同意 努力 出国 环境 公司
+D 老师: 你们 快 毕业 了，将来 有 什么 打算？ = Các em sắp tốt nghiệp rồi, tương lai định làm gì?
+D 小兰: 我 想 当 汉语 老师。为了 提高 水平，我 决定 去 中国 留学。 = Em muốn làm cô giáo tiếng Trung. Để nâng trình độ, em quyết định đi Trung Quốc du học.
+D 老师: 很 好！你 打算 去 北京 还是 上海？ = Rất tốt! Em định đi Bắc Kinh hay Thượng Hải?
+D 小兰: 去 北京 或者 上海 都 可以，我 还 没 决定。 = Đi Bắc Kinh hoặc Thượng Hải đều được ạ, em chưa quyết.
+D 老师: 阿明，你 呢？ = Minh, còn em?
+D 阿明: 我 想 先 工作 一 年，然后 再 读 大学。 = Em muốn đi làm một năm trước, sau đó mới học đại học ạ.
+D 老师: 你 爸爸 妈妈 同意 吗？ = Bố mẹ em đồng ý không?
+D 阿明: 他们 说，只要 我 努力，做 什么 都 可以。 = Bố mẹ em nói, chỉ cần em cố gắng thì làm gì cũng được.
+G 为了 chỉ mục đích
+= 为了 + mục đích, chủ ngữ + hành động
+- 为了 là "để"; 因为 là "vì" (lý do đã có).
+> 为了 身体 健康，他 每天 跑步。 = Để khoẻ mạnh, ngày nào anh ấy cũng chạy bộ.
+G 还是 và 或者
+= 还是: "hay" trong câu hỏi
+= 或者: "hoặc" trong câu kể
+> 你 喝 茶 还是 喝 咖啡？ = Bạn uống trà hay cà phê?
+> 茶 或者 咖啡 都 可以。 = Trà hoặc cà phê đều được.
+G 只要 … 就 / 都 …
+= 只要 + điều kiện đủ, 就 + kết quả
+- "Chỉ cần … là …".
+> 只要 你 来，我 就 高兴。 = Chỉ cần bạn đến là mình vui.
+Q ___学好汉语，他去了中国。 / 为了 / 因为 / 虽然 / 如果 | Mục đích: 为了.
+Q 你坐地铁___打车？ / 还是 / 或者 / 而且 / 但是 | Câu hỏi lựa chọn: 还是.
+Q 周末我看书___听音乐。 / 或者 / 还是 / 所以 / 除了 | Câu kể: 或者.
+Q ___有时间，我就去看你。 / 只要 / 虽然 / 为了 / 不但 | Chỉ cần: 只要…就….
+Q 我先做作业，___看电视。 / 然后 / 或者 / 其实 / 终于 | Trước, sau đó: 先…然后….
+R 小兰为什么要去中国？ / 为了提高汉语水平 / 为了旅游 / 为了找工作 / 因为朋友在那儿 | 为了提高水平，我决定去中国留学.
+R 阿明毕业以后先做什么？ / 工作 / 读大学 / 留学 / 休息 | 我想先工作一年.
+W Viết về ước mơ của em, 7 câu, có 为了 và 只要.
+X 当|dāng|làm (nghề)
+X 留学|liú xué|du học
+X 只要|zhǐ yào|chỉ cần
+X 然后|rán hòu|sau đó
+X 大学|dà xué|đại học
+X 打车|dǎ chē|gọi taxi, gọi xe
+X 梦想|mèng xiǎng|ước mơ
+X 实现|shí xiàn|thực hiện
+
+@ 春节快到了 | Tết và phong tục
+O Đọc, nói về ngày Tết; Tả vật được đặt, treo ở đâu
+V 节日 客厅 墙 画 新鲜 饺子 邻居 热闹 年轻 爷爷 奶奶 叔叔 习惯 重要 中间
+T 我 家 的 春节 = Tết ở nhà tôi
+D 春节 是 中国 和 越南 最 重要 的 节日。 = Tết Nguyên đán là ngày lễ quan trọng nhất của Trung Quốc và Việt Nam.
+D 春节 以前，每 家 都 要 把 房子 打扫 得 干干净净。 = Trước Tết, nhà nào cũng dọn nhà cửa sạch bong.
+D 我 家 的 门 上 贴着 红色 的 "福" 字，客厅 里 放着 很 多 花。 = Trên cửa nhà mình dán chữ "Phúc" màu đỏ, trong phòng khách bày rất nhiều hoa.
+D 春节 的 前 一 天 晚上，一家人 坐 在 一起 吃饭、聊天儿，非常 热闹。 = Tối trước Tết, cả nhà ngồi cùng nhau ăn cơm, trò chuyện, rất rộn ràng.
+D 中国 北方 人 习惯 吃 饺子，越南 人 习惯 吃 粽子。 = Người miền Bắc Trung Quốc quen ăn sủi cảo, người Việt Nam quen ăn bánh chưng.
+D 第二 天 早上，孩子们 穿着 新 衣服，对 爷爷 奶奶 说 "新年 快乐"。 = Sáng hôm sau, trẻ con mặc quần áo mới, nói "Chúc mừng năm mới" với ông bà.
+D 爷爷 奶奶 就 会 给 他们 红包。 = Ông bà sẽ lì xì cho các cháu.
+D 对 我 来 说，春节 不只 是 吃 好吃 的，更 重要 的 是 跟 家人 在 一起。 = Với mình, Tết không chỉ là ăn ngon, mà quan trọng hơn là được ở bên gia đình.
+G Câu tồn tại với 着
+= Nơi chốn + động từ + 着 + vật
+- Tả cảnh: ở đâu treo, đặt, dán, ngồi cái gì hoặc ai.
+> 墙 上 挂着 一 张 地图。 = Trên tường treo một tấm bản đồ.
+> 门口 站着 两 个 人。 = Ở cửa có hai người đứng.
+G Tính từ lặp lại
+= AABB: 干干净净, 高高兴兴
+= AA + 的: 大大 的, 红红 的
+- Nghe sinh động hơn. Không thêm 很 phía trước.
+> 她 有 一 双 大大 的 眼睛。 = Cô bé có đôi mắt to tròn.
+G 对 … 来 说
+= 对 + người + 来 说, + nhận định
+> 对 我 来 说，汉字 不 难。 = Với mình, chữ Hán không khó.
+Q 桌子上放___一瓶花。 / 着 / 过 / 得 / 在 | Câu tồn tại: động từ + 着.
+Q Dạng lặp nào đúng? / 高高兴兴 / 高兴高兴的 / 高兴兴 / 很高高兴兴 | Tính từ lặp AABB, không thêm 很.
+Q 对我___，学习最重要。 / 来说 / 来看 / 感兴趣 / 以后 | 对…来说.
+Q 中国北方人春节习惯吃___。 / 饺子 / 粽子 / 面包 / 蛋糕 | Bài đọc nói 北方人习惯吃饺子.
+Q 客厅的___上挂着一张画。 / 墙 / 地 / 灯 / 碗 | Treo trên tường.
+R 春节以前人们做什么？ / 打扫房子 / 给孩子红包 / 去旅游 / 吃粽子 | 把房子打扫得干干净净.
+R 谁给孩子们红包？ / 爷爷奶奶 / 老师 / 邻居 / 朋友 | 爷爷奶奶就会给他们红包.
+R "我"觉得春节什么最重要？ / 跟家人在一起 / 吃好吃的 / 穿新衣服 / 拿红包 | 更重要的是跟家人在一起.
+W Viết về Tết nhà em, 8 câu, có câu tồn tại với 着.
+X 春节|Chūn jié|Tết Nguyên đán
+X 贴|tiē|dán
+X 挂|guà|treo
+X 福|fú|phúc
+X 一家人|yì jiā rén|cả nhà
+X 聊天儿|liáo tiānr|trò chuyện
+X 北方|běi fāng|miền Bắc
+X 粽子|zòng zi|bánh ú, bánh chưng
+X 第二|dì èr|thứ hai (số thứ tự)
+X 新年|xīn nián|năm mới
+X 红包|hóng bāo|bao lì xì
+X 不只|bù zhǐ|không chỉ
+X 家人|jiā rén|người nhà
+X 房子|fáng zi|ngôi nhà
+X 双|shuāng|đôi
+X 干干净净|gān gān jìng jìng|sạch bong
+X 大大|dà dà|to, to tròn
+X 来说|lái shuō|(对…来说) đối với … mà nói
+
+@ 手机的好和坏 | Đọc và nêu ý kiến
+O Đọc bài nghị luận ngắn; Nêu ý kiến có hai mặt
+V 手机 方便 新闻 发现 认为 解决 关系 时候 上网 注意 世界 清楚 习惯 应该 见面
+T 离 不 开 手机 = Không rời được điện thoại
+D 现在，几乎 每个 人 都 有 手机。 = Bây giờ hầu như ai cũng có điện thoại di động.
+D 有 了 手机，我们 可以 看 新闻、买 东西、找 路，生活 越来越 方便。 = Có điện thoại, chúng ta có thể xem tin tức, mua đồ, tìm đường, cuộc sống ngày càng tiện lợi.
+D 但是，手机 也 带来 了 一些 问题。 = Nhưng điện thoại cũng mang đến một số vấn đề.
+D 有 的 人 吃饭 的 时候 看 手机，走 路 的 时候 也 看 手机。 = Có người ăn cơm xem điện thoại, đi đường cũng xem điện thoại.
+D 朋友 见面，大家 都 不 说话，只{zhǐ} 看 自己 的 手机。 = Bạn bè gặp nhau mà chẳng ai nói gì, chỉ xem điện thoại của mình.
+D 医生 发现，睡觉 前 看 手机 会 影响 睡觉，对 眼睛 也 不 好。 = Bác sĩ nhận thấy xem điện thoại trước khi ngủ ảnh hưởng giấc ngủ, cũng không tốt cho mắt.
+D 我 认为，手机 本来 没有 好 坏，重要 的 是 我们 怎么 用 它。 = Mình cho rằng điện thoại vốn không tốt không xấu, quan trọng là chúng ta dùng thế nào.
+D 吃饭 的 时候，请 把 手机 放下，跟 家人 说说话 吧。 = Khi ăn cơm, hãy đặt điện thoại xuống và trò chuyện với người nhà.
+G Nêu ý kiến
+= 我 认为 / 我 觉得 + nhận định
+- 认为 trang trọng hơn 觉得. Còn 以为 nghĩa là "cứ tưởng" (tưởng sai).
+> 我 认为 这个 办法 很 好。 = Tôi cho rằng cách này rất tốt.
+> 我 以为 今天 是 星期天。 = Mình cứ tưởng hôm nay là chủ nhật.
+G 有 的 … 有 的 …
+= 有 的 (人) + A, 有 的 (人) + B
+> 有 的 人 喜欢 茶，有 的 人 喜欢 咖啡。 = Có người thích trà, có người thích cà phê.
+G 重要 的 是 …
+= Tính từ + 的 + 是 + nội dung
+- Đưa điểm chính lên cuối câu cho nổi bật.
+> 重要 的 是 你 有 没有 努力。 = Quan trọng là bạn có cố gắng hay không.
+Q 我___他是中国人，其实他是日本人。 / 以为 / 认为 / 觉得很 / 发现 | Tưởng nhầm: 以为.
+Q 同学们有的唱歌，___跳舞。 / 有的 / 一边 / 又 / 还是 | Cặp 有的…有的….
+Q ___的是大家都来了。(vui là) / 高兴 / 很高兴 / 高兴地 / 高兴得 | Tính từ + 的是….
+Q 坐地铁又快又___。 / 方便 / 重要 / 清楚 / 简单话 | Tiện lợi: 方便.
+Q 这个问题很难___。 / 解决 / 发现着 / 见面 / 上网 | Giải quyết vấn đề: 解决问题.
+R 睡觉前看手机会怎么样？ / 影响睡觉 / 睡得更好 / 让人高兴 / 没有影响 | 会影响睡觉，对眼睛也不好.
+R "我"认为什么最重要？ / 怎么用手机 / 买贵的手机 / 不用手机 / 每天看新闻 | 重要的是我们怎么用它.
+R 哪个不是手机的好处？ / 对眼睛很好 / 看新闻 / 买东西 / 找路 | Bài nói 对眼睛也不好.
+W Em nghĩ học sinh có nên mang điện thoại đến lớp không? Viết 8 câu, nêu cả hai mặt.
+X 带来|dài lái|mang đến
+X 本来|běn lái|vốn dĩ
+X 放下|fàng xià|đặt xuống
+X 说说话|shuō shuo huà|trò chuyện một chút
+X 生活|shēng huó|cuộc sống
+X 有的|yǒu de|có (người, cái)
+X 日本|Rì běn|Nhật Bản
+X 好处|hǎo chù|ích lợi
+X 以为|yǐ wéi|cứ tưởng

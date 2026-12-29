@@ -16,3 +16,11 @@ Nội dung gốc nằm trong `js/data/`. Định dạng được ghi ở đầu 
 
 ## Nguồn
 Tên và thứ tự Unit theo khung sách Tiếng Anh 6–9 Global Success. Từ vựng kèm ví dụ, bài đọc, câu hỏi và giáo án được biên soạn riêng, không chép từ sách. Phông chữ Grandstander và Be Vietnam Pro theo giấy phép SIL OFL 1.1.
+
+
+## Trang tiếng Trung
+Nằm riêng trong `tieng-trung/`: 64 bài từ HSK 1 đến HSK 7-9, 11.079 từ, dữ liệu nét chữ, trò chơi và đề luyện.
+- Bài học soạn trong `tieng-trung/nguon/hsk1.txt` đến `hsk7.txt`, từ vựng trong `nguon/tu-vung/`. Sửa xong, chạy `python3 nguon/build.py` trong `tieng-trung/` để tạo lại `data/`.
+- Đổi js hoặc css thì tăng số `?v=` trong `tieng-trung/index.html`.
+- Trang dùng chung `css/style.css`, `css/fonts.css`, `js/art.js` với phần tiếng Anh.
+- Nguồn: danh sách từ HSK-3.0 và CC-CEDICT (CC BY-SA 4.0), Hán Việt hanviet-pinyin-words (MIT), Hanzi Writer (MIT), nét chữ Make Me a Hanzi (Arphic PL).

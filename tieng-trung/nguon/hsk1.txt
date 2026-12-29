@@ -1,0 +1,431 @@
+@ 你好 | Chào hỏi và làm quen
+O Chào, cảm ơn, tạm biệt đúng lúc; Hỏi thăm bằng câu có 吗
+V 你 您 好 我 他 她 们 吗 很 也 老师 谢谢 不客气 再见 对不起 没关系
+D 小明: 你好！ = Chào bạn!
+D 小兰: 你好！你 好 吗？ = Chào bạn! Bạn khoẻ không?
+D 小明: 我 很 好，谢谢。你 呢？ = Mình khoẻ, cảm ơn. Còn bạn?
+D 小兰: 我 也 很 好。 = Mình cũng khoẻ.
+D 小明: 她 是 你们 的 老师 吗？ = Cô ấy là cô giáo của các bạn à?
+D 小兰: 是。王 老师，您好！ = Đúng rồi. Em chào cô Vương ạ!
+D 小明: 老师 再见！ = Em chào cô ạ! (lúc ra về)
+G Câu hỏi với 吗
+= Câu kể + 吗？
+- Giữ nguyên trật tự câu kể, chỉ thêm 吗 ở cuối.
+- Trả lời bằng cách nhắc lại động từ hoặc tính từ: 好 / 不 好.
+> 你 好 吗？ = Bạn khoẻ không?
+> 他 是 老师 吗？ = Anh ấy là giáo viên à?
+G 很 đứng trước tính từ
+= Chủ ngữ + 很 + tính từ
+- Tiếng Trung không đặt 是 trước tính từ: nói 我 很 好, không nói 我 是 好.
+- 很 ở đây đọc nhẹ, không nhất thiết phải dịch là "rất".
+> 我 很 好。 = Mình khoẻ.
+> 他们 也 很 好。 = Họ cũng khoẻ.
+Q 你好___？ / 吗 / 呢 / 吧 / 的 | Hỏi "có phải không" thì thêm 吗 ở cuối câu.
+Q 我很好，你___？ / 呢 / 吗 / 很 / 也 | 你呢？ nghĩa là "còn bạn?".
+Q 我___好。(khoẻ) / 很 / 是 / 吗 / 们 | Trước tính từ dùng 很, không dùng 是.
+Q Gặp thầy giáo, em chào thế nào cho lễ phép? / 您好 / 你们 / 再见 / 没关系 | 您 là cách gọi kính trọng của 你.
+Q Có người nói 对不起, em đáp: / 没关系 / 不客气 / 谢谢 / 你好 | 没关系: không sao đâu. 不客气 dùng để đáp lại 谢谢.
+R 小兰好吗？ / 她很好 / 她不好 / 她是老师 / 她再见 | 小兰 nói 我也很好.
+R 王老师是谁的老师？ / 小兰的老师 / 小明的学生 / 小兰的妈妈 / 小明的朋友 | 小明 hỏi "cô giáo của các bạn", 小兰 đáp 是.
+W Viết 4 câu chào và hỏi thăm một người bạn mới.
+N Hai thanh 3 đi liền nhau thì tiếng đầu đọc thành thanh 2: 你好 viết nǐ hǎo nhưng đọc là ní hǎo.
+
+@ 你叫什么名字？ | Tên và quốc tịch
+O Hỏi và nói tên; Nói mình là người nước nào
+V 叫 什么 名字 是 不 哪 国 人 中国 学生 朋友 认识 高兴 谁 的
+D 安娜: 你好！你 叫 什么 名字？ = Chào bạn! Bạn tên là gì?
+D 阿明: 我 叫 阿明。你 呢？ = Mình tên là Minh. Còn bạn?
+D 安娜: 我 叫 安娜。你 是 哪 国 人？ = Mình tên là Anna. Bạn là người nước nào?
+D 阿明: 我 是 越南 人。你 是 中国 人 吗？ = Mình là người Việt Nam. Bạn là người Trung Quốc à?
+D 安娜: 不 是，我 是 法国 人。 = Không, mình là người Pháp.
+D 阿明: 她 是 谁？ = Bạn ấy là ai?
+D 安娜: 她 是 我 的 朋友，她 是 中国 人。 = Bạn ấy là bạn của mình, là người Trung Quốc.
+D 阿明: 认识 你们 很 高兴！ = Rất vui được làm quen với các bạn!
+G Câu với 是
+= A + 是 + B
+= A + 不 是 + B
+- 是 nối hai danh từ, không đổi theo ngôi hay theo thời gian.
+> 我 是 越南 人。 = Mình là người Việt Nam.
+> 她 不 是 学生。 = Cô ấy không phải học sinh.
+G Hỏi với 什么, 谁, 哪
+= Đặt từ hỏi đúng chỗ của câu trả lời
+- Không đảo trật tự, không thêm 吗.
+> 你 叫 什么 名字？ = Bạn tên là gì?
+> 他 是 谁？ = Anh ấy là ai?
+> 你 是 哪 国 人？ = Bạn là người nước nào?
+G 的 chỉ sở hữu
+= Người + 的 + người hoặc vật
+- Trật tự ngược với tiếng Việt: "bạn của tôi" là 我 的 朋友.
+- Với người thân, có thể bỏ 的: 我 妈妈.
+> 这 是 我 的 书。 = Đây là sách của tôi.
+Q 你叫___名字？ / 什么 / 谁 / 哪 / 吗 | Hỏi tên dùng 什么.
+Q 我___越南人。 / 是 / 很 / 叫 / 的 | Nối hai danh từ dùng 是.
+Q 他___是学生，他是老师。 / 不 / 没 / 吗 / 也 | Phủ định của 是 là 不是.
+Q "Bạn của tôi" là: / 我的朋友 / 朋友的我 / 我朋友的 / 的我朋友 | Người sở hữu + 的 + thứ thuộc về người đó.
+Q 她是___？她是我妈妈。 / 谁 / 什么 / 哪 / 吗 | Hỏi về người dùng 谁.
+R 阿明是哪国人？ / 越南人 / 中国人 / 法国人 / 美国人 | 阿明 nói 我是越南人.
+R 安娜是中国人吗？ / 不是，她是法国人 / 是，她是中国人 / 是，她是越南人 / 不是，她是美国人 | 安娜 nói 不是，我是法国人.
+W Giới thiệu bản thân bằng 4 câu: tên, quốc tịch, nghề nghiệp, một người bạn.
+X 阿明|Ā míng|Minh (tên người)
+X 安娜|Ān nà|Anna (tên người)
+X 越南|Yuè nán|Việt Nam
+X 法国|Fǎ guó|nước Pháp
+X 美国|Měi guó|nước Mỹ
+
+@ 我的家 | Gia đình tôi
+O Giới thiệu người trong nhà; Dùng 有 và 没有
+V 家 有 没有 口 几 爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 和 个 工作 医生 爱 没
+D 阿明: 你 家 有 几 口 人？ = Nhà bạn có mấy người?
+D 小兰: 我 家 有 四 口 人：爸爸、妈妈、哥哥 和 我。 = Nhà mình có bốn người: bố, mẹ, anh trai và mình.
+D 阿明: 你 爸爸 做 什么 工作？ = Bố bạn làm nghề gì?
+D 小兰: 他 是 医生。我 妈妈 是 老师。 = Bố mình là bác sĩ. Mẹ mình là giáo viên.
+D 阿明: 你 哥哥 也 工作 吗？ = Anh trai bạn cũng đi làm rồi à?
+D 小兰: 他 不 工作，他 是 大学 学生。你 有 哥哥 吗？ = Anh ấy chưa đi làm, anh ấy là sinh viên. Bạn có anh trai không?
+D 阿明: 我 没有 哥哥，我 有 一 个 妹妹。 = Mình không có anh trai, mình có một em gái.
+D 小兰: 我 很 爱 我 的 家。 = Mình rất yêu gia đình mình.
+G 有 và 没有
+= A + 有 + B
+= A + 没有 + B
+- Phủ định của 有 luôn là 没有, không bao giờ nói 不 有.
+> 我 有 一 个 弟弟。 = Mình có một em trai.
+> 他 没有 妹妹。 = Anh ấy không có em gái.
+G Số + lượng từ + danh từ
+= 一 / 两 / 三 … + 个 + danh từ
+- Giữa số và danh từ phải có lượng từ. 个 dùng được với nhiều loại danh từ.
+- Đếm số người trong gia đình thì dùng 口.
+- "Hai cái, hai người" là 两 个, không phải 二 个.
+> 两 个 朋友 = hai người bạn
+> 四 口 人 = bốn người (trong nhà)
+Q 我家___五口人。 / 有 / 是 / 在 / 很 | Nói nhà có bao nhiêu người dùng 有.
+Q 他___有哥哥。 / 没 / 不 / 是 / 很 | 有 phủ định bằng 没.
+Q 我有___个姐姐。(hai) / 两 / 二 / 几 / 口 | Trước lượng từ dùng 两.
+Q 你家有几___人？ / 口 / 本 / 个家 / 块 | Đếm người trong nhà dùng 口.
+Q 爸爸___妈妈都工作。 / 和 / 也 / 的 / 吗 | Nối hai danh từ dùng 和.
+R 小兰家有几口人？ / 四口人 / 三口人 / 五口人 / 两口人 | 我家有四口人.
+R 小兰的妈妈做什么工作？ / 老师 / 医生 / 学生 / 没有工作 | 我妈妈是老师.
+R 阿明有什么？ / 一个妹妹 / 一个哥哥 / 两个姐姐 / 一个弟弟 | 我有一个妹妹.
+W Viết 5 câu về gia đình em: mấy người, là những ai, làm nghề gì.
+
+@ 你多大了？ | Số đếm và tuổi
+O Đếm từ 0 đến 100; Hỏi tuổi người nhỏ, người bằng tuổi
+V 一 二 三 四 五 六 七 八 九 十 零 百 多 大 岁 今年 孩子 小 都 电话 号
+D 老师: 小朋友，你 几 岁 了？ = Bạn nhỏ ơi, cháu mấy tuổi rồi?
+D 孩子: 我 八 岁 了。 = Cháu tám tuổi rồi ạ.
+D 老师: 你 哥哥 今年 多 大？ = Anh cháu năm nay bao nhiêu tuổi?
+D 孩子: 他 今年 十五 岁。 = Anh cháu năm nay mười lăm tuổi ạ.
+D 老师: 你们 都 是 学生 吗？ = Hai anh em đều là học sinh à?
+D 孩子: 是，我们 都 是 学生。老师，您 多 大 了？ = Vâng, chúng cháu đều là học sinh. Cô bao nhiêu tuổi rồi ạ?
+D 老师: 我 今年 三十二 岁。 = Cô năm nay ba mươi hai tuổi.
+G Cách đọc số
+= 10 十, 11 十一, 20 二十, 25 二十五, 100 一百
+- Giống tiếng Việt: 25 là "hai mươi lăm", 二十五.
+- Số điện thoại đọc từng số một; số 1 thường đọc là yāo cho khỏi nhầm với 七.
+> 三十六 = ba mươi sáu
+> 一百 零 五 = một trăm linh năm
+G Hỏi tuổi
+= 你 几 岁？ (trẻ dưới 10 tuổi)
+= 你 多 大？ (bạn bè, người lớn)
+- Câu nói tuổi không cần 是: 我 十二 岁.
+- 了 ở cuối câu nghĩa là "rồi", báo tình hình đã đổi khác.
+> 你 今年 多 大 了？ = Năm nay bạn bao nhiêu tuổi rồi?
+> 我 妹妹 六 岁。 = Em gái mình sáu tuổi.
+G 都 nghĩa là "đều"
+= Chủ ngữ (nhiều người) + 都 + động từ
+- 都 đứng trước động từ, sau tất cả những người được nhắc tới.
+> 他们 都 很 高。 = Họ đều cao.
+> 我 和 他 都 是 学生。 = Mình và cậu ấy đều là học sinh.
+Q 47 viết là: / 四十七 / 四七 / 七十四 / 四百七 | Bốn mươi bảy: 四 + 十 + 七.
+Q 小朋友，你___岁了？ / 几 / 多 / 什么 / 哪 | Hỏi tuổi trẻ em dùng 几岁.
+Q 我今年十三___。 / 岁 / 口 / 个 / 号 | Đơn vị tuổi là 岁.
+Q 我们___是学生。 / 都 / 和 / 几 / 有 | "Đều" là 都, đứng trước động từ.
+Q Câu nào đúng? / 他今年二十岁。 / 他今年是岁二十。 / 他二十今年岁。 / 今年岁他二十。 | Chủ ngữ + thời gian + số + 岁.
+R 孩子今年几岁？ / 八岁 / 十五岁 / 三十二岁 / 十岁 | 我八岁了.
+R 谁今年十五岁？ / 孩子的哥哥 / 老师 / 孩子 / 老师的孩子 | 他今年十五岁 nói về anh trai.
+W Viết tuổi của từng người trong nhà em, mỗi người một câu.
+X 小朋友|xiǎo péng yǒu|bạn nhỏ, em bé
+
+@ 今天几号？ | Ngày, tháng, thứ
+O Nói ngày tháng năm; Hẹn bạn vào một ngày
+V 今天 明天 昨天 年 月 日 号 星期 星期天 生日 去 学校 看 电影 吧
+D 小兰: 今天 几 月 几 号？ = Hôm nay ngày mấy tháng mấy?
+D 阿明: 今天 五 月 九 号。 = Hôm nay ngày 9 tháng 5.
+D 小兰: 明天 是 星期几？ = Ngày mai là thứ mấy?
+D 阿明: 明天 是 星期六。明天 是 我 的 生日！ = Ngày mai là thứ bảy. Ngày mai là sinh nhật mình!
+D 小兰: 是 吗？生日 快乐！明天 你 去 学校 吗？ = Thế à? Chúc mừng sinh nhật! Mai bạn có đến trường không?
+D 阿明: 明天 我 不 去 学校。 = Mai mình không đến trường.
+D 小兰: 我们 明天 去 看 电影 吧！ = Mai chúng mình đi xem phim đi!
+D 阿明: 好！ = Được!
+G Thứ tự ngày tháng
+= Năm + tháng + ngày + thứ (từ lớn đến nhỏ)
+- Ngược với tiếng Việt: ngày 9 tháng 5 là 五 月 九 号.
+- Năm đọc từng số: 2026 là 二 零 二 六 年.
+- Thứ hai là 星期一, thứ bảy là 星期六, chủ nhật là 星期天.
+> 今天 十二 月 三 号。 = Hôm nay ngày 3 tháng 12.
+> 昨天 是 星期三。 = Hôm qua là thứ tư.
+G Từ chỉ thời gian đứng trước động từ
+= Chủ ngữ + thời gian + động từ
+= Thời gian + chủ ngữ + động từ
+- Không để thời gian ở cuối câu như tiếng Việt "tôi đi ngày mai".
+> 我 明天 去 学校。 = Mai mình đến trường.
+> 昨天 我 没 去。 = Hôm qua mình không đi.
+G 吧 để rủ rê
+= Câu + 吧
+- Làm câu nói nhẹ nhàng, nghĩa là "nhé, đi".
+> 我们 去 吧！ = Mình đi thôi!
+Q "Ngày 20 tháng 11" là: / 十一月二十号 / 二十号十一月 / 二十月十一号 / 十一号二十月 | Tháng trước, ngày sau.
+Q 今天星期五，明天___。 / 星期六 / 星期四 / 星期天 / 星期一 | Sau 星期五 là 星期六.
+Q 我们看电影___！ / 吧 / 吗 / 的 / 几 | Rủ rê dùng 吧.
+Q Câu nào đúng trật tự? / 我明天去学校。 / 我去学校明天。 / 去我学校明天。 / 明天学校我去。 | Thời gian đứng trước động từ.
+Q "Thứ hai" trong tiếng Trung là: / 星期一 / 星期二 / 星期三 / 星期天 | Người Trung Quốc đếm thứ hai là ngày thứ nhất.
+R 阿明的生日是几月几号？ / 五月十号 / 五月九号 / 九月五号 / 十月五号 | Hôm nay 9/5, ngày mai là sinh nhật nên là 10/5.
+R 他们明天做什么？ / 看电影 / 去学校 / 工作 / 看书 | 我们明天去看电影吧.
+W Viết hôm nay là ngày mấy, thứ mấy, và mai em làm gì.
+X 快乐|kuài lè|vui vẻ
+X 星期几|xīng qī jǐ|thứ mấy
+X 星期三|xīng qī sān|thứ tư
+X 星期五|xīng qī wǔ|thứ sáu
+X 星期六|xīng qī liù|thứ bảy
+X 星期一|xīng qī yī|thứ hai
+
+@ 现在几点？ | Giờ giấc và một ngày của tôi
+O Nói giờ hơn, giờ rưỡi; Kể lịch trong ngày
+V 现在 点 分 半 上午 中午 下午 晚上 起床 睡觉 吃饭 上课 下课 回家 时候 早上
+D 妈妈: 阿明，起床 吧！ = Minh ơi, dậy thôi con!
+D 阿明: 妈妈，现在 几 点？ = Mẹ ơi, bây giờ mấy giờ ạ?
+D 妈妈: 六 点 半 了。你 今天 几 点 上课？ = Sáu rưỡi rồi. Hôm nay mấy giờ con vào học?
+D 阿明: 上午 八 点 上课。 = Tám giờ sáng con vào học ạ.
+D 妈妈: 你 什么 时候 回家？ = Khi nào con về nhà?
+D 阿明: 下午 四 点 二十 分 下课，五 点 回家。 = Bốn giờ hai mươi chiều con tan học, năm giờ con về đến nhà.
+D 妈妈: 好，我们 晚上 六 点 吃饭。 = Được, sáu giờ tối nhà mình ăn cơm.
+G Cách nói giờ
+= Số + 点 (+ số + 分)
+- Giờ rưỡi là 半: 六 点 半.
+- "Hai giờ" là 两 点, không phải 二 点.
+- Buổi đứng trước giờ: 上午 八 点.
+> 现在 两 点 十 分。 = Bây giờ là hai giờ mười phút.
+> 晚上 九 点 半 = chín rưỡi tối
+G Hỏi "khi nào"
+= Chủ ngữ + 什么 时候 / 几 点 + động từ
+- Từ hỏi đứng ngay chỗ của từ chỉ thời gian, trước động từ.
+> 你 什么 时候 去？ = Khi nào bạn đi?
+> 我们 几 点 吃饭？ = Mấy giờ mình ăn cơm?
+Q "Hai giờ rưỡi" là: / 两点半 / 二点半 / 两半点 / 半两点 | Giờ dùng 两 và 半 đứng sau 点.
+Q 我早上六点___。 / 起床 / 睡觉 / 下课 / 晚上 | Sáu giờ sáng thì thức dậy: 起床.
+Q 你___回家？ / 什么时候 / 什么 / 谁 / 哪 | Hỏi thời gian dùng 什么时候.
+Q Câu nào đúng? / 我晚上十点睡觉。 / 我睡觉晚上十点。 / 我十点晚上睡觉。 / 睡觉我十点晚上。 | Buổi, rồi giờ, rồi động từ.
+Q 中午十二点我们___。 / 吃饭 / 起床 / 认识 / 是 | Giữa trưa thì ăn cơm.
+R 现在几点？ / 六点半 / 八点 / 五点 / 六点 | 妈妈 nói 六点半了.
+R 阿明几点下课？ / 四点二十分 / 五点 / 八点 / 六点 | 下午四点二十分下课.
+R 他们几点吃饭？ / 晚上六点 / 中午十二点 / 下午五点 / 早上六点 | 我们晚上六点吃饭.
+W Viết lịch một ngày của em, ít nhất 5 mốc giờ.
+
+@ 你想吃什么？ | Ăn và uống
+O Gọi món, nói thích hay không thích; Dùng 想 và 要
+V 想 要 吃 喝 水 茶 米饭 面条 菜 水果 苹果 喜欢 杯 饭店 好吃 太 了
+D 服务员: 你们好！想 吃 什么？ = Chào anh chị! Anh chị muốn ăn gì ạ?
+D 小兰: 我 想 吃 面条。你 呢？ = Mình muốn ăn mì. Còn bạn?
+D 阿明: 我 不 喜欢 吃 面条，我 要 米饭 和 一 个 菜。 = Mình không thích ăn mì, mình lấy cơm và một món thức ăn.
+D 服务员: 你们 喝 什么？ = Anh chị uống gì ạ?
+D 小兰: 我 要 一 杯 茶。 = Mình lấy một cốc trà.
+D 阿明: 我 喝 水。 = Mình uống nước.
+D 小兰: 这儿 的 面条 太 好吃 了！ = Mì ở đây ngon quá!
+D 阿明: 菜 也 很 好吃。 = Món ăn cũng rất ngon.
+G 想 và 要
+= 想 + động từ: muốn (ý thích, nói nhẹ)
+= 要 + động từ hoặc danh từ: muốn, lấy (dứt khoát)
+- Gọi món thường dùng 要. Phủ định dùng 不 想.
+> 我 想 喝 茶。 = Mình muốn uống trà.
+> 我 要 两 个 苹果。 = Tôi lấy hai quả táo.
+> 我 不 想 吃。 = Mình không muốn ăn.
+G 太 … 了
+= 太 + tính từ + 了
+- Nghĩa là "… quá!". Có thể khen hoặc chê.
+> 太 好 了！ = Tốt quá!
+> 太 大 了！ = To quá!
+Q 我想___茶。 / 喝 / 吃 / 看 / 叫 | Trà thì uống: 喝.
+Q 我要一___水。 / 杯 / 口人 / 本 / 岁 | Cốc nước: 一杯水.
+Q 这个菜___好吃了！ / 太 / 很 / 不 / 都 | Cặp 太…了 nghĩa là "quá".
+Q 我不___吃米饭。(thích) / 喜欢 / 高兴 / 认识 / 有 | Thích là 喜欢.
+Q "Bạn muốn ăn gì?" là: / 你想吃什么？ / 你想什么吃？ / 什么你想吃？ / 你吃想什么？ | Từ hỏi đứng ở chỗ món ăn, sau 吃.
+R 阿明喜欢吃面条吗？ / 不喜欢 / 很喜欢 / 太喜欢了 / 他想吃面条 | 我不喜欢吃面条.
+R 小兰喝什么？ / 茶 / 水 / 牛奶 / 咖啡 | 我要一杯茶.
+W Viết đoạn hội thoại gọi món ở quán gồm 5 câu.
+X 服务员|fú wù yuán|người phục vụ
+X 牛奶|niú nǎi|sữa bò
+X 咖啡|kā fēi|cà phê
+N Vào quán ăn Trung Quốc, người ta gọi món bằng câu 我 要 … rất tự nhiên, không bị coi là cộc lốc.
+
+@ 多少钱？ | Mua sắm
+O Hỏi giá, nói số tiền; Dùng 这, 那 với lượng từ
+V 买 钱 多少 块 元 这 那 件 衣服 商店 东西 本 书 漂亮 贵 便宜 卖
+D 小兰: 你好！这 件 衣服 多少 钱？ = Chào chị! Chiếc áo này bao nhiêu tiền ạ?
+D 店员: 这 件 一百 二十 块。 = Chiếc này 120 tệ.
+D 小兰: 太 贵 了！那 件 呢？ = Đắt quá! Còn chiếc kia ạ?
+D 店员: 那 件 八十 块，很 便宜，也 很 漂亮。 = Chiếc kia 80 tệ, vừa rẻ vừa đẹp.
+D 小兰: 好，我 买 那 件。这 本 书 多少 钱？ = Vâng, em mua chiếc kia. Quyển sách này bao nhiêu tiền ạ?
+D 店员: 十五 块。你 要 几 本？ = 15 tệ. Em lấy mấy quyển?
+D 小兰: 我 要 两 本。 = Em lấy hai quyển.
+D 店员: 一共 一百 一十 块。谢谢！ = Tất cả 110 tệ. Cảm ơn em!
+G Hỏi giá
+= Đồ vật + 多少 钱？
+- Khi nói dùng 块, khi viết thường dùng 元.
+> 苹果 多少 钱？ = Táo bao nhiêu tiền?
+> 这 本 书 二十 块。 = Quyển sách này 20 tệ.
+G 这 / 那 + lượng từ + danh từ
+= 这 / 那 + 个 / 件 / 本 / 杯 + danh từ
+- Tiếng Việt nói "quyển sách này", tiếng Trung nói 这 本 书.
+> 那 件 衣服 很 漂亮。 = Chiếc áo kia rất đẹp.
+> 这 个 菜 不 贵。 = Món này không đắt.
+G 几 và 多少
+= 几: đoán câu trả lời dưới 10, cần lượng từ
+= 多少: số nào cũng được, có thể bỏ lượng từ
+> 你 有 几 个 孩子？ = Anh có mấy cháu?
+> 你们 学校 有 多少 学生？ = Trường bạn có bao nhiêu học sinh?
+Q 这件衣服___钱？ / 多少 / 几 / 什么 / 多大 | Hỏi giá luôn dùng 多少钱.
+Q 我买两___书。 / 本 / 件 / 杯 / 口 | Lượng từ của sách là 本.
+Q 那___衣服很漂亮。 / 件 / 本 / 个钱 / 杯 | Lượng từ của quần áo là 件.
+Q 太___了，我不买。 / 贵 / 便宜 / 漂亮 / 好 | Đắt quá nên không mua.
+Q "Quyển sách này" là: / 这本书 / 书这本 / 本这书 / 这书本 | 这 + lượng từ + danh từ.
+R 小兰买哪件衣服？ / 八十块的 / 一百二十块的 / 十五块的 / 她不买 | 我买那件, chiếc 80 tệ.
+R 她买几本书？ / 两本 / 一本 / 三本 / 十五本 | 我要两本.
+W Viết hội thoại mua hai món đồ, có hỏi giá và chê đắt.
+X 店员|diàn yuán|nhân viên bán hàng
+
+@ 书在哪儿？ | Vị trí và chỗ ở
+O Hỏi và chỉ chỗ của người, đồ vật; Phân biệt 在, 有, 是
+V 在 哪儿 上 下 里 前 后 这儿 那儿 桌子 椅子 住 医院 房间 车 边
+D 阿明: 妈妈，我 的 书 在 哪儿？ = Mẹ ơi, sách của con ở đâu ạ?
+D 妈妈: 在 你 房间 的 桌子 上。 = Ở trên bàn trong phòng con.
+D 阿明: 桌子 上 没有 书。 = Trên bàn không có sách ạ.
+D 妈妈: 椅子 上 呢？ = Thế trên ghế?
+D 阿明: 椅子 上 有 一 件 衣服，没有 书。 = Trên ghế có một chiếc áo, không có sách.
+D 妈妈: 你 看，书 在 椅子 下边！ = Con nhìn này, sách ở dưới ghế!
+D 阿明: 太 好 了！爸爸 在 家 吗？ = Tốt quá! Bố có nhà không ạ?
+D 妈妈: 他 不 在 家，他 在 医院 工作。 = Bố không có nhà, bố đang làm ở bệnh viện.
+G 在 chỉ nơi chốn
+= Người / vật + 在 + nơi chốn
+- Vị trí đứng sau đồ vật: "trên bàn" là 桌子 上.
+> 书 在 桌子 上。 = Sách ở trên bàn.
+> 我 家 在 学校 后边。 = Nhà mình ở sau trường.
+G Nơi chốn + 有
+= Nơi chốn + 有 + (số lượng) + vật
+- 在 cho biết vật đã biết đang ở đâu; 有 cho biết ở đó có gì.
+> 桌子 上 有 三 本 书。 = Trên bàn có ba quyển sách.
+> 学校 里 没有 商店。 = Trong trường không có cửa hàng.
+G Làm việc gì ở đâu
+= Chủ ngữ + 在 + nơi chốn + động từ
+- Nơi chốn đứng trước động từ, khác tiếng Việt.
+> 他 在 医院 工作。 = Anh ấy làm việc ở bệnh viện.
+> 我们 在 家 吃饭。 = Chúng mình ăn cơm ở nhà.
+Q 我的书___桌子上。 / 在 / 有 / 是 / 去 | Vật + 在 + nơi chốn.
+Q 椅子上___一件衣服。 / 有 / 在 / 住 / 去 | Nơi chốn + 有 + vật.
+Q "Mẹ tôi làm việc ở trường" là: / 我妈妈在学校工作。 / 我妈妈工作在学校。 / 在学校我妈妈工作在。 / 学校工作我妈妈在。 | 在 + nơi chốn đứng trước động từ.
+Q "Trong phòng" là: / 房间里 / 里房间 / 房间上 / 下房间 | Từ chỉ vị trí đứng sau danh từ.
+Q 你住在___？ / 哪儿 / 什么 / 谁 / 几 | Hỏi nơi chốn dùng 哪儿.
+R 书在哪儿？ / 椅子下边 / 桌子上 / 椅子上 / 学校里 | 书在椅子下边.
+R 爸爸在哪儿？ / 医院 / 家里 / 学校 / 商店 | 他在医院工作.
+W Tả phòng của em: có những gì, đặt ở đâu, 5 câu.
+X 后边|hòu bian|phía sau
+X 下边|xià bian|phía dưới
+
+@ 我会说汉语 | Học tiếng Trung
+O Nói mình biết làm gì; Hỏi cách đọc, cách viết
+V 会 能 说 读 写 字 汉语 学习 学 怎么 词 听 问 懂 难 同学 一点儿
+D 小兰: 你 会 说 汉语 吗？ = Bạn biết nói tiếng Trung không?
+D 阿明: 会 一点儿。我 在 学校 学习 汉语。 = Biết một chút. Mình học tiếng Trung ở trường.
+D 小兰: 你 会 写 汉字 吗？ = Bạn biết viết chữ Hán không?
+D 阿明: 我 会 写 一些 字。汉字 很 难！ = Mình biết viết một số chữ. Chữ Hán khó lắm!
+D 小兰: 多 写、多 读，不 难。 = Viết nhiều, đọc nhiều thì không khó.
+D 阿明: 这个 字 怎么 读？ = Chữ này đọc thế nào?
+D 小兰: 这个 字 读 "爱"。 = Chữ này đọc là "ài".
+D 阿明: 谢谢！你 能 听 我 说 汉语 吗？ = Cảm ơn! Bạn nghe mình nói tiếng Trung được không?
+G 会 và 能
+= 会 + động từ: biết làm nhờ học
+= 能 + động từ: có thể làm, có điều kiện làm
+> 我 会 做 饭。 = Mình biết nấu cơm.
+> 我 今天 不 能 去。 = Hôm nay mình không đi được.
+G Hỏi cách làm với 怎么
+= 怎么 + động từ
+- Ba câu dùng nhiều trong lớp: 怎么 读, 怎么 写, 怎么 说.
+> 这个 字 怎么 写？ = Chữ này viết thế nào?
+> "cảm ơn" 用 汉语 怎么 说？ = "Cảm ơn" nói bằng tiếng Trung thế nào?
+G 多 + động từ
+= 多 + động từ: làm nhiều hơn
+- Dùng để khuyên người khác.
+> 多 喝 水！ = Uống nhiều nước vào!
+Q 我___说汉语，我学了两年了。 / 会 / 要 / 是 / 在 | Biết nhờ học thì dùng 会.
+Q 这个字___读？ / 怎么 / 什么 / 哪儿 / 谁 | Hỏi cách đọc dùng 怎么读.
+Q 我明天有课，不___去看电影。 / 能 / 会写 / 是 / 懂 | Không có điều kiện để đi: 不能.
+Q 我会说___汉语。 / 一点儿 / 一口 / 一岁 / 一本 | 一点儿: một chút.
+Q 老师说，我们___。 / 听 / 吃 / 买 / 住 | Thầy nói, chúng em nghe.
+R 阿明在哪儿学习汉语？ / 在学校 / 在家 / 在商店 / 在医院 | 我在学校学习汉语.
+R 小兰说怎么学汉字？ / 多写、多读 / 多吃、多喝 / 多看电影 / 多睡觉 | 多写、多读，不难.
+W Viết 4 câu về việc em học tiếng Trung: học ở đâu, biết gì, cái gì khó.
+X 汉字|hàn zì|chữ Hán
+
+@ 今天天气怎么样？ | Thời tiết và sức khoẻ
+O Nói về thời tiết; Nói mình bị ốm, khuyên bạn nghỉ
+V 天气 怎么样 冷 热 下雨 雪 生病 看病 身体 休息 不要 药 高兴 非常 真
+D 小兰: 阿明，今天 天气 怎么样？ = Minh ơi, hôm nay thời tiết thế nào?
+D 阿明: 今天 很 冷，也 下雨 了。 = Hôm nay lạnh, trời cũng mưa rồi.
+D 小兰: 你 怎么 了？你 生病 了 吗？ = Bạn làm sao thế? Bạn ốm à?
+D 阿明: 是，我 昨天 晚上 没 睡觉，今天 身体 不 好。 = Ừ, tối qua mình không ngủ, hôm nay người không khoẻ.
+D 小兰: 你 去 医院 看病 了 吗？ = Bạn đi bệnh viện khám chưa?
+D 阿明: 去 了，医生 说 要 多 休息。 = Đi rồi, bác sĩ bảo phải nghỉ ngơi nhiều.
+D 小兰: 你 今天 不要 去 学校 了，在 家 休息 吧。 = Hôm nay bạn đừng đến trường nữa, ở nhà nghỉ đi.
+D 阿明: 好，谢谢 你！ = Ừ, cảm ơn bạn!
+G Hỏi với 怎么样
+= Chủ đề + 怎么样？
+- Hỏi ý kiến hoặc tình hình: "thế nào?".
+> 你 身体 怎么样？ = Sức khoẻ bạn thế nào?
+> 这 本 书 怎么样？ = Quyển sách này thế nào?
+G 了 chỉ việc đã xảy ra
+= Động từ + 了
+= Phủ định: 没 + động từ (bỏ 了)
+> 我 吃饭 了。 = Mình ăn cơm rồi.
+> 我 没 吃饭。 = Mình chưa ăn cơm.
+G 不要 nghĩa là "đừng"
+= 不要 + động từ
+> 不要 说话！ = Đừng nói chuyện!
+> 不要 喝 冷 水。 = Đừng uống nước lạnh.
+Q 今天天气___？ / 怎么样 / 什么 / 多少 / 哪儿 | Hỏi "thế nào" dùng 怎么样.
+Q 我昨天___去学校。 / 没 / 不 / 了 / 太 | Việc đã qua phủ định bằng 没.
+Q 他___了，在医院。 / 生病 / 高兴 / 起床 / 认识 | Ở bệnh viện vì bị ốm.
+Q 天气太冷了，___喝冷水。 / 不要 / 不是 / 没有 / 不会 | Khuyên đừng làm gì: 不要.
+Q Câu nào nghĩa là "Mình ăn rồi"? / 我吃了。 / 我没吃。 / 我不吃。 / 我想吃。 | Động từ + 了.
+R 今天天气怎么样？ / 很冷，下雨了 / 很热 / 下雪了 / 不冷 | 今天很冷，也下雨了.
+R 医生说什么？ / 要多休息 / 要多吃饭 / 去学校吧 / 不要睡觉 | 医生说要多休息.
+W Viết tin nhắn xin nghỉ học vì ốm, khoảng 4 câu.
+X 下雪|xià xuě|có tuyết rơi
+
+@ 你在做什么？ | Gọi điện và việc đang làm
+O Nói việc đang làm; Nghe và gọi điện thoại; Đọc đoạn văn ngắn
+V 正在 打电话 喂 看 电视 电脑 玩 呢 听 坐 开车 飞机 见 来 爱好 时间
+D 小兰: 喂，你好！阿明 在 吗？ = A lô, chào bạn! Minh có đó không?
+D 阿明: 我 是 阿明。你 是 小兰 吗？ = Mình là Minh đây. Lan phải không?
+D 小兰: 是 我。你 在 做 什么 呢？ = Mình đây. Bạn đang làm gì thế?
+D 阿明: 我 正在 看 电视 呢。你 呢？ = Mình đang xem ti vi. Còn bạn?
+D 小兰: 我 在 看 书。你 下午 有 时间 吗？ = Mình đang đọc sách. Chiều nay bạn rảnh không?
+D 阿明: 有，三 点 以后 有 时间。 = Rảnh, sau ba giờ mình rảnh.
+D 小兰: 我们 三 点 半 在 学校 前边 见，怎么样？ = Ba rưỡi mình gặp nhau trước cổng trường nhé, được không?
+D 阿明: 好，下午 见！ = Được, chiều gặp nhé!
+G Việc đang làm
+= Chủ ngữ + 在 / 正在 + động từ (+ 呢)
+- 正在 nhấn mạnh "đúng lúc này". 呢 ở cuối nghe thân mật.
+> 他 正在 睡觉 呢。 = Cậu ấy đang ngủ.
+> 我们 在 上课。 = Chúng mình đang học.
+G Phủ định việc đang làm
+= Chủ ngữ + 没 (在) + động từ
+> 我 没 在 看 电视，我 在 学习。 = Mình không xem ti vi, mình đang học.
+Q 你___做什么呢？ / 在 / 有 / 是 / 会 | Đang làm: 在 + động từ + 呢.
+Q ___，你好！我找王老师。 / 喂 / 吧 / 再见 / 吗 | Nghe điện thoại nói 喂.
+Q 爸爸正在___。 / 打电话 / 电话打 / 打在电话 / 电话 | Gọi điện: 打电话.
+Q 他没在睡觉，他___看书。 / 在 / 没 / 不 / 有 | Đang đọc sách: 在看书.
+Q 你下午有___吗？ / 时间 / 时候 / 几点 / 现在 | "Có thời gian" là 有时间.
+R 阿明正在做什么？ / 看电视 / 看书 / 睡觉 / 吃饭 | 我正在看电视呢.
+R 他们在哪儿见？ / 学校前边 / 小兰的家 / 商店里 / 电影院 | 在学校前边见.
+R 他们几点见？ / 三点半 / 三点 / 四点 / 两点半 | 我们三点半见.
+W Viết 5 câu: mỗi người trong nhà em lúc này đang làm gì.
+X 以后|yǐ hòu|sau, sau khi
+X 前边|qián bian|phía trước
+X 电影院|diàn yǐng yuàn|rạp chiếu phim
