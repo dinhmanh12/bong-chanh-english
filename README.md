@@ -24,3 +24,11 @@ Nằm riêng trong `tieng-trung/`: 64 bài từ HSK 1 đến HSK 7-9, 11.079 t�
 - Đổi js hoặc css thì tăng số `?v=` trong `tieng-trung/index.html`.
 - Trang dùng chung `css/style.css`, `css/fonts.css`, `js/art.js` với phần tiếng Anh.
 - Nguồn: danh sách từ HSK-3.0 và CC-CEDICT (CC BY-SA 4.0), Hán Việt hanviet-pinyin-words (MIT), Hanzi Writer (MIT), nét chữ Make Me a Hanzi (Arphic PL).
+
+## Đăng nhập và lưu tiến độ
+Dùng chung cho hai trang, chạy trên Supabase (dự án `nam-giang-english`). Học sinh dùng tên đăng nhập và mật khẩu, không cần email.
+- `js/account.js`, `css/account.css`: hộp đăng nhập, bảng quá trình học, đồng bộ. Tệp này bọc `DB.save`, nên nạp sau `core.js` hoặc `zh-core.js`. Đổi tệp thì tăng `?v=` ở cả hai `index.html`.
+- Được đồng bộ: điểm, sao, bài viết, bài học gần nhất, lịch sử học, từ đang ôn và điểm đề HSK. Thêm trường mới cần lưu thì khai báo trong `F` và `blank` của `js/account.js`.
+- Không đồng bộ: sổ điểm, danh sách lớp, bài giáo viên tự sửa.
+- `may-chu/csdl.sql`: bảng và quyền (mỗi người chỉ đọc, sửa được dòng của mình). `may-chu/tai-khoan/index.ts`: hàm tạo tài khoản, đặt lại mật khẩu bằng mã khôi phục, xoá tài khoản.
+- Khoá trong `js/account.js` là khoá công khai. Không bao giờ đưa khoá `service_role` hay `sb_secret_` vào kho này.
