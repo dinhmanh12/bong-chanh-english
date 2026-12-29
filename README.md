@@ -16,6 +16,7 @@ Trang dạy và học tiếng Anh THCS (lớp 6 đến 9). Trang tĩnh, không c
 Nội dung gốc nằm trong `js/data/`. Định dạng được ghi ở đầu tệp `js/data/dsl.js`.
 
 ## Nguồn
+Trên web, phần nguồn và giấy phép nằm ở `nguon.html`, chân trang chỉ có một link nhỏ. Giữ trang này vì CC BY-SA và Arphic PL yêu cầu ghi nguồn.
 Tên và thứ tự Unit theo khung sách Tiếng Anh 6–9 Global Success. Từ vựng kèm ví dụ, bài đọc, câu hỏi và giáo án được biên soạn riêng, không chép từ sách. Phông chữ Grandstander và Be Vietnam Pro theo giấy phép SIL OFL 1.1.
 
 

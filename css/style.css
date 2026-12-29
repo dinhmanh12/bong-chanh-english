@@ -273,3 +273,5 @@ dialog{border:0;border-radius:34px 34px 34px 8px;padding:26px;width:min(560px,10
 .h0{background:#eef3f5}.h1{background:#c5e2f3}.h2{background:#8cc4e6}.h3{background:#1f7db5;color:#fff}.h4{background:#07405f;color:#fff}.hk{white-space:nowrap;margin-left:8px}.hk i{display:inline-block;width:22px;height:14px;border-radius:4px;margin:0 1px;vertical-align:-1px}
 .days.lopd{max-width:640px;margin-top:12px}.days.lopd span{grid-template-rows:20px 90px auto}.lopd em{font:600 13px/1 var(--body)}.days.lopd i{background:var(--blue);align-self:end}
 @media(max-width:640px){.lopt thead th:first-child,.lopt th[scope=row]{position:sticky;left:0;background:#fff;z-index:1}.lopm tbody th[scope=row]{min-width:112px;max-width:132px;overflow-wrap:anywhere}}
+
+footer.mini{padding:12px 0;font-size:13px}footer.mini .wrap{justify-content:center}footer.mini a{color:inherit;opacity:.85}
