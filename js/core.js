@@ -35,13 +35,15 @@ const DB = (() => {
       g: str(u.g, 9000), r: { t: str(u.r?.t, 160), p: str(u.r?.p, 9000), q: arr(u.r?.q).map(normQ).filter(q => q.q && q.a.length > 1) }, q: arr(u.q).slice(0, 80).map(normQ).filter(q => q.q && q.a.length > 1),
       sp: arr(u.sp).map(x => str(x, 300)).filter(Boolean).slice(0, 8), wr: str(u.wr, 600), wn: Math.max(10, Math.min(400, +u.wn || 60)) };
   };
+  /* o: tài khoản giữ phiếu, rv: số bản trên máy chủ, dt: có phần chưa gửi, del: chờ xoá, rs: vừa khôi phục từ tệp sao lưu */
+  const normSlip = x => ({ id: str(x.id, 40).replace(/[^a-z0-9]/gi, '') || uid(), d: vnDate(x.d) ? str(x.d, 10) : today(), c: str(x.c, 200), l: str(x.l, 600), r: str(x.r, 600), t: str(x.t, 200), h: str(x.h, 200), x: str(x.x, 600), k: arr(x.k).slice(0, 5).map(k => ({ n: str(k?.n, 40), m: str(k?.m, 6), p: str(k?.p, 6) })), s: arr(x.s).map(s => ({ n: str(s?.n, 80), v: Array.from(arr(s?.v).slice(0, 5), v => str(v, 6)), r: str(s?.r, 1), g: str(s?.g, 200) })) , o: str(x.o, 40), rv: Math.max(0, x.rv | 0), dt: x.dt ? 1 : 0, del: x.del ? 1 : 0, rs: x.rs ? 1 : 0 });
   const normContent = c => { c = obj(c); const e = {}; for (const [k, u] of Object.entries(obj(c.edits))) if (BC.units.some(b => b.id === k)) e[k] = { ...normUnit(u), id: k };
     const h = {}; for (const k of Object.keys(obj(c.hidden))) h[str(k, 40)] = c.hidden[k] ? 1 : 0; return { edits: e, custom: arr(c.custom).map(normUnit), hidden: h }; };
   const load = raw => { const b = blank(), r = obj(raw), c = normContent(r); const o = { ...b, ...c };
     for (const k of ['stars', 'plan', 'lp', 'wr', 'best']) o[k] = obj(r[k]); for (const k of ['classes', 'marks', 'asg']) o[k] = arr(r[k]).filter(x => x && typeof x === 'object');
     if (arr(r.teams).length) o.teams = r.teams.slice(0, 8).map(t => ({ n: str(t?.n, 40), s: +t?.s || 0 }));
     o.classes = o.classes.map(c => ({ id: str(c.id, 40) || uid(), n: str(c.n, 60), st: arr(c.st).map(x => str(x, 80)).filter(Boolean) }));
-    o.slips = arr(r.slips).filter(x => x && typeof x === 'object').map(x => ({ id: str(x.id, 40).replace(/[^a-z0-9]/gi, '') || uid(), d: vnDate(x.d) ? str(x.d, 10) : today(), c: str(x.c, 200), l: str(x.l, 600), r: str(x.r, 600), t: str(x.t, 200), h: str(x.h, 200), x: str(x.x, 600), k: arr(x.k).slice(0, 5).map(k => ({ n: str(k?.n, 40), m: str(k?.m, 6), p: str(k?.p, 6) })), s: arr(x.s).map(s => ({ n: str(s?.n, 80), v: Array.from(arr(s?.v).slice(0, 5), v => str(v, 6)), r: str(s?.r, 1), g: str(s?.g, 200) })) }));
+    o.slips = arr(r.slips).filter(x => x && typeof x === 'object').map(normSlip);
     o.last = str(r.last, 60); o.name = str(r.name, 80); o.cls = str(r.cls, 40); o.xp = +r.xp || 0; o.sound = r.sound !== false; return o; };
   try { s = load(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { s = blank(); }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); ok = true; } catch { if (ok) toast('Trình duyệt không cho lưu. Hãy xuất bản sao lưu để giữ dữ liệu.'); ok = false; } };
@@ -50,7 +52,7 @@ const DB = (() => {
   const customs = () => { const m = new Map(pub.custom.map(u => [u.id, u])); s.custom.forEach(u => m.set(u.id, u)); return [...m.values()]; };
   const get = id => s.edits[id] || pub.edits[id] || base(id) || customs().find(u => u.id === id);
   const all = (g, inclHidden) => [...BC.units.map(u => get(u.id)), ...customs()].filter(u => (!g || u.grade === +g) && (inclHidden || !isHidden(u.id))).sort((a, b) => a.grade - b.grade || a.no - b.no);
-  return { get s() { return s; }, set(x) { s = load(x); save(); }, save, get, all, base, isHidden, normUnit, normContent, isEdited: id => !!(s.edits[id] || pub.edits[id]), isCustom: id => !base(id),
+  return { get s() { return s; }, set(x) { s = load(x); save(); }, save, get, all, base, isHidden, normUnit, normContent, normSlip, isEdited: id => !!(s.edits[id] || pub.edits[id]), isCustom: id => !base(id),
     put(u) { u = normUnit(u); if (base(u.id)) s.edits[u.id] = u; else { const i = s.custom.findIndex(x => x.id === u.id); i < 0 ? s.custom.push(u) : s.custom[i] = u; } save(); return u; },
     async pull() { if (!location.protocol.startsWith('http')) return; try { const r = await fetch('noi-dung.json?t=' + Date.now()); if (r.ok) pub = normContent(await r.json()); } catch { } } };
 })();

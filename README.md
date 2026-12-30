@@ -10,7 +10,7 @@ Trang dạy và học tiếng Anh THCS (lớp 6 đến 9). Trang tĩnh, không c
 - Đề luyện (`#/de`): 312 đề 15 phút, 45 phút, giữa kì, cuối kì và ôn thi vào lớp 10. Đề được ghép từ hai kho câu hỏi theo số đề, nên cùng một số đề luôn ra cùng câu hỏi; sửa kho câu hỏi thì đề có thể đổi. Mã ở `js/luyen.js`.
 - Cẩm nang ngữ pháp (`#/np`): 51 chủ điểm, 424 câu luyện. Dữ liệu ở `js/data/np.js`.
 - Giáo án bảy tiết mỗi Unit, giáo án ôn tập, phân phối chương trình 105 tiết và bộ tạo đề kiểm tra: `js/plans.js`.
-- Phiếu đánh giá cho phụ huynh (`#/gv/danh-gia`, `js/phieu.js`): nhập điểm từng buổi, tự xếp Đạt hoặc Chưa đạt theo điểm cần đạt, in cả lớp một tờ A4 ngang hoặc riêng từng em. Phiếu chỉ lưu trên máy giáo viên, có trong tệp sao lưu.
+- Phiếu đánh giá cho phụ huynh (`#/gv/danh-gia`, `js/phieu.js`): nhập điểm từng buổi, tự xếp Đạt hoặc Chưa đạt theo điểm cần đạt, in cả lớp một tờ A4 ngang hoặc riêng từng em. `#/gv/danh-gia/em` xem điểm một em qua nhiều buổi. Phiếu lưu trên máy trước rồi gửi lên tài khoản giáo viên (`may-chu/phieu-danh-gia.sql`); hai máy sửa cùng một phiếu thì giữ cả hai bản.
 - Khu giáo viên: sửa và thêm bài, giáo án từng tiết, trình chiếu, phiếu bài tập, giao bài bằng liên kết, sổ điểm, công cụ lớp học, sao lưu.
 
 ## Sửa nội dung cho mọi học sinh
