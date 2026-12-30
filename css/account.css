@@ -19,3 +19,8 @@
 
 /* Lớp học trong hộp tài khoản */
 .accl{list-style:none;margin:0 0 10px;padding:0}.accl li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.accl small{display:block;color:#48616d}.accl button{border:0;background:none;min-height:44px;color:#0b5f8f;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Google */
+.or{display:flex;align-items:center;gap:12px;color:#48616d;font-size:15px;margin-bottom:12px}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
+.gg{width:100%}.gg .ic,.ggon .ic{width:20px;height:20px}
+.ggon{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid var(--line);border-radius:16px}.ggon div{flex:1}.ggon small{display:block;color:#48616d;overflow-wrap:anywhere}.ggon button{border:0;background:none;min-height:44px;color:#0b5f8f;font-weight:600;text-decoration:underline;text-underline-offset:3px}

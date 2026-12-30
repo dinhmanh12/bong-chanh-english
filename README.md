@@ -40,6 +40,8 @@ Dùng chung cho hai trang, chạy trên Supabase (dự án `nam-giang-english`).
 - Được đồng bộ: điểm, sao, bài viết, bài học gần nhất, lịch sử học, từ đang ôn và điểm đề HSK. Thêm trường mới cần lưu thì khai báo trong `F` và `blank` của `js/account.js`.
 - Không đồng bộ: sổ điểm, danh sách lớp, bài giáo viên tự sửa.
 - `may-chu/csdl.sql`: bảng và quyền (mỗi người chỉ đọc, sửa được dòng của mình). `may-chu/tai-khoan/index.ts`: hàm tạo tài khoản, đặt lại mật khẩu bằng mã khôi phục, xoá tài khoản.
+- Đăng nhập Google: nút tự hiện khi Google được bật trong Supabase, không cần sửa mã. Cần: OAuth client loại Web trong Google Cloud (redirect URI `https://xcnamhndoqxrmvkscidp.supabase.co/auth/v1/callback`), bật Google và Manual linking trong Supabase, và thêm `https://dinhmanh12.github.io/bong-chanh-english/**` vào Redirect URLs. Client Secret chỉ dán vào Supabase, không ghi vào kho này.
+- Người vào bằng Google lần đầu có tên đăng nhập tự sinh dạng `gg` cộng 10 ký tự; tài khoản mật khẩu liên kết với Google trong Cài đặt tài khoản và giữ nguyên tiến độ.
 - Khoá trong `js/account.js` là khoá công khai. Không bao giờ đưa khoá `service_role` hay `sb_secret_` vào kho này.
 
 ## Lớp học và trang giáo viên xem tiến độ

@@ -57,11 +57,29 @@ Deno.serve(async (req) => {
       return out(200, { ok: true });
     }
 
+    // Người vào bằng Google lần đầu: "profile" tạo hồ sơ, "drop" bỏ tài khoản trống để Google đó còn liên kết được với tài khoản cũ
+    if (b.action === "profile" || b.action === "drop") {
+      const me = await fetch(URL_ + "/auth/v1/user", { headers: { apikey: KEY, Authorization: req.headers.get("Authorization") || "" } });
+      if (!me.ok) throw new Err(401, "login"); const { id } = await me.json(); if (!id) throw new Err(401, "login");
+      const p = need(await api("/rest/v1/profiles?select=username&id=eq." + id), "find") as { username: string }[];
+      if (b.action === "drop") { if (!p[0]) need(await api("/auth/v1/admin/users/" + id, "DELETE"), "drop"); return out(200, { ok: true }); }
+      if (p[0]) return out(200, { username: p[0].username });
+      await limit("dk:" + ip, 120, 3600); await limit("dk:all", 1500, 86400);
+      const u = "gg" + newCode().replace(/-/g, "").slice(0, 10).toLowerCase();
+      need(await api("/rest/v1/profiles", "POST", { id, username: u, name: text(b.name, 40), cls: text(b.cls, 20) }, { Prefer: "return=minimal" }), "profile");
+      return out(200, { username: u });
+    }
+
     // Hai việc dưới đây cần đang đăng nhập và nhập lại mật khẩu
     if (b.action === "delete" || b.action === "newcode") {
       const me = await fetch(URL_ + "/auth/v1/user", { headers: { apikey: KEY, Authorization: req.headers.get("Authorization") || "" } });
-      if (!me.ok) throw new Err(401, "login"); const { id, email } = await me.json(); if (!id || !email) throw new Err(401, "login");
+      if (!me.ok) throw new Err(401, "login"); const { id, email, identities, last_sign_in_at } = await me.json(); if (!id) throw new Err(401, "login");
       await limit("mk:" + id, 10, 3600);
+      if (!(identities || []).some((i: { provider: string }) => i.provider === "email")) { // chỉ có Google, không có mật khẩu để hỏi: cần vừa đăng nhập xong
+        if (b.action !== "delete") throw new Err(400, "action");
+        if (!(Date.now() - Date.parse(last_sign_in_at) < 600000)) throw new Err(400, "recent");
+        need(await api("/auth/v1/admin/users/" + id, "DELETE"), "delete"); return out(200, { ok: true });
+      }
       const t = await api("/auth/v1/token?grant_type=password", "POST", { email, password: String(b.password ?? "") }); if (!t.ok) throw new Err(400, "wrongpass");
       if (b.action === "delete") { need(await api("/auth/v1/admin/users/" + id, "DELETE"), "delete"); return out(200, { ok: true }); }
       const code = newCode(); need(await api("/rest/v1/recovery?on_conflict=user_id", "POST", { user_id: id, hash: await sha(cleanCode(code)) }, { Prefer: "resolution=merge-duplicates,return=minimal" }), "newcode");
