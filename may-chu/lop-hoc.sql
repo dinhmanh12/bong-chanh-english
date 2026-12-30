@@ -4,7 +4,7 @@
 
 create table public.teachers (
   user_id uuid primary key references auth.users(id) on delete cascade,
-  admin boolean not null default false,          -- admin được tạo mã mời giáo viên khác
+  admin boolean not null default false,          -- người được cấp mã trực tiếp từ SQL; hiện không có quyền gì hơn giáo viên khác
   created_at timestamptz not null default now()
 );
 
@@ -96,7 +96,7 @@ end $$;
 create function public.teacher_invite() returns jsonb language plpgsql security definer set search_path = '' as $$
 declare me uuid := auth.uid(); c text;
 begin
-  if not exists (select 1 from public.teachers where user_id = me and admin) then return '{"error":"denied"}'; end if;
+  if not private.is_teacher() then return '{"error":"denied"}'; end if;
   if not public.allow_try('moi:' || me, 30, 86400) then return '{"error":"slow"}'; end if;
   c := private.new_code(16);
   insert into public.teacher_codes (hash, created_by, expires_at) values (private.hash_code(c), me, now() + interval '7 days');
