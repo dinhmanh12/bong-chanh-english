@@ -23,7 +23,7 @@ const GRADES = {
 /* ---------- Kho dữ liệu ---------- */
 const DB = (() => {
   const KEY = 'bongchanh.v1';
-  const blank = () => ({ v: 1, name: '', cls: '', sound: true, xp: 0, stars: {}, best: {}, wr: {}, edits: {}, custom: [], hidden: {}, plan: {}, lp: {}, classes: [], marks: [], asg: [], teams: [{ n: 'Đội 1', s: 0 }, { n: 'Đội 2', s: 0 }] });
+  const blank = () => ({ v: 1, name: '', cls: '', sound: true, xp: 0, stars: {}, best: {}, wr: {}, edits: {}, custom: [], hidden: {}, plan: {}, lp: {}, classes: [], marks: [], asg: [], slips: [], teams: [{ n: 'Đội 1', s: 0 }, { n: 'Đội 2', s: 0 }] });
   let s = blank(), pub = { edits: {}, custom: [], hidden: {} }, ok = true;
   const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {}, arr = x => Array.isArray(x) ? x : [];
   const str = (x, n = 4000) => typeof x === 'string' || typeof x === 'number' ? String(x).slice(0, n) : '';
@@ -41,6 +41,7 @@ const DB = (() => {
     for (const k of ['stars', 'plan', 'lp', 'wr', 'best']) o[k] = obj(r[k]); for (const k of ['classes', 'marks', 'asg']) o[k] = arr(r[k]).filter(x => x && typeof x === 'object');
     if (arr(r.teams).length) o.teams = r.teams.slice(0, 8).map(t => ({ n: str(t?.n, 40), s: +t?.s || 0 }));
     o.classes = o.classes.map(c => ({ id: str(c.id, 40) || uid(), n: str(c.n, 60), st: arr(c.st).map(x => str(x, 80)).filter(Boolean) }));
+    o.slips = arr(r.slips).filter(x => x && typeof x === 'object').map(x => ({ id: str(x.id, 40).replace(/[^a-z0-9]/gi, '') || uid(), d: vnDate(x.d) ? str(x.d, 10) : today(), c: str(x.c, 200), l: str(x.l, 600), r: str(x.r, 600), t: str(x.t, 200), h: str(x.h, 200), x: str(x.x, 600), k: arr(x.k).slice(0, 5).map(k => ({ n: str(k?.n, 40), m: str(k?.m, 6), p: str(k?.p, 6) })), s: arr(x.s).map(s => ({ n: str(s?.n, 80), v: Array.from(arr(s?.v).slice(0, 5), v => str(v, 6)), r: str(s?.r, 1), g: str(s?.g, 200) })) }));
     o.last = str(r.last, 60); o.name = str(r.name, 80); o.cls = str(r.cls, 40); o.xp = +r.xp || 0; o.sound = r.sound !== false; return o; };
   try { s = load(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { s = blank(); }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); ok = true; } catch { if (ok) toast('Trình duyệt không cho lưu. Hãy xuất bản sao lưu để giữ dữ liệu.'); ok = false; } };

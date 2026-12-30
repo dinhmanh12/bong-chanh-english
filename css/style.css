@@ -274,6 +274,16 @@ dialog{border:0;border-radius:34px 34px 34px 8px;padding:26px;width:min(560px,10
 .days.lopd{max-width:640px;margin-top:12px}.days.lopd span{grid-template-rows:20px 90px auto}.lopd em{font:600 13px/1 var(--body)}.days.lopd i{background:var(--blue);align-self:end}
 @media(max-width:640px){.lopt thead th:first-child,.lopt th[scope=row]{position:sticky;left:0;background:#fff;z-index:1}.lopm tbody th[scope=row]{min-width:112px;max-width:132px;overflow-wrap:anywhere}}
 
+/* Phiếu đánh giá cho phụ huynh */
+.dgf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}.dgk{display:grid;grid-template-columns:minmax(0,1fr) 110px 110px 44px;gap:12px;align-items:end;margin-bottom:12px}@media(max-width:640px){.dgf{grid-template-columns:minmax(0,1fr)}.dgk{grid-template-columns:1fr 1fr 44px}.dgk .f:first-child{grid-column:1/-1}}
+.dge td{padding:4px 5px}.dge input,.dge select{min-height:44px;padding:8px 10px;width:100%;min-width:150px}.dge input.sc{min-width:76px;width:76px;text-align:center}.dge select{min-width:116px}.dge input.low{background:#ffef7a}.dge input.bad{border-color:var(--bad);background:#ffe3de}.dge .r1{min-width:92px;font-size:14px;font-weight:600;white-space:nowrap}.dge .no,.dg0 .no{color:#c01f12}
+.dg0{font:14px/1.45 var(--body);padding:clamp(14px,3vw,34px);overflow-x:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}.dg0.wide{max-width:1120px}.dg0 h1{font-size:21px;margin:12px 0 2px;color:#c01f12;text-transform:uppercase}.dg0 .dgd{text-align:center}
+.dgh{display:flex;justify-content:space-between;gap:30px;text-align:center;font-weight:600;color:var(--deep)}.dgt{background:var(--deep);color:#fff;padding:7px 12px;margin-top:10px;display:flex;flex-wrap:wrap;gap:2px 34px}
+.dg0 table{margin:8px 0}.dg0 th{background:#d8ecf7;text-align:center;white-space:normal;font-size:13px}.dg0 td{text-align:center;vertical-align:middle;font-size:14px;padding:4px 8px}.dg0 td.nm,.dg0 td.gc{text-align:left}.dg0 .w{width:28%}.dg0 .low{background:#ffef5c}.dg0 td.no{font-weight:600}.dg0 tr{break-inside:avoid}
+.dgn{background:#fff6b8;padding:8px 14px;margin-top:8px;break-inside:avoid}.dgn ul{margin:2px 0 0;padding-left:20px}
+.dgc{padding:14px 0 16px;border-bottom:1px dashed #888;break-inside:avoid}.dgc:last-child{border:0}.dgw{display:flex;justify-content:space-between;gap:20px;font-size:16px}.dgs2{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:600;margin-top:12px;min-height:64px}
+@media print{.tm>.dg0{margin:0}.dg0{font-size:10.5pt;line-height:1.35;overflow:visible}.dg0 td{padding:2px 8px}.dg0 h1{margin-top:4px}.dg0.wide{max-width:none}.dg0 td{font-size:10.5pt}.dg0 th{font-size:9.5pt}.dgc td{padding:4px 8px}.dgc{min-height:134mm;padding:5mm 0}}
+
 footer.mini{padding:12px 0;font-size:13px}footer.mini .wrap{justify-content:center}footer.mini a{color:inherit;opacity:.85}
 
 /* Luyện theo dạng, đề luyện, cẩm nang ngữ pháp */
