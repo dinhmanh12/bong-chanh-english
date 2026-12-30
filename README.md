@@ -46,6 +46,7 @@ Dùng chung cho hai trang, chạy trên Supabase (dự án `nam-giang-english`).
 
 ## Lớp học và trang giáo viên xem tiến độ
 Trang ở **Giáo viên > Tiến độ lớp** (`#/gv/tien-do`, tệp `js/lop.js`). Xem được cả tiếng Anh và tiếng Trung.
+- Mọi trang `#/gv` chỉ mở cho tài khoản giáo viên; khách và học sinh thấy trang đăng nhập hoặc ô nhập mã mời (`Teacher.view` trong `js/lop.js`). Đây là khoá ở giao diện: trang là trang tĩnh, kho mã công khai, nên nội dung soạn sẵn như đề và đáp án vẫn nằm trong các tệp `js/`. Dữ liệu học sinh thì do máy chủ khoá.
 - Giáo viên tạo tài khoản như bình thường, rồi nhập mã mời một lần để mở quyền. Tài khoản quản trị tạo được mã mời cho giáo viên khác ngay trên trang.
 - Giáo viên tạo lớp, gửi liên kết `?lop=MÃ`. Học sinh đăng nhập, đồng ý thì vào lớp, và tự rời lớp được trong hộp tài khoản (`js/account.js`).
 - `may-chu/lop-hoc.sql`: bảng `teachers`, `teacher_codes`, `classes`, `members` và các hàm. Không ai đọc thẳng được các bảng này; mỗi hàm tự kiểm tra người gọi. Giáo viên chỉ xem được học sinh đang ở trong lớp mình tạo, và không nhận được bài viết của học sinh.

@@ -1,4 +1,4 @@
-/* Khu giáo viên: xem tiến độ học của cả lớp. Dữ liệu lấy từ các hàm trong may-chu/lop-hoc.sql, máy chủ tự kiểm tra quyền.
+/* Khu giáo viên: cửa vào (chỉ tài khoản giáo viên) và trang xem tiến độ học của cả lớp. Dữ liệu lấy từ các hàm trong may-chu/lop-hoc.sql, máy chủ tự kiểm tra quyền.
    Mọi thứ học sinh gửi lên đều coi là chưa tin được: số phải qua N, chữ phải qua esc. */
 Teacher.tabs.splice(1, 0, ['tien-do', 'Tiến độ lớp', 'eye']);
 const Lop = (() => {
@@ -27,27 +27,51 @@ const Lop = (() => {
 
   const busy = b => { b.innerHTML = '<h1>Tiến độ lớp</h1><p role="status">Đang tải...</p>'; };
   function fail(b, e, again) {
-    if (e.code === 'login') return gate(b, true); b.innerHTML = `<h1>Tiến độ lớp</h1><p>${esc(e.code === 'denied' ? 'Không tìm thấy lớp này trong tài khoản của thầy cô.' : Acc.say(e))}</p><div class="row"><button class="btn" data-r>Thử lại</button><a class="btn b2" href="#/gv/tien-do">Danh sách lớp</a></div>`; $('[data-r]', b).onclick = again;
+    if (e.code === 'login') return gate(b.closest('main') || b, true); b.innerHTML = `<h1>Tiến độ lớp</h1><p>${esc(e.code === 'denied' ? 'Không tìm thấy lớp này trong tài khoản của thầy cô.' : Acc.say(e))}</p><div class="row"><button class="btn" data-r>Thử lại</button><a class="btn b2" href="#/gv/tien-do">Danh sách lớp</a></div>`; $('[data-r]', b).onclick = again;
   }
   const run = async (btn, f) => { if (btn.disabled) return; btn.disabled = true; try { await f(); } catch (e) { toast(Acc.say(e)); } btn.disabled = false; };
 
-  function gate(b, dead) {
-    b.innerHTML = `<h1>Tiến độ lớp</h1><p style="font-size:18px;max-width:62ch">Xem điểm, sao và bài đã học của từng em, cả tiếng Anh lẫn tiếng Trung. Thầy cô cần đăng nhập bằng tài khoản giáo viên.</p><div class="row"><button class="btn big" data-in>${dead ? 'Đăng nhập lại' : 'Đăng nhập'}</button>${dead ? '' : '<button class="btn b2 big" data-up>Tạo tài khoản</button>'}</div>`;
+  /* ---------- Cửa vào khu Giáo viên ----------
+     Mọi trang #/gv chỉ mở cho tài khoản có quyền giáo viên, máy chủ trả lời qua teacher_me. Kết quả được nhớ theo tài khoản
+     trong 7 ngày để mở nhanh và dùng được khi mất mạng; mỗi lần tải trang vẫn hỏi lại một lần. */
+  const KT = 'namgiang.gv.v1', T = {};
+  const saved = u => { try { const c = JSON.parse(localStorage.getItem(KT)); return !!c && c.uid === u.uid && Date.now() - c.t < 7 * DAY; } catch { return false; } };
+  const remember = (u, on) => { T.uid = u.uid; T.on = on; try { on ? localStorage.setItem(KT, JSON.stringify({ uid: u.uid, t: Date.now() })) : localStorage.removeItem(KT); } catch { } };
+  const askRole = async u => { const r = await Acc.rpc('teacher_me'); if (Acc.user()?.uid !== u.uid) throw { code: 'login' }; remember(u, !!r.teacher); return T.on; };
+  const page = (el, html) => { el.className = ''; el.innerHTML = `<div class="wrap band gvgate">${html}</div>`; return el.firstChild; };
+  function gate(el, dead) {
+    const b = page(el, `<h1>Khu giáo viên</h1><p style="font-size:18px;max-width:62ch">Giáo án, đề kiểm tra, sổ điểm và tiến độ cả lớp chỉ dành cho tài khoản giáo viên. ${dead ? 'Phiên đăng nhập đã hết hạn, thầy cô đăng nhập lại nhé.' : 'Thầy cô đăng nhập để vào. Nếu chưa có tài khoản, hãy tạo tài khoản rồi nhập mã mời.'}</p><div class="row"><button class="btn big" data-in>${dead ? 'Đăng nhập lại' : 'Đăng nhập'}</button>${dead ? '' : '<button class="btn b2 big" data-up>Tạo tài khoản</button>'}<a class="btn b2 big" href="#/">Về trang chủ</a></div>`);
     $('[data-in]', b).onclick = () => Acc.login('in'); if (!dead) $('[data-up]', b).onclick = () => Acc.login('up');
   }
-  function claim(b) {
-    b.innerHTML = `<h1>Tiến độ lớp</h1><p style="font-size:18px;max-width:62ch">Tài khoản <strong>${esc(Acc.user().name || Acc.user().u)}</strong> chưa có quyền giáo viên. Nhập mã mời để mở quyền. Mỗi mã chỉ dùng được một lần.</p><form class="box" style="max-width:560px"><label class="f">Mã mời giáo viên<input type="text" name="c" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="XXXX-XXXX-XXXX-XXXX" required></label><p class="er" role="alert"></p><button class="btn">Mở quyền giáo viên</button></form><p class="muted">Nếu bạn là học sinh, hãy bấm vào tên mình ở góc trên rồi chọn Vào lớp.</p>`;
-    const f = $('form', b); f.onsubmit = e => { e.preventDefault(); const er = $('.er', f); er.textContent = ''; run($('button', f), async () => { try { await Acc.rpc('teacher_claim', { code: f.c.value }); } catch (x) { er.textContent = Acc.say(x); return; } C.me = null; toast('Đã mở quyền giáo viên'); home(b); }); };
+  function claim(el) {
+    const u = Acc.user(), b = page(el, `<h1>Khu giáo viên</h1><p style="font-size:18px;max-width:62ch">Tài khoản <strong>${esc(u.name || u.u)}</strong> chưa có quyền giáo viên. Nhập mã mời để mở quyền. Mỗi mã chỉ dùng được một lần.</p><form class="box" style="max-width:560px"><label class="f">Mã mời giáo viên<input type="text" name="c" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="XXXX-XXXX-XXXX-XXXX" required></label><p class="er" role="alert"></p><button class="btn">Mở quyền giáo viên</button></form><p class="muted">Nếu bạn là học sinh, hãy bấm vào tên mình ở góc trên rồi chọn Vào lớp.</p><a class="btn b2" href="#/">Về trang chủ</a>`);
+    const f = $('form', b); f.onsubmit = e => { e.preventDefault(); const er = $('.er', f); er.textContent = ''; run($('button', f), async () => { try { await Acc.rpc('teacher_claim', { code: f.c.value }); } catch (x) { er.textContent = Acc.say(x); return; } remember(u, true); App.go(); toast('Đã mở quyền giáo viên'); }); };
+  }
+  const inside = () => /^#\/gv(\/|$)/.test(location.hash), view = Teacher.view;
+  Teacher.view = function (el, p) {
+    const u = document.readyState !== 'loading' ? Acc.user() : null;
+    if (u && !u.dead && T.uid === u.uid && T.on) return view.call(this, el, p);
+    if (u && !u.dead && T.uid !== u.uid && saved(u)) { T.uid = u.uid; T.on = true; askRole(u).then(on => { if (!on && inside()) { App.leave = null; App.go(); } }, () => { }); return view.call(this, el, p); }
+    page(el, '<h1>Khu giáo viên</h1><p role="status">Đang kiểm tra quyền giáo viên...</p>'); check(el);
+  };
+  async function check(el) {
+    if (document.readyState === 'loading') { await new Promise(r => document.addEventListener('DOMContentLoaded', r, { once: true })); if (el.isConnected) App.go(); return; }
+    const u = Acc.user(); if (!u || u.dead) return gate(el, !!u);
+    let on; try { on = await askRole(u); } catch (e) {
+      if (!el.isConnected) return; if (e.code === 'login') return gate(el, true);
+      const b = page(el, `<h1>Khu giáo viên</h1><p>${esc(Acc.say(e))}</p><button class="btn" data-r>Thử lại</button>`); $('[data-r]', b).onclick = () => App.go(); return;
+    }
+    if (el.isConnected) on ? App.go() : claim(el);
   }
 
   async function home(b) {
-    busy(b); let L; try { C.me = await Acc.rpc('teacher_me'); if (C.me.teacher) L = await list(true); } catch (e) { return b.isConnected && fail(b, e, () => home(b)); } if (!b.isConnected) return; if (!C.me.teacher) return claim(b);
+    busy(b); let L; try { C.me = await Acc.rpc('teacher_me'); if (C.me.teacher) L = await list(true); } catch (e) { return b.isConnected && fail(b, e, () => home(b)); } if (!b.isConnected) return; if (!C.me.teacher) { remember(Acc.user(), false); return App.go(); }
     b.innerHTML = `<h1>Tiến độ lớp</h1><p style="font-size:18px;max-width:62ch">${L.length ? 'Chọn lớp để xem điểm và bài đã học của từng em.' : 'Tạo lớp đầu tiên, rồi gửi liên kết vào lớp cho học sinh. Em nào vào lớp thì tiến độ của em đó hiện ở đây.'}</p>
     ${L.length ? `<div class="lops">${L.map(c => `<a class="lopc" href="#/gv/tien-do/${esc(c.id)}"><b>${esc(c.name)}</b><span>${c.n} học sinh</span><small>Mã lớp ${esc(nice(c.code))}</small></a>`).join('')}</div>` : ''}
     <form class="box" style="max-width:560px"><h3>Tạo lớp mới</h3><div class="row"><label class="grow"><span class="sr">Tên lớp</span><input type="text" name="n" maxlength="40" placeholder="Ví dụ: 7A năm học 2026-2027" required></label><button class="btn">Tạo lớp</button></div></form>
     ${C.me.admin ? `<section class="box" style="max-width:560px"><h3>Mời giáo viên khác</h3><p>Tạo mã rồi gửi riêng cho thầy cô đó. Mã dùng một lần, hết hạn sau 7 ngày. Mỗi giáo viên chỉ xem được lớp do mình tạo.</p><button class="btn b2" data-inv>Tạo mã mời</button></section>` : ''}`;
     const f = $('form', b); f.onsubmit = e => { e.preventDefault(); run($('button', f), async () => { const r = await Acc.rpc('class_create', { name: f.n.value }); C.list = null; location.hash = '#/gv/tien-do/' + r.id; }); };
-    const i = $('[data-inv]', b); if (i) i.onclick = () => run(i, async () => { const c = nice((await Acc.rpc('teacher_invite')).code); modal(`<h3>Mã mời giáo viên</h3><p>Mã chỉ hiện một lần này. Thầy cô nhận mã tạo tài khoản, mở Giáo viên, Tiến độ lớp rồi nhập mã.</p><div class="code"><strong>${esc(c)}</strong></div><div class="row"><button class="btn" data-c>Chép mã</button><button class="btn b2" data-x>Đóng</button></div>`, d => $('[data-c]', d).onclick = () => { d.close(); copy(c); }); });
+    const i = $('[data-inv]', b); if (i) i.onclick = () => run(i, async () => { const c = nice((await Acc.rpc('teacher_invite')).code); modal(`<h3>Mã mời giáo viên</h3><p>Mã chỉ hiện một lần này. Thầy cô nhận mã tạo tài khoản, mở mục Giáo viên rồi nhập mã.</p><div class="code"><strong>${esc(c)}</strong></div><div class="row"><button class="btn" data-c>Chép mã</button><button class="btn b2" data-x>Đóng</button></div>`, d => $('[data-c]', d).onclick = () => { d.close(); copy(c); }); });
   }
 
   const cell = (n, max) => { const k = !n ? 0 : Math.max(1, Math.ceil(n / max * 4)); return `h${Math.min(k, 4)}`; };
@@ -105,8 +129,7 @@ const Lop = (() => {
   }
 
   return async (b, id, k) => {
-    if (document.readyState === 'loading') { busy(b); await new Promise(r => document.addEventListener('DOMContentLoaded', r, { once: true })); if (!b.isConnected) return; }
-    const u = Acc.user(); if (!u || u.dead) return gate(b, !!u); if (!id) return home(b); if (!/^[0-9a-f-]{36}$/.test(id)) return fail(b, { code: 'denied' }); return k && k !== 'bai' ? one(b, id, k) : lop(b, id, k || '');
+    if (!id) return home(b); if (!/^[0-9a-f-]{36}$/.test(id)) return fail(b, { code: 'denied' }); return k && k !== 'bai' ? one(b, id, k) : lop(b, id, k || '');
   };
 })();
 Teacher.progress = Lop;

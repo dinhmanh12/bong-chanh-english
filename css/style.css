@@ -299,3 +299,4 @@ footer.mini{padding:12px 0;font-size:13px}footer.mini .wrap{justify-content:cent
 @media(min-width:821px) and (max-width:1240px){.top:has(.nav a:nth-child(8)) .wrap{flex-wrap:wrap;padding-block:6px}.top .nav:has(a:nth-child(8)){order:3;width:100%}.nav:has(a:nth-child(8)) a{flex:1 0 auto;text-align:center;padding:9px 10px}}
 @media(max-width:1240px){.top:has(.nav a:nth-child(8)){position:static}.ebar,.steps{top:0}}
 @media(max-width:430px){.top:has(.nav a:nth-child(8)) .brand{font-size:17px}.top:has(.nav a:nth-child(8)) .brand .bird{width:30px;height:28px}.top .xp{font-size:15px;padding-inline:2px}.top .acc,.top .acc.in{margin-left:0}.eo label{padding-inline:10px;gap:8px}.eo i{width:24px;line-height:24px;height:24px}.eo label{overflow-wrap:break-word;hyphens:manual;font-size:15.5px}}
+.gvgate>*+*{margin-top:20px}
