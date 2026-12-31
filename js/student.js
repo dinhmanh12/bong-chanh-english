@@ -35,10 +35,34 @@ const Student = {
     const u = DB.get(id); if (!u) return App.lost(el); const LS = lessonsOf(u); if (!LS.some(l => l.k === k)) k = 'v';
     DB.s.last = `${id}/${k}`; DB.save(); el.className = 't' + u.grade; const st = DB.s.stars[id] || {}, keep = el.dataset.unit === id; el.dataset.unit = id;
     el.innerHTML = `<section class="uhead"><div class="wrap"><div class="txt"><a class="crumb" href="#/lop/${u.grade}">${ic('left')} Bản đồ lớp ${u.grade}</a><p style="font-weight:600">${esc(unitNo(u))}</p><h1 lang="en">${esc(u.en)}</h1><p class="vi">${esc(u.vi)}</p></div><div class="pic">${Art.scene(u.grade)}</div></div></section>
-    <nav class="steps" aria-label="Các tiết trong bài"><div class="wrap">${LS.map(l => `<a href="#/bai/${esc(id)}/${l.k}" class="${l.k === k ? 'on' : ''}" ${l.k === k ? 'aria-current="page"' : ''}><small>${l.s} ${starRow(st[l.k] || 0)}</small>${l.t}</a>`).join('')}</div></nav><div class="wrap lesson"></div>`;
+    <nav class="steps" aria-label="Các tiết trong bài"><div class="wrap">${LS.map(l => `<a href="#/bai/${esc(id)}/${l.k}" class="${l.k === k ? 'on' : ''}" ${l.k === k ? 'aria-current="page"' : ''}><small>${l.s} ${starRow(st[l.k] || 0)}</small>${l.t}</a>`).join('')}</div></nav><div class="wrap lesson"></div>`; this.dragBar($('.steps', el), keep);
     const b = $('.lesson', el); this['l_' + k](b, u);
     const n = LS[LS.findIndex(l => l.k === k) + 1]; b.insertAdjacentHTML('beforeend', `<div class="row sp"><a class="btn b2" href="#/lop/${u.grade}">${ic('left')} Về bản đồ</a>${n ? `<a class="btn b3" href="#/bai/${esc(id)}/${n.k}">${n.s}: ${n.t} ${ic('right')}</a>` : ''}</div>`);
     if (keep) { const s = $('.steps', el); if (s.getBoundingClientRect().top < 0 || scrollY > s.offsetTop) scrollTo(0, s.offsetTop - 64); return true; }
+  },
+  /* Thanh chọn tiết: kéo bằng chuột, vuốt, hoặc bấm mũi tên; tiết đang học luôn nằm trong khung nhìn */
+  dragBar(nav, keep) {
+    const w = $('.wrap', nav), on = $('.on', w); nav.classList.add('drag');
+    nav.insertAdjacentHTML('beforeend', ['pre', 'nxt'].map(c => `<button type="button" class="stgo ${c}" tabindex="-1" aria-label="${c === 'pre' ? 'Xem các tiết trước' : 'Xem các tiết sau'}"><i>${ic(c === 'pre' ? 'left' : 'right')}</i></button>`).join(''));
+    const [p, n] = $$('.stgo', nav), max = () => w.scrollWidth - w.clientWidth;
+    const see = () => { p.classList.toggle('see', w.scrollLeft > 4); n.classList.toggle('see', w.scrollLeft < max() - 4); nav.classList.toggle('more', max() > 4); };
+    const soft = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+    const mid = b => { const a = on.getBoundingClientRect(), r = w.getBoundingClientRect(), l = a.left - r.left + w.scrollLeft, g = innerWidth > 820 ? 88 : 64;
+      let x = Math.max(0, Math.min(max(), l - (r.width - a.width) / 2)); if (x > 4 && l - x < g) x = Math.max(0, l - g); if (x < max() - 4 && x + r.width - l - a.width < g) x = Math.min(max(), l + a.width + g - r.width);
+      w.scrollTo({ left: x, behavior: b }); };
+    p.onclick = () => w.scrollBy({ left: -w.clientWidth * .6, behavior: soft }); n.onclick = () => w.scrollBy({ left: w.clientWidth * .6, behavior: soft });
+    w.addEventListener('scroll', () => { this.barX = w.scrollLeft; see(); }, { passive: true });
+    w.addEventListener('dragstart', e => e.preventDefault());
+    let moved = false;
+    w.addEventListener('pointerdown', e => {
+      moved = false; if (e.pointerType !== 'mouse' || e.button) return; const x = e.clientX, l = w.scrollLeft;
+      const mv = v => { if (!moved && Math.abs(v.clientX - x) < 6) return; moved = true; nav.classList.add('pull'); w.scrollLeft = l - (v.clientX - x); };
+      const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); nav.classList.remove('pull'); };
+      addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
+    });
+    w.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    if (keep) w.scrollLeft = this.barX || 0; mid(keep ? soft : 'auto'); see();
+    let cw = w.clientWidth; const ro = new ResizeObserver(() => { if (!nav.isConnected) return ro.disconnect(); if (w.clientWidth !== cw) { cw = w.clientWidth; mid('auto'); } see(); }); ro.observe(w); $$('a', w).forEach(a => ro.observe(a));
   },
   goal: (items) => `<div class="goal">${Art.bird()}<div><h3>Sau tiết này em có thể</h3><ul>${items.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`,
   quizBox(b, u, k, title) {
