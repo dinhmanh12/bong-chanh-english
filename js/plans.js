@@ -115,26 +115,28 @@ function paperParts() {
   const cloze = c => [`<p><b>${esc(c.t)}</b></p><p>${esc(c.p)}</p>`, c.q.map((a, i) => ({ q: `(${i + 1})`, a }))];
   return { part, mc, wr, cloze, key, html: () => H };
 }
-function sheetHTML(u, o) {
-  const p = paperParts(), B = bankOf(u);
-  if (o.v) { const v = pick(u.v, 8), m = shuffle(v); p.part('Match the words with their meanings', `<table>${v.map((x, i) => `<tr><td style="width:45%">${i + 1}. ${esc(x.w)}</td><td>${ABC[i].toLowerCase()}. ${esc(m[i].m)}</td></tr>`).join('')}</table>`, v.map((x, i) => `${i + 1}${ABC[m.indexOf(x)].toLowerCase()}`).join(', ')); }
+/* Mỗi phần xáo theo mã riêng, nên thêm hay bớt một phần không làm đổi các phần còn lại */
+function sheetHTML(u, o, ma) { try { return sheetBody(u, o, ma); } finally { rnd = Math.random; } }
+function sheetBody(u, o, ma) {
+  const p = paperParts(), B = bankOf(u), on = k => { rnd = rng(`${ma}${u.id}${k}`); return o[k]; };
+  if (on('v')) { const v = pick(u.v, 8), m = shuffle(v); p.part('Match the words with their meanings', `<table>${v.map((x, i) => `<tr><td style="width:45%">${i + 1}. ${esc(x.w)}</td><td>${ABC[i].toLowerCase()}. ${esc(m[i].m)}</td></tr>`).join('')}</table>`, v.map((x, i) => `${i + 1}${ABC[m.indexOf(x)].toLowerCase()}`).join(', ')); }
   const D = deepOf(u);
-  if (o.c && D) { const c = pick(D.c, 6), m = shuffle(c); p.part('Match the phrases with their meanings', `<table>${c.map((x, i) => `<tr><td style="width:45%">${i + 1}. ${esc(x.en)}</td><td>${ABC[i].toLowerCase()}. ${esc(m[i].vi)}</td></tr>`).join('')}</table>`, c.map((x, i) => `${i + 1}${ABC[m.indexOf(x)].toLowerCase()}`).join(', ')); }
-  if (o.q) p.part('Choose the correct answer (grammar)', ...p.mc(shuffle(u.q)));
-  if (o.m1 && B) p.part('Mức 1. Choose the correct answer', ...p.mc(shuffle(B.a)));
-  if (o.o) { const s = pick(Q.orderable(u), 4); if (s.length) p.part('Put the words in the correct order', `<ol>${s.map(x => `<li>${shuffle(x.e.replace(/[.!?]$/, '').split(/\s+/)).map(esc).join(' / ')}<br>....................................................................................................</li>`).join('')}</ol>`, s.map((x, i) => `${i + 1}. ${esc(x.e)}`).join(' ')); }
-  if (o.r && u.r.p) { const [h, k] = p.mc(u.r.q); p.part('Read the text and choose the correct answer', `<p><b>${esc(u.r.t)}</b></p><p>${esc(u.r.p)}</p>` + h, k); }
-  if (o.f && D) { const e = shuffle(D.g.flatMap(x => x?.er || [])); if (e.length) p.part('Find and correct the mistake in each sentence', `<ol>${e.map(x => `<li>${esc(x.no)}<br>....................................................................................................</li>`).join('')}</ol>`, e.map((x, i) => `${i + 1}. ${esc(x.ok)}`).join(' ')); }
-  if (o.m2 && B) p.part('Mức 2. Complete the sentences', ...p.wr(shuffle(B.b)));
-  if (o.m3 && B) { p.part('Mức 3. Correct the underlined mistakes', ...p.wr(shuffle(B.c.filter(x => x.t === 'fix')))); p.part('Mức 3. Complete the second sentence so that it means the same as the first', ...p.wr(shuffle(B.c.filter(x => x.t === 'rw')))); }
-  if (o.m4 && B) { const [t, q] = p.cloze(B.cl), [h, k] = p.mc(q); p.part('Mức 4. Choose the best word for each gap', t + h, k); p.part('Mức 4. Rewrite the sentences, using the word in brackets if there is one', ...p.wr(shuffle(B.d))); }
-  if (o.p && B) { const [h, k] = p.mc(B.r.q); p.part('Advanced reading', `<p><b>${esc(B.r.t)}</b></p><p>${esc(B.r.p)}</p>` + h, k); }
-  const dk = DANG.map(d => d.k).filter(k => o[k]), X = dk.length && moreOf(u) ? dangHTML(u, dk) : null;
-  if (o.w && u.wr) p.part('Writing', `<p>${esc(u.wr)} (about ${u.wn} words)</p>${'<p>....................................................................................................................</p>'.repeat(7)}`);
+  if (on('c') && D) { const c = pick(D.c, 6), m = shuffle(c); p.part('Match the phrases with their meanings', `<table>${c.map((x, i) => `<tr><td style="width:45%">${i + 1}. ${esc(x.en)}</td><td>${ABC[i].toLowerCase()}. ${esc(m[i].vi)}</td></tr>`).join('')}</table>`, c.map((x, i) => `${i + 1}${ABC[m.indexOf(x)].toLowerCase()}`).join(', ')); }
+  if (on('q')) p.part('Choose the correct answer (grammar)', ...p.mc(shuffle(u.q)));
+  if (on('m1') && B) p.part('Mức 1. Choose the correct answer', ...p.mc(shuffle(B.a)));
+  if (on('o')) { const s = pick(Q.orderable(u), 4); if (s.length) p.part('Put the words in the correct order', `<ol>${s.map(x => `<li>${shuffle(x.e.replace(/[.!?]$/, '').split(/\s+/)).map(esc).join(' / ')}<br>....................................................................................................</li>`).join('')}</ol>`, s.map((x, i) => `${i + 1}. ${esc(x.e)}`).join(' ')); }
+  if (on('r') && u.r.p) { const [h, k] = p.mc(u.r.q); p.part('Read the text and choose the correct answer', `<p><b>${esc(u.r.t)}</b></p><p>${esc(u.r.p)}</p>` + h, k); }
+  if (on('f') && D) { const e = shuffle(D.g.flatMap(x => x?.er || [])); if (e.length) p.part('Find and correct the mistake in each sentence', `<ol>${e.map(x => `<li>${esc(x.no)}<br>....................................................................................................</li>`).join('')}</ol>`, e.map((x, i) => `${i + 1}. ${esc(x.ok)}`).join(' ')); }
+  if (on('m2') && B) p.part('Mức 2. Complete the sentences', ...p.wr(shuffle(B.b)));
+  if (on('m3') && B) { p.part('Mức 3. Correct the underlined mistakes', ...p.wr(shuffle(B.c.filter(x => x.t === 'fix')))); p.part('Mức 3. Complete the second sentence so that it means the same as the first', ...p.wr(shuffle(B.c.filter(x => x.t === 'rw')))); }
+  if (on('m4') && B) { const [t, q] = p.cloze(B.cl), [h, k] = p.mc(q); p.part('Mức 4. Choose the best word for each gap', t + h, k); p.part('Mức 4. Rewrite the sentences, using the word in brackets if there is one', ...p.wr(shuffle(B.d))); }
+  if (on('p') && B) { const [h, k] = p.mc(B.r.q); p.part('Advanced reading', `<p><b>${esc(B.r.t)}</b></p><p>${esc(B.r.p)}</p>` + h, k); }
+  const dk = DANG.map(d => d.k).filter(k => o[k]), X = dk.length && moreOf(u) ? dangHTML(u, dk, ma) : null;
+  if (on('w') && u.wr) p.part('Writing', `<p>${esc(u.wr)} (about ${u.wn} words)</p>${'<p>....................................................................................................................</p>'.repeat(7)}`);
   return `<p>Họ và tên: ............................................................ &nbsp; Lớp: .................... &nbsp; Điểm: ....................</p><h1>PHIẾU BÀI TẬP<br>${esc(unitNo(u))}: ${esc(u.en)}</h1>${p.html()}${X ? (p.key.length ? '<h1>LUYỆN THEO DẠNG</h1>' : '') + X.H : ''}<div class="pb"><h2>Đáp án</h2>${p.key.map(k => `<p>${k}</p>`).join('')}${X ? (p.key.length ? '<p><b>Luyện theo dạng</b></p>' : '') + X.K : ''}</div>`;
 }
 const SCOPES = [{ k: 'g1', t: 'Giữa học kì 1 (Unit 1 đến 3)', a: 1, b: 3 }, { k: 'c1', t: 'Cuối học kì 1 (Unit 1 đến 6)', a: 1, b: 6 }, { k: 'g2', t: 'Giữa học kì 2 (Unit 7 đến 9)', a: 7, b: 9 }, { k: 'c2', t: 'Cuối học kì 2 (Unit 7 đến 12)', a: 7, b: 12 }];
-function testHTML(g, sc, ver, opt) {
+function testHTML(g, sc, ver) {
   const S = SCOPES.find(s => s.k === sc), one = !S && DB.get(sc.slice(1)), us = S ? BC.units.filter(u => u.grade === g && u.no >= S.a && u.no <= S.b).map(u => DB.get(u.id)) : [one], quick = !S && sc[0] === 'q', p = paperParts();
   /* lấy đều câu từ các Unit */
   const take = (f, n) => { const L = shuffle(us).map(u => shuffle(f(u))), out = []; for (let i = 0; out.length < n && L.some(l => l.length); i++) { const x = L[i % L.length].pop(); if (x) out.push(x); } return out; };
@@ -151,5 +153,5 @@ function testHTML(g, sc, ver, opt) {
   }
   const name = S ? S.t : `Unit ${one.no}: ${one.en}`, ma = `${g}0${ver}`;
   return `<p>Trường: ................................................ &nbsp; Họ và tên: ................................................ &nbsp; Lớp: ............</p><h1>ĐỀ KIỂM TRA ${quick ? '15' : '45'} PHÚT, TIẾNG ANH LỚP ${g}<br>${esc(name)}</h1><p style="text-align:center">Mã đề ${ma} &nbsp; Điểm: ....................</p>${p.html()}`
-    + (opt.da ? `<div class="pb"><h2>Đáp án, mã đề ${ma}</h2>${p.key.map(k => `<p>${k}</p>`).join('')}</div>` : '') + (opt.mt ? `<div class="pb"><h2>Ma trận đề</h2><table><tr><th>Phần</th>${MUC.map(m => `<th>${m.t}</th>`).join('')}</tr>${mt.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</table><p>Phạm vi: ${us.map(u => `Unit ${u.no} ${esc(u.en)}`).join('; ')}.</p></div>` : '');
+    + `<div class="pb" data-kem="da"><h2>Đáp án, mã đề ${ma}</h2>${p.key.map(k => `<p>${k}</p>`).join('')}</div><div class="pb" data-kem="mt"><h2>Ma trận đề</h2><table><tr><th>Phần</th>${MUC.map(m => `<th>${m.t}</th>`).join('')}</tr>${mt.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</table><p>Phạm vi: ${us.map(u => `Unit ${u.no} ${esc(u.en)}`).join('; ')}.</p></div>`;
 }

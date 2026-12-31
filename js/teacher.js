@@ -102,24 +102,26 @@ const Teacher = {
   sheet(b, id) {
     const u = DB.get(id); if (!u) return App.lost(b); const B = bankOf(u), D = deepOf(u), N = { v: 'Nối từ', ...(D ? { c: 'Nối cụm từ' } : {}), q: 'Trắc nghiệm ngữ pháp', ...(D ? { f: 'Tìm lỗi sai' } : {}), o: 'Xếp câu', r: 'Đọc hiểu', w: 'Viết', ...(B ? { m1: 'Mức 1', m2: 'Mức 2', m3: 'Mức 3', m4: 'Mức 4', p: 'Đọc nâng cao' } : {}), ...(moreOf(u) ? Object.fromEntries(DANG.map(d => [d.k, d.t])) : {}) };
     const SETS = B ? [['Nâng dần 4 mức', 'm1 m2 m3 m4'], ['Cơ bản', D ? 'v c q m1' : 'v q m1'], ['Trung bình', D ? 'o r f m2' : 'o r m2'], ['Nâng cao', 'm3 m4 p'], ...(moreOf(u) ? [['Theo dạng đề thi', 'd1 d2 d3 d4 d5 d6']] : []), ['Đầy đủ', Object.keys(N).join(' ')]] : [['Cơ bản', 'v q'], ['Đầy đủ', 'v q o r w']];
-    let o = {}; const use = s => { o = Object.fromEntries(s.split(' ').map(k => [k, 1])); }; use(SETS[0][1]);
-    const P = this.doc(b, u, `Phiếu bài tập ${esc(u.en)}`, sheetHTML(u, o), { name: `Phieu-bai-tap-lop${u.grade}-unit${u.no}`, top: `<p style="margin-bottom:8px">Chọn bộ có sẵn cho từng nhóm học sinh, hoặc bật tắt từng phần.</p><div class="row" style="margin-bottom:10px">${SETS.map((s, i) => `<button class="btn b2 sm" data-set="${i}">${s[0]}</button>`).join('')}</div><div class="seg" role="group" aria-label="Phần bài tập">${Object.keys(N).map(k => `<button data-k="${k}">${N[k]}</button>`).join('')}</div>`, btn: `<button class="btn b2" data-n>${ic('dice')} Đổi đề</button>` });
-    const paint = () => { $$('.seg button', b).forEach(x => { const on = !!o[x.dataset.k]; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); }); }, draw = () => { paint(); P.innerHTML = sheetHTML(u, o); }; paint();
+    let o = {}, ma = Math.random(); const use = s => { o = Object.fromEntries(s.split(' ').map(k => [k, 1])); }; use(SETS[0][1]);
+    const P = this.doc(b, u, `Phiếu bài tập ${esc(u.en)}`, sheetHTML(u, o, ma), { name: `Phieu-bai-tap-lop${u.grade}-unit${u.no}`, top: `<p style="margin-bottom:8px">Chọn bộ có sẵn cho từng nhóm học sinh, hoặc bật tắt từng phần.</p><div class="row" style="margin-bottom:10px">${SETS.map((s, i) => `<button class="btn b2 sm" data-set="${i}">${s[0]}</button>`).join('')}</div><div class="seg" role="group" aria-label="Phần bài tập">${Object.keys(N).map(k => `<button data-k="${k}">${N[k]}</button>`).join('')}</div>`, btn: `<button class="btn b2" data-n>${ic('dice')} Đổi đề</button>` });
+    const paint = () => { $$('.seg button', b).forEach(x => { const on = !!o[x.dataset.k]; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); }); }, draw = () => { paint(); P.innerHTML = sheetHTML(u, o, ma); }; paint();
     $('.seg', b).onclick = e => { const x = e.target.closest('[data-k]'); if (!x) return; o[x.dataset.k] = +!o[x.dataset.k]; draw(); }; $$('[data-set]', b).forEach(x => x.onclick = () => { use(SETS[x.dataset.set][1]); draw(); });
-    $('[data-n]', b).onclick = () => { draw(); toast('Đã xáo câu hỏi và đáp án'); };
+    $('[data-n]', b).onclick = () => { ma = Math.random(); draw(); toast('Đã xáo câu hỏi và đáp án'); };
   },
 
   test(b) {
-    const g0 = +(sessionStorage.g || 6); let g = g0, sc = 'g1', ver = 1, P, opt = { mt: 1, da: 1 };
+    const g0 = +(sessionStorage.g || 6); let g = g0, sc = 'g1', ver = 1, P, kem = {}, opt = { mt: 1, da: 1 };
     const luyen = () => deList(g).flatMap(k => { const I = deInfo(g, k); return Array.from({ length: I.n }, (_, i) => [`luyen:${k}:${i + 1}`, `${I.t}${I.u ? ', ' + I.sub.toLowerCase() : ''}, đề số ${i + 1}`]); });
     const scopes = () => [...SCOPES.map(s => [s.k, s.t]), ...DB.all(g).filter(bankOf).flatMap(u => [['q' + u.id, `15 phút, Unit ${u.no}: ${u.en}`], ['h' + u.id, `45 phút, Unit ${u.no}: ${u.en}`]])];
-    const draw = () => { const L = sc.split(':'); P.innerHTML = L[0] === 'luyen' ? deHTML(makeDe(g, L[1], +L[2]), opt.da) : testHTML(g, sc, ver, opt); const x = $('[data-lk]', b); if (x) { x.hidden = L[0] !== 'luyen'; $('[data-n]', b).hidden = !x.hidden; $('[data-o=mt]', b).hidden = !x.hidden; } };
+    /* Bật tắt ma trận, đáp án: chỉ gỡ hoặc gắn lại phần đó, câu hỏi và chữ thầy cô đã sửa giữ nguyên */
+    const show = () => ['da', 'mt'].forEach(k => { if (kem[k]) opt[k] ? P.append(kem[k]) : kem[k].remove(); });
+    const draw = () => { const L = sc.split(':'); P.innerHTML = L[0] === 'luyen' ? deHTML(makeDe(g, L[1], +L[2])) : testHTML(g, sc, ver); kem = Object.fromEntries($$('[data-kem]', P).map(x => [x.dataset.kem, x])); show(); const x = $('[data-lk]', b); if (x) { x.hidden = L[0] !== 'luyen'; $('[data-n]', b).hidden = !x.hidden; $('[data-o=mt]', b).hidden = !x.hidden; } };
     P = this.doc(b, { grade: g }, 'Đề kiểm tra', '', { name: 'De-kiem-tra', top: `<p>Đề tự tạo: bấm Đổi đề để ra câu khác. Đề có sẵn: giống hệt phần Đề luyện của học sinh, thầy cô in ra hoặc gửi liên kết cho các em làm trên máy.</p><div class="duo" style="margin:12px 0"><label class="f">Khối lớp<select id="tg">${[6, 7, 8, 9].map(x => `<option ${x === g ? 'selected' : ''}>${x}</option>`).join('')}</select></label><label class="f">Loại đề<select id="ts"></select></label></div><div class="seg" role="group" aria-label="Phần kèm theo"><button data-o="mt" class="on" aria-pressed="true">Kèm ma trận</button><button data-o="da" class="on" aria-pressed="true">Kèm đáp án</button></div>`, btn: `<button class="btn b2" data-n>${ic('dice')} Đổi đề</button><button class="btn b2" data-lk hidden>${ic('link')} Sao chép liên kết làm bài</button>` });
     $('[data-lk]', b).onclick = () => { const L = sc.split(':'); copy(`${location.href.split(/[?#]/)[0]}#/de/${g}/${L[1]}/${L[2]}`); };
     const op = a => a.map(s => `<option value="${esc(s[0])}">${esc(s[1])}</option>`).join('');
     const fill = () => { $('#ts').innerHTML = `<optgroup label="Đề tự tạo">${op(scopes())}</optgroup><optgroup label="Đề có sẵn">${op(luyen())}</optgroup>`; sc = $('#ts').value; draw(); }; fill();
     $('#tg').onchange = e => { g = +e.target.value; sessionStorage.g = g; fill(); }; $('#ts').onchange = e => { sc = e.target.value; draw(); }; $('[data-n]', b).onclick = () => { ver = ver % 8 + 1; draw(); toast(`Đã tạo đề mới, mã ${g}0${ver}`); };
-    $('.seg', b).onclick = e => { const x = e.target.closest('[data-o]'); if (!x) return; opt[x.dataset.o] = +!opt[x.dataset.o]; x.classList.toggle('on', !!opt[x.dataset.o]); x.setAttribute('aria-pressed', !!opt[x.dataset.o]); draw(); };
+    $('.seg', b).onclick = e => { const x = e.target.closest('[data-o]'); if (!x) return; opt[x.dataset.o] = +!opt[x.dataset.o]; x.classList.toggle('on', !!opt[x.dataset.o]); x.setAttribute('aria-pressed', !!opt[x.dataset.o]); show(); };
   },
 
   ppct(b, g) {
