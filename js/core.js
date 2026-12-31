@@ -11,10 +11,10 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const LESSONS = [
   { k: 'v', t: 'Từ vựng và phát âm', s: 'Tiết 1', i: 'book' }, { k: 'g', t: 'Ngữ pháp', s: 'Tiết 2', i: 'pen' }, { k: 'r', t: 'Đọc hiểu', s: 'Tiết 3', i: 'eye' },
   { k: 'w', t: 'Nói và viết', s: 'Tiết 4', i: 'mic' }, { k: 'o', t: 'Ôn tập và trò chơi', s: 'Tiết 5', i: 'game' },
-  { k: 'x', t: 'Bài tập bốn mức', s: 'Tiết 6', i: 'star' }, { k: 'p', t: 'Đọc nâng cao và dự án', s: 'Tiết 7', i: 'list' }];
+  { k: 'x', t: 'Bài tập bốn mức', s: 'Tiết 6', i: 'star' }, { k: 'p', t: 'Đọc nâng cao và dự án', s: 'Tiết 7', i: 'list' }, { k: 'c', t: 'Giao tiếp và nghe', s: 'Tiết 8', i: 'sound' }];
 /* Bốn mức khó tăng dần, dữ liệu nằm trong js/data/b6.js đến b9.js. Bài giáo viên tự thêm không có ngân hàng này */
 const MUC = [{ k: 'm1', t: 'Nhận biết', d: 'Chọn đáp án đúng, nhớ từ và công thức' }, { k: 'm2', t: 'Thông hiểu', d: 'Tự điền dạng đúng của từ, xếp câu' }, { k: 'm3', t: 'Vận dụng', d: 'Sửa lỗi sai và viết lại câu' }, { k: 'm4', t: 'Vận dụng cao', d: 'Điền đoạn văn, biến đổi câu khó' }];
-const bankOf = u => BC.bank[u.id], lessonsOf = u => LESSONS.filter(l => bankOf(u) || !'xp'.includes(l.k)), maxStars = u => lessonsOf(u).length * 3;
+const bankOf = u => BC.bank[u.id], sgkOf = u => BC.sgk[u.id], lessonsOf = u => LESSONS.filter(l => l.k === 'c' ? sgkOf(u) : bankOf(u) || !'xp'.includes(l.k)), maxStars = u => lessonsOf(u).length * 3;
 const partName = p => DANG.find(d => d.k === p) ? 'Luyện ' + DANG.find(d => d.k === p).t.toLowerCase() : MUC.find(m => m.k === p) ? `Mức ${p[1]}: ${MUC[p[1] - 1].t}` : LESSONS.find(l => l.k === p)?.t || '';
 const GRADES = {
   6: { p: 'Đầm sen', d: 'Làm quen trường lớp, nhà cửa, bạn bè và ngày Tết' }, 7: { p: 'Biển xanh', d: 'Sở thích, sức khoẻ, phim ảnh, lễ hội và du lịch' },
@@ -138,6 +138,8 @@ const Q = {
   cloze: c => c.q.map((a, i) => ({ k: 'mc', tag: c.t, ctx: c.p, q: `Từ nào hợp với chỗ trống (${i + 1})?`, a, x: '' })),
   orderable: u => u.v.filter(v => { const n = v.e.split(/\s+/).length; return n > 3 && n < 11; }),
   set(u, k) {
+    const G = sgkOf(u);
+    if (k === 'c') { if (!G) return []; const w = shuffle(G.w), W = { v: G.w }; return [...shuffle(G.q).map(Q.mc), ...w.slice(0, 2).map(x => Q.mean(x, W)), ...w.slice(2, 4).map(x => Q.word(x, W)), ...w.slice(4, 6).map(x => Q.hear(x, W)), ...w.slice(6, 8).map(Q.type), ...pick(Q.orderable({ v: G.p.map(p => ({ e: p.en })).filter(v => !/[.!?] ./.test(v.e)) }), 2).map(Q.order)]; }
     const v = shuffle(u.v), o = Q.orderable(u);
     if (k === 'v') return v.length < 16 ? shuffle([...v.slice(0, 3).map(x => Q.mean(x, u)), ...v.slice(3, 6).map(x => Q.word(x, u)), ...v.slice(6, 8).map(x => Q.hear(x, u))]).concat(v.slice(8, 10).map(Q.type)) : shuffle([...v.slice(0, 4).map(x => Q.mean(x, u)), ...v.slice(4, 8).map(x => Q.word(x, u)), ...v.slice(8, 11).map(x => Q.hear(x, u))]).concat(v.slice(11, 16).map(Q.type));
     if (k === 'g') return [...shuffle(u.q).map(Q.mc), ...pick((deepOf(u)?.g || []).flatMap(x => x?.er || []), 3).map(r => ({ k: 'mc', q: 'Câu nào viết đúng?', a: [r.ok, r.no], x: r.why })), ...pick(o, 2).map(Q.order)];

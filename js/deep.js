@@ -21,19 +21,19 @@ function bindDeep(b) {
 const jumps = a => `<div class="jump" role="navigation" aria-label="Các phần trong tiết">${a.map(x => `<button data-jump="${x[0]}">${x[1]}</button>`).join('')}</div>`;
 
 /* ---------- Hội thoại: nghe, hiện lời, đóng vai ---------- */
-function dialogBox(box, D, u) {
-  const who = [...new Set(D.l.map(x => x.who))];
-  box.innerHTML = `<section class="sheet dlg" data-box><div class="row sp"><div><h3 lang="en" style="margin-bottom:4px">${esc(D.t)}</h3><p>${esc(D.st)}</p></div><button class="btn" data-pl>${ic('sound')} Nghe hội thoại</button></div>
-    <p class="small muted">Nghe hai lần khi chưa mở lời thoại, trả lời câu hỏi, rồi mở ra để kiểm tra và đóng vai.</p>
-    <div class="row">${togBtn('.lines', 'Hiện lời thoại', 'Ẩn lời thoại')}${togBtn('.lines small', 'Hiện bản dịch', 'Ẩn bản dịch')}<label class="row" style="gap:8px">Em đóng vai <select data-role><option value="">Chỉ nghe</option>${who.map(w => `<option>${esc(w)}</option>`).join('')}</select></label></div>
+function dialogBox(box, D, u, o = {}) {
+  const who = [...new Set(D.l.map(x => x.who))], tr = D.l.some(x => x.vi), nm = o.name || 'hội thoại';
+  box.innerHTML = `<section class="sheet dlg" data-box><div class="row sp"><div><h3 lang="en" style="margin-bottom:4px">${esc(D.t)}</h3><p>${esc(D.st)}</p></div><button class="btn" data-pl>${ic('sound')} Nghe ${nm}</button></div>
+    <p class="small muted">${o.tip || 'Nghe hai lần khi chưa mở lời thoại, trả lời câu hỏi, rồi mở ra để kiểm tra và đóng vai.'}</p>
+    <div class="row">${togBtn('.lines', 'Hiện lời thoại', 'Ẩn lời thoại')}${tr ? togBtn('.lines small', 'Hiện bản dịch', 'Ẩn bản dịch') : ''}<label class="row" style="gap:8px" ${who.length > 1 ? '' : 'hidden'}>Em đóng vai <select data-role><option value="">Chỉ nghe</option>${who.map(w => `<option>${esc(w)}</option>`).join('')}</select></label></div>
     <div class="lines" hidden>${D.l.map((x, i) => `<div class="ln s${who.indexOf(x.who)}" data-i="${i}"><b>${esc(x.who)}</b><p lang="en">${esc(x.en)}</p><small hidden>${esc(x.vi)}</small></div>`).join('')}</div>
     <div class="turn" hidden><strong>Đến lượt em nói</strong><button class="btn b3 sm" data-nx>Em nói xong ${ic('right')}</button></div><div class="dq"></div></section>`;
   let run = 0; const L = $$('.ln', box), pl = $('[data-pl]', box), turn = $('.turn', box), role = $('[data-role]', box);
-  const stop = () => { run++; window.speechSynthesis?.cancel(); L.forEach(x => x.classList.remove('on')); turn.hidden = true; pl.innerHTML = `${ic('sound')} Nghe hội thoại`; pl.dataset.go = ''; };
+  const stop = () => { run++; window.speechSynthesis?.cancel(); L.forEach(x => x.classList.remove('on')); turn.hidden = true; pl.innerHTML = `${ic('sound')} Nghe ${nm}`; pl.dataset.go = ''; };
   const line = (i, id) => { if (id !== run) return; L.forEach(x => x.classList.remove('on')); if (!L[i] || !box.isConnected) return stop(); L[i].classList.add('on'); const x = D.l[i], nx = () => setTimeout(() => line(i + 1, id), 260); turn.hidden = true;
     if (role.value === x.who) { turn.hidden = false; $('[data-nx]', box).onclick = () => id === run && line(i + 1, id); } else speak(x.en, .88, () => id === run && nx(), who.indexOf(x.who)); };
   pl.onclick = () => { if (pl.dataset.go) return stop(); pl.dataset.go = 1; pl.innerHTML = `${ic('x')} Dừng`; if (role.value && $('.lines', box).hidden) $('[data-tog=".lines"]', box).click(); line(0, ++run); };
   role.onchange = stop; $('.lines', box).onclick = e => { const l = e.target.closest('.ln'); if (l) { stop(); const x = D.l[l.dataset.i]; speak(x.en, .85, null, who.indexOf(x.who)); } };
-  const dq = $('.dq', box), rest = () => { dq.className = 'dq'; dq.innerHTML = `<button class="btn b3">Trả lời ${D.q.length} câu hỏi nghe hiểu ${ic('right')}</button>`; $('button', dq).onclick = go; }, go = () => { dq.className = 'dq in'; runQuiz(dq, D.q.map(Q.mc), { title: 'Nghe hiểu', retry: go }); }; rest();
+  const dq = $('.dq', box), rest = () => { dq.className = 'dq'; dq.innerHTML = `<button class="btn b3">Trả lời ${D.q.length} câu hỏi nghe hiểu ${ic('right')}</button>`; $('button', dq).onclick = go; }, go = () => { dq.className = 'dq in'; runQuiz(dq, D.q.map(Q.mc), { title: 'Nghe hiểu', retry: go }); }; if (D.q.length) rest(); else dq.remove();
 }
 const deepGram = x => !x ? '' : `<div class="gd"><div><h4>Dùng khi nào</h4><ul>${x.u.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>${tbl(x.tb)}<div class="gd2"><div><h4>Lỗi hay gặp</h4>${x.er.map(r => `<div class="er"><p class="no" lang="en"><s>${esc(r.no)}</s></p><p class="ok" lang="en">${esc(r.ok)}</p><small>${esc(r.why)}</small></div>`).join('')}</div><div><h4>Ví dụ có dịch</h4>${x.ex.map(e => pairLi(e)).join('')}</div></div></div>`;

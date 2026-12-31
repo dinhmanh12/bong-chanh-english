@@ -9,6 +9,19 @@ const phanHoa = (a, b, c) => `<table><tr><th style="width:33%">Học sinh cần 
 const RUB = { w: [['Nội dung (4 điểm)', 'Đủ ý, có chi tiết riêng', 'Đủ ý chính, ít chi tiết', 'Thiếu ý hoặc lạc đề'], ['Bố cục (2 điểm)', 'Có câu mở, thân, kết và từ nối', 'Có bố cục, ít từ nối', 'Các câu rời rạc'], ['Ngữ pháp, từ vựng (3 điểm)', 'Tối đa 2 lỗi, dùng từ của bài', '3 đến 6 lỗi', 'Nhiều lỗi gây khó hiểu'], ['Chính tả, trình bày (1 điểm)', 'Sạch, đúng', 'Vài lỗi nhỏ', 'Nhiều lỗi']], p: [['Nội dung (4 điểm)', 'Đúng yêu cầu, có ý sáng tạo', 'Đúng yêu cầu', 'Thiếu phần'], ['Tiếng Anh (3 điểm)', 'Dùng đúng cấu trúc của bài', 'Có dùng, còn lỗi', 'Ít dùng'], ['Trình bày (2 điểm)', 'Nói rõ, nhìn người nghe', 'Còn nhìn giấy', 'Đọc nguyên văn'], ['Hợp tác (1 điểm)', 'Ai cũng có việc và hoàn thành', 'Phân công chưa đều', 'Một người làm hết']] };
 const rubric = k => `<table><tr><th style="width:25%">Tiêu chí</th><th>Tốt</th><th>Đạt</th><th>Cần cố gắng</th></tr>${RUB[k].map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
 
+/* ---------- Giáo án tiết 8: Giao tiếp và nghe ---------- */
+function planC(u, K, qa, dl, vb) {
+  const say = a => `<table>${a.map(l => `<tr><td style="width:14%"><b>${esc(l.who)}</b></td><td>${esc(l.en)}</td>${l.vi ? `<td><i>${esc(l.vi)}</i></td>` : ''}</tr>`).join('')}</table>`;
+  return { nl: 'giao tiếp đúng tình huống và nghe lấy thông tin.', kt: [`Biết cách ${esc(K.f.vi.charAt(0).toLowerCase() + K.f.vi.slice(1))} (<i>${esc(K.f.en)}</i>).`, `Nghe hiểu bài “${esc(K.l.t)}”.`, `Làm quen các từ: ${K.w.map(v => `<b>${esc(v.w)}</b>`).join(', ')}.`],
+    cl: ['Listen and repeat with the same intonation.', 'Change roles, please.', 'Read the questions before you listen.', 'What did you hear?'], bg: `Cột trái: ${K.p.slice(0, 3).map(p => `<i>${esc(p.en)}</i>`).join(' ')} Cột giữa: từ khoá của bài nghe. Cột phải: đáp án.`,
+    kk: '<p>Học sinh hay cố nghe từng từ và bỏ lỡ câu sau. Yêu cầu đọc trước câu hỏi, gạch chân từ khoá, chỉ ghi số và tên khi nghe. Nếu lớp nghe chưa kịp, dừng sau mỗi lượt lời ở lần nghe thứ ba.</p>', ph: ['Đóng vai theo lời thoại có sẵn. Trả lời hai câu nghe đầu.', 'Đóng vai theo tình huống mới. Trả lời đủ các câu nghe.', 'Tự nghĩ tình huống, kể lại bài nghe bằng ba đến bốn câu.'],
+    vn: ['Quay hoặc ghi âm một đoạn hội thoại ngắn dùng mẫu câu vừa học.', 'Trên web: Tiết 8, làm phần kiểm tra.', 'Chép mười từ thêm theo chủ đề, mỗi từ đặt một câu.'], hd: [
+      stepHTML(1, 'Khởi động', 5, 'Gợi tình huống cần giao tiếp.', `Đoạn đọc “${esc(K.c.t)}”.`, 'Câu trả lời của học sinh.', [[`Chiếu đoạn đọc, cho đọc nhanh hai phút rồi hỏi:${qa(K.c.q)}`, 'Đọc, trả lời, nói điều mình thấy thú vị.']]) + `<p>${esc(K.c.p)}</p>`,
+      stepHTML(2, `Giao tiếp: ${esc(K.f.en)}`, 15, 'Dùng đúng mẫu câu trong tình huống.', 'Mẫu câu, hội thoại mẫu và ba tình huống.', 'Các đoạn hội thoại của học sinh.', [[`Giới thiệu mẫu câu, đọc mẫu, sửa ngữ điệu (4 phút).${dl(K.p)}`, 'Nghe, đọc theo, ghi vở.'], ['Mở hội thoại mẫu, cho đóng vai theo cặp (4 phút).', 'Nghe, đọc phân vai, đổi vai.'], [`Giao tình huống (7 phút):${ulOf(K.t.map(t => `${esc(t[0])} <i>${esc(t[1])}</i>`))}`, 'Luyện cặp, hai đến ba cặp trình bày.']]) + `<p><b>Hội thoại mẫu:</b> ${esc(K.d.t)}. ${esc(K.d.st)}</p>${say(K.d.l)}<p><b>Câu hỏi kiểm tra nhanh:</b></p>${keyMC(K.q)}`,
+      stepHTML(3, 'Nghe hiểu', 20, 'Nghe lấy ý chính và thông tin chi tiết.', `Bài nghe “${esc(K.l.t)}”. ${esc(K.l.st)}`, 'Đáp án có dẫn chứng.', [['Trước khi nghe (4 phút): đọc nhan đề và câu hỏi, gạch chân từ khoá, đoán đáp án.', 'Làm theo cặp, nêu dự đoán.'], [`Nghe lần 1 và lần 2 (9 phút):${qa(K.l.q)}`, 'Chọn đáp án, so với bạn.'], [`Nghe lần 3 (4 phút), đúng hay sai:${olOf(K.l.tf.map(x => `${esc(x.q)} <b>${x.ok ? 'True' : 'False'}</b>`))}`, 'Trả lời, sửa câu sai cho đúng.'], ['Sau khi nghe (3 phút): phát lời bài nghe, tìm câu chứa đáp án.', 'Gạch chân bằng chứng.']]) + `<p><b>Lời bài nghe:</b></p>${say(K.l.l)}`,
+      stepHTML(4, 'Vận dụng', 5, 'Liên hệ bản thân.', 'Kể lại một thông tin nghe được và nói ý kiến của mình.', 'Hai đến ba câu của mỗi học sinh.', [['Gọi ngẫu nhiên ba em. Giao bài về nhà.', 'Trình bày, ghi bài tập.']]) + `<p><b>Phụ lục: từ thêm theo chủ đề</b></p>${vb(K.w)}`] };
+}
+
 /* ---------- Giáo án từng tiết ---------- */
 function planHTML(u, k) {
   const G = GRAM(u.g), L = LESSONS.find(l => l.k === k), li = ulOf, B = bankOf(u), step = stepHTML, half = Math.ceil(coreV(u).length / 2), W = a => a.map(v => `<b>${esc(v.w)}</b>`).join(', ');
@@ -66,6 +79,7 @@ function planHTML(u, k) {
       step(2, 'Đọc nâng cao', 18, 'Tìm chi tiết và suy luận.', 'Đọc bài và trả lời năm câu, câu sau khó hơn câu trước.', 'Đáp án có giải thích.', [['Đọc lướt 3 phút, nói ý chính bằng một câu.', 'Đọc, viết một câu tóm tắt.'], [`Đọc kĩ 10 phút, trả lời.${qa(B.r.q)}`, 'Làm cá nhân, so theo nhóm, tranh luận câu suy luận.'], ['Chữa bài, hỏi thêm: em có đồng ý với tác giả không, vì sao?', 'Nêu ý kiến.']]) + `<p><b>Bài đọc:</b> ${esc(B.r.p)}</p>`,
       step(3, `Dự án: ${esc(B.pj.t)}`, 18, 'Dùng tiếng Anh tạo ra sản phẩm.', esc(B.pj.o) + '.', 'Sản phẩm hoặc bản nháp của nhóm.', [['Nêu yêu cầu, bảng tiêu chí, chia nhóm bốn đến năm em, giao vai: trưởng nhóm, thư kí, hoạ sĩ, người nói.', 'Nhận vai, thống nhất ý tưởng 3 phút.'], ...B.pj.s.map(x => [`Bước: ${esc(x)}. Đi từng nhóm hỏi bằng tiếng Anh, sửa câu.`, 'Thực hiện, trao đổi bằng tiếng Anh khi có thể.'])]) + rubric('p'),
       step(4, 'Chia sẻ', 5, 'Biết trình bày và nhận xét.', 'Hai nhóm trình bày nhanh, lớp nhận xét “one star, one wish”.', 'Lời nhận xét.', [['Mời hai nhóm, các nhóm còn lại trình bày đầu tiết sau hoặc trưng bày trong lớp.', 'Trình bày, ghi một điểm tốt và một góp ý.']])] }
+    , c: sgkOf(u) && planC(u, sgkOf(u), qa, dl, vb)
   }[k];
   return planHead(`${esc(unitNo(u)).toUpperCase()}: ${esc(u.en).toUpperCase()}`, `${L.s}: ${L.t}`, u.grade) + `
   <h2>I. Mục tiêu</h2><p><b>1. Kiến thức</b></p>${li(P.kt)}<p><b>2. Năng lực</b></p>${li(['Năng lực chung: tự học, giao tiếp và hợp tác khi làm việc cặp, nhóm.', 'Năng lực đặc thù: ' + P.nl])}<p><b>3. Phẩm chất</b></p>${li(['Chăm chỉ, trung thực trong luyện tập; tôn trọng ý kiến của bạn.'])}
@@ -96,7 +110,7 @@ function ppctRows(g) {
   const out = [], add = (u, t, l) => { const n = out.length + 1; out.push({ n, w: Math.ceil(n / 3), u, t, l }); };
   const T = ['Kiểm tra giữa học kì 1', 'Kiểm tra cuối học kì 1', 'Kiểm tra giữa học kì 2', 'Kiểm tra cuối học kì 2'];
   for (let n = 1; n <= 4; n++) {
-    BC.units.filter(u => u.grade === g && u.no > (n - 1) * 3 && u.no <= n * 3).forEach(b => { const u = DB.get(b.id); LESSONS.forEach((l, i) => add(`Unit ${u.no}: ${u.en}`, `Tiết ${i + 1}: ${l.t}`, `#/gv/giao-an/${u.id}/${l.k}`)); });
+    BC.units.filter(u => u.grade === g && u.no > (n - 1) * 3 && u.no <= n * 3).forEach(b => { const u = DB.get(b.id); LESSONS.filter(l => l.k !== 'c').forEach((l, i) => add(`Unit ${u.no}: ${u.en}`, `Tiết ${i + 1}: ${l.t}`, `#/gv/giao-an/${u.id}/${l.k}`)); });
     [1, 2].forEach(k => add(`Ôn tập ${n}`, k === 1 ? 'Kiến thức ngôn ngữ' : 'Kĩ năng', `#/gv/on-tap/${g}-${n}/${k}`));
     add('Kiểm tra', T[n - 1], '#/gv/de'); add('Kiểm tra', `Trả và chữa bài ${T[n - 1].toLowerCase()}`);
     if (n === 2) for (let i = 0; i < 4; i++) add('Dự phòng', i < 2 ? 'Phụ đạo, luyện thêm bài tập bốn mức' : 'Trình bày dự án học kì 1');

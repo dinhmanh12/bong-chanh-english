@@ -310,3 +310,11 @@ footer.mini{padding:12px 0;font-size:13px}footer.mini .wrap{justify-content:cent
 @media(max-width:1240px){.top:has(.nav a:nth-child(8)){position:static}.ebar,.steps{top:0}}
 @media(max-width:430px){.top:has(.nav a:nth-child(8)) .brand{font-size:17px}.top:has(.nav a:nth-child(8)) .brand .bird{width:30px;height:28px}.top .xp{font-size:15px;padding-inline:2px}.top .acc,.top .acc.in{margin-left:0}.eo label{padding-inline:10px;gap:8px}.eo i{width:24px;line-height:24px;height:24px}.eo label{overflow-wrap:break-word;hyphens:manual;font-size:15.5px}}
 .gvgate>*+*{margin-top:20px}
+
+/* Học theo sách: chương trình cả năm */
+.shk{display:grid;gap:12px;margin-top:14px}.shk h2 small{font:600 16px/1 var(--body);color:var(--soft);margin-left:8px}
+.su{background:var(--p);border-radius:26px 26px 26px 6px;overflow:hidden}.su summary{display:flex;gap:16px;align-items:center;padding:14px 22px;cursor:pointer;list-style:none;min-height:72px}.su summary::-webkit-details-marker{display:none}.su summary::after{content:"";margin-left:auto;flex:none;width:11px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s}.su[open] summary::after{transform:rotate(-135deg)}
+.su summary>b{flex:none;width:46px;height:46px;border-radius:50%;background:var(--d);color:#fff;display:grid;place-items:center;font:800 21px/1 var(--disp)}.su strong{display:block;font:800 22px/1.25 var(--disp)}.su summary small{font-size:15px;color:var(--soft)}
+.su ol{list-style:none;margin:0;padding:0 22px 14px}.su li{display:flex;gap:18px;justify-content:space-between;align-items:center;padding:14px 0;border-top:2px solid #fff}.su li p{max-width:74ch;overflow-wrap:anywhere}.su h4 small{font:600 14px/1 var(--body);color:var(--soft);margin-right:6px}.su li .row{flex:none;max-width:260px;justify-content:flex-end}.su .btn.b2{background:#fff}
+.sr0{display:flex;gap:16px;align-items:center;padding:12px 22px;border-radius:20px;box-shadow:inset 0 0 0 2px var(--line);text-decoration:none;transition:background .2s}.sr0:hover{background:var(--lime)}.sr0 .ic{flex:none;width:28px;height:28px}.sr0 b{display:block;font:800 19px/1.3 var(--disp)}
+@media(max-width:760px){.su li{display:grid;gap:10px}.su li .row{justify-content:flex-start;max-width:none}.su summary,.su ol{padding-inline:16px}}

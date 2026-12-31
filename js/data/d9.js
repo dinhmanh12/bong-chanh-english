@@ -625,10 +625,10 @@ Mum: Good luck. The last one didn't survive the holiday! = Chúc may mắn. Chi�
 ? What does the homestay owner do?|Teaches guests to cook|Sells bikes|Guides bus tours|Paints pictures
 ? When is the homestay cheap?|In the off-season|At weekends|In high season|At Tet
 @p
-/sk/: s xì rồi k nhẹ, không bật hơi mạnh: scuba, landscape. /sp/: s xì rồi p nhẹ: spend, spot.
-Cuối từ ask, desk: đọc đủ cả s và k.
-> Ask about the special scuba trip. = Hãy hỏi về chuyến lặn đặc biệt.
-> We spent a day at a spot with a great landscape. = Chúng tôi dành một ngày ở nơi có phong cảnh tuyệt đẹp.
+Từ tận cùng -ic: trọng âm rơi vào âm tiết ngay trước đuôi: hisˈtoric, fanˈtastic, ecoˈnomic, scienˈtific.
+Từ tận cùng -ous: phần lớn giữ trọng âm của từ gốc: ˈdanger thành ˈdangerous, ˈmountain thành ˈmountainous, adˈventure thành adˈventurous.
+> We took a fantastic trip to a historic town. = Chúng tôi có một chuyến đi tuyệt vời tới một thị trấn lịch sử.
+> The mountainous road is famous but dangerous. = Con đường núi ấy nổi tiếng nhưng nguy hiểm.
 @s
 I prefer a self-guided tour because I can change my plan at any time. = Em thích đi tự túc vì có thể đổi kế hoạch bất cứ lúc nào.
 Morning market, the old temple, lunch by the river and a craft workshop. = Chợ sáng, ngôi đền cổ, ăn trưa bên sông và xưởng thủ công.
@@ -870,10 +870,11 @@ Mark: Now teach him how to use it. My grandpa uses his as a decoration! = Giờ 
 ? How long does the battery last?|About four weeks|Four days|Four hours|One week
 ? Why is an e-reader suitable for Phong's grandfather?|It is light and good for his eyes.|It has many games.|It is a decoration.|It has the most functions.
 @p
-Câu hỏi lựa chọn có or: lên giọng ở lựa chọn đầu, xuống giọng ở lựa chọn cuối. Xuống giọng báo rằng đã hết lựa chọn.
-Nếu lên giọng ở cả hai, người nghe hiểu là còn lựa chọn khác.
-> Do you want a laptop ↗ or a tablet ↘? = Bạn muốn máy tính xách tay hay máy tính bảng?
-> Is it made of plastic ↗ or aluminium ↘? = Nó làm bằng nhựa hay nhôm?
+Có những câu rất ngắn mà mọi từ đều được nhấn, thường là lời cảnh báo, mệnh lệnh hoặc cảm xúc mạnh.
+Đọc từng từ rõ, chậm và to như nhau, không lướt từ nào.
+> WATCH OUT! = Coi chừng!
+> DON'T TOUCH THAT! = Đừng chạm vào cái đó!
+> TURN IT OFF! = Tắt nó đi!
 @s
 I use my smartphone most, mainly for looking up words and calling my family. = Em dùng điện thoại nhiều nhất, chủ yếu để tra từ và gọi cho gia đình.
 I suggest buying a light laptop with a long battery life. = Em gợi ý mua máy tính xách tay nhẹ, pin lâu.
@@ -947,10 +948,10 @@ Nam: My dad is so happy that he has already given me his old tools. = Bố mình
 ? Why does Nam choose a vocational college?|He is good with his hands.|He failed an exam.|His cousin told him to.|It is near his house.
 ? What has Nam's father given him?|His old tools|An electric car|Some money|A book
 @p
-Từ được nhấn mạnh nhất trong câu phụ thuộc vào điều người nói muốn làm rõ. Đổi từ nhấn thì đổi ý.
-Từ nhấn đọc cao và dài hơn hẳn các từ khác.
-> I WANT to be a chef. = Mình thật sự MUỐN làm đầu bếp (không phải bị ép).
-> I want to be a CHEF. = Mình muốn làm ĐẦU BẾP (không phải nghề khác).
+Đôi khi ta dùng câu trần thuật để hỏi lại hoặc để kiểm tra thông tin. Trật tự từ giữ nguyên, chỉ lên giọng ở cuối câu.
+So sánh: “You want to be a chef.” xuống giọng là kể; “You want to be a chef?” lên giọng là hỏi.
+> You want to be a chef? ↗ = Bạn muốn làm đầu bếp à?
+> He's going to a vocational college? ↗ = Cậu ấy sẽ học trường nghề à?
 @s
 I would like to be a teacher because I enjoy explaining things to others. = Em muốn làm giáo viên vì em thích giảng giải cho người khác.
 It needs patience, good communication skills and a love for children. = Nghề này cần kiên nhẫn, giao tiếp tốt và yêu trẻ.

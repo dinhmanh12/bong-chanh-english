@@ -3,13 +3,15 @@
 Trang dạy và học tiếng Anh THCS (lớp 6 đến 9). Trang tĩnh, không cần cài đặt: mở `index.html` là chạy.
 
 ## Có gì
-- 48 Unit, mỗi Unit bảy tiết: từ vựng và phát âm, ngữ pháp, đọc hiểu, nói và viết, ôn tập và trò chơi, bài tập bốn mức, đọc nâng cao và dự án.
+- 48 Unit, mỗi Unit tám tiết: từ vựng và phát âm, ngữ pháp, đọc hiểu, nói và viết, ôn tập và trò chơi, bài tập bốn mức, đọc nâng cao và dự án, giao tiếp và nghe.
+- Học theo sách (`#/sach/6` đến `#/sach/9`, `js/sach.js`): chương trình cả năm theo bảy tiết của sách Global Success, bốn bài ôn tập mỗi khối (`#/sach/6/1`). Lịch tuần là dự kiến, sửa ở `SACH`.
+- Tiết 8, giao tiếp và nghe: mẫu câu theo mục Everyday English, hội thoại, đoạn đọc, bài nghe, 10 từ thêm mỗi Unit. Dữ liệu ở `js/data/s6.js` đến `s9.js`, định dạng ghi ở đầu `js/data/sgk.js`. Từ ở đây không nối vào `u.v` để đề đánh số không đổi câu.
 - Phần học sâu của mỗi Unit: 20 từ, cụm từ, hội thoại có câu hỏi nghe hiểu, ngữ pháp có bảng và lỗi hay gặp, bản dịch bài đọc, câu trả lời nói mẫu, dàn ý và bài viết mẫu. Dữ liệu ở `js/data/d6.js` đến `d9.js`, định dạng ghi ở đầu `js/data/deep.js`, phần hiển thị ở `js/deep.js`.
 - Bài tập khó dần theo bốn mức: nhận biết, thông hiểu, vận dụng, vận dụng cao. Dữ liệu ở `js/data/b6.js` đến `b9.js`, định dạng ghi ở đầu `js/data/bank.js`.
 - Kho câu hỏi bổ sung, 50 câu mỗi Unit: `js/data/m6.js` đến `m9.js`, định dạng ghi ở đầu `js/data/more.js`.
 - Đề luyện (`#/de`): 312 đề 15 phút, 45 phút, giữa kì, cuối kì và ôn thi vào lớp 10. Đề được ghép từ hai kho câu hỏi theo số đề, nên cùng một số đề luôn ra cùng câu hỏi; sửa kho câu hỏi thì đề có thể đổi. Mã ở `js/luyen.js`.
 - Cẩm nang ngữ pháp (`#/np`): 51 chủ điểm, 424 câu luyện. Dữ liệu ở `js/data/np.js`.
-- Giáo án bảy tiết mỗi Unit, giáo án ôn tập, phân phối chương trình 105 tiết và bộ tạo đề kiểm tra: `js/plans.js`.
+- Giáo án tám tiết mỗi Unit (tiết 8 dùng cho tiết tăng cường, không nằm trong phân phối 105 tiết), giáo án ôn tập, phân phối chương trình 105 tiết và bộ tạo đề kiểm tra: `js/plans.js`.
 - Phiếu đánh giá cho phụ huynh (`#/gv/danh-gia`, `js/phieu.js`): nhập điểm từng buổi, tự xếp Đạt hoặc Chưa đạt theo điểm cần đạt, in cả lớp một tờ A4 ngang hoặc riêng từng em. `#/gv/danh-gia/em` xem điểm một em qua nhiều buổi. Phiếu lưu trên máy trước rồi gửi lên tài khoản giáo viên (`may-chu/phieu-danh-gia.sql`); hai máy sửa cùng một phiếu thì giữ cả hai bản.
 - Khu giáo viên: sửa và thêm bài, giáo án từng tiết, trình chiếu, phiếu bài tập, giao bài bằng liên kết, sổ điểm, công cụ lớp học, sao lưu.
 

@@ -230,7 +230,7 @@ We should develop ___ tourism to protect nature.|sustainable|urgent|majestic|cro
 });
 
 U(9, 8, 'Tourism', 'Du lịch', {
-s: '/sk/ và /sp/: scuba, landscape, ask – spend, spot, special',
+s: 'Trọng âm từ đuôi -ic, -ous: hisˈtoric, scienˈtific – ˈfamous, ˈdangerous',
 v: `itinerary|n|aɪˈtɪnərəri|lịch trình|Our itinerary includes two museums.
 package holiday|n|ˈpækɪdʒ ˌhɒlədeɪ|kì nghỉ trọn gói|We booked a package holiday.
 homestay|n|ˈhəʊmsteɪ|ở nhà dân|We chose a homestay in Mai Chau.
@@ -325,7 +325,7 @@ Clean water is ___ for life.|essential|dangerous|rare|artificial`
 });
 
 U(9, 11, 'Electronic devices', 'Thiết bị điện tử', {
-s: 'Ngữ điệu câu hỏi lựa chọn: a laptop ↗ or a tablet ↘?',
+s: 'Nhấn mọi từ trong câu ngắn: WATCH OUT! – DON\'T TOUCH THAT!',
 v: `portable|adj|ˈpɔːtəbl|dễ mang theo|This speaker is small and portable.
 touchscreen|n|ˈtʌtʃskriːn|màn hình cảm ứng|The touchscreen is broken.
 3D printer|n|ˌθriː diː ˈprɪntə|máy in 3D|A 3D printer can make toys.
@@ -361,7 +361,7 @@ You can draw on a screen with a ___.|stylus|copper|printer|charger`
 });
 
 U(9, 12, 'Career choices', 'Lựa chọn nghề nghiệp', {
-s: 'Trọng âm câu: nhấn từ quan trọng nhất với người nói – I WANT to be a CHEF.',
+s: 'Lên giọng khi dùng câu trần thuật để hỏi: You want to be a chef? ↗',
 v: `career|n|kəˈrɪə|sự nghiệp|She wants a career in medicine.
 vocational college|n|vəʊˌkeɪʃənl ˈkɒlɪdʒ|trường cao đẳng nghề|He studies at a vocational college.
 mechanic|n|məˈkænɪk|thợ máy|The mechanic fixed our car.
