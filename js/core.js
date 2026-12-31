@@ -99,7 +99,14 @@ function speak(t, rate = .9, end, alt = 0) {
 const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
 const plain = s => s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 /* So câu trả lời gõ tay: bỏ qua hoa thường, dấu câu, và coi dạng viết tắt như dạng đầy đủ */
-const same = (a, b) => { const f = s => plain(String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/\ba\.m\b\.?/g, 'am').replace(/\bp\.m\b\.?/g, 'pm').replace(/(\d)(am|pm)\b/g, '$1 $2').replace(/\bwon't\b/g, 'will not').replace(/\b(can't|cannot)\b/g, 'can not').replace(/n't\b/g, ' not').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/'m\b/g, ' am')); return f(a) === f(b); };
+const same = (a, b) => { const f = s => plain(String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/\ba\.m\b\.?/g, 'am').replace(/\bp\.m\b\.?/g, 'pm').replace(/(\d)(am|pm)\b/g, '$1 $2').replace(/\bwon't\b/g, 'will not').replace(/\b(can't|cannot)\b/g, 'can not').replace(/n't\b/g, ' not').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/'m\b/g, ' am'));
+  if (f(a) === f(b)) return true;
+  /* 's và 'd sau đại từ có hai cách đọc (is hoặc has, would hoặc had), khớp một cách là được */
+  const S = /\b(he|she|it|that|there|here|what|where|who|how|when)'s\b/gi, D = /\b(i|you|he|she|it|we|they|who)'d\b/gi;
+  const g = s => { const t = String(s).replace(/[’‘`´]/g, "'"); return ['is', 'has'].flatMap(x => ['would', 'had'].map(y => f(t.replace(S, '$1 ' + x).replace(D, '$1 ' + y)))); }, y = g(b);
+  return g(a).some(x => y.includes(x)); };
+/* Chấm câu gõ tay. Câu sửa lỗi mà chép lại nguyên phần sai thì không tính, kể cả khi chỉ khác đáp án ở dấu nháy */
+const isRight = (q, v) => { const n = s => String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim(), m = q.fix && /\[(.+?)\]/.exec(q.q); return !(m && [m[1], q.q.replace(/[[\]]/g, '')].some(x => n(x) === n(v))) && (q.all || [q.ans]).some(a => same(v, a)); };
 const plainQ = s => s.replace(/\([^)]*\)/g, '').replace(/[→“”]/g, ' ');
 function listen(btn, target, cb) {
   if (!Rec) { toast('Muốn luyện nói, em hãy mở trang bằng Chrome hoặc Edge.'); return; }
@@ -164,7 +171,7 @@ function runQuiz(el, qs, { title = '', onDone, retry } = {}) {
       $$('.opt', el).forEach((b, n) => b.onclick = () => { $$('.opt', el).forEach((x, m) => { x.disabled = true; if (o[m].ok) x.classList.add('ok'); }); if (!o[n].ok) b.classList.add('no'); if (q.say && o[n].ok) speak(q.say); fb(o[n].ok, q, q.a[0]); });
     } else if (q.k === 'type') {
       el.innerHTML = bar() + tag + `<p class="qq">${q.fix ? esc(q.q).replace(/\[(.+?)\]/, '<u>$1</u>') : esc(q.q)}</p>${q.hint ? `<p class="ipa" style="font-size:22px;letter-spacing:2px;margin-bottom:12px">${esc(q.hint)}</p>` : ''}<form class="row"><label class="sr" for="ty">Câu trả lời của em</label><input id="ty" type="text" class="grow" style="max-width:420px;font-size:20px" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn">Kiểm tra</button></form>`;
-      const f = $('form', el), inp = $('input', el); inp.focus({ preventScroll: true }); f.onsubmit = e => { e.preventDefault(); if (!inp.value.trim() || inp.disabled) return; inp.disabled = $('button', f).disabled = true; const ok = (q.all || [q.ans]).some(a => same(inp.value, a)); if (ok) speak(q.all ? plainQ(q.full) : q.ans); fb(ok, q, q.ans); };
+      const f = $('form', el), inp = $('input', el); inp.focus({ preventScroll: true }); f.onsubmit = e => { e.preventDefault(); if (!inp.value.trim() || inp.disabled) return; inp.disabled = $('button', f).disabled = true; const ok = isRight(q, inp.value); if (ok) speak(q.all ? plainQ(q.full) : q.ans); fb(ok, q, q.ans); };
     } else {
       const words = shuffle(q.ans.split(/\s+/).map((w, n) => ({ w, n }))); let a = [];
       el.innerHTML = bar() + `<p class="qq">${esc(q.q)}</p><div class="tiles ans" aria-label="Câu của em"></div><div class="tiles pool"></div><div class="row" style="margin-top:18px"><button class="btn" data-ok>Kiểm tra</button></div>`;

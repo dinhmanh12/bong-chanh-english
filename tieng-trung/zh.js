@@ -28,7 +28,7 @@ const App = {
   leave: null,
   async go() {
     try { App.leave?.(); } catch { } App.leave = null; confetti.run = null; hush(); $('.tip')?.remove(); $$('dialog').forEach(d => d.close());
-    const p = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/'), old = $('main'), el = document.createElement('main'); el.id = 'app'; el.tabIndex = -1;
+    let p; try { p = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/'); } catch { p = ['']; } const old = $('main'), el = document.createElement('main'); el.id = 'app'; el.tabIndex = -1;
     const tk = App.tk = {}; const [a, b, c, d, e] = p, n = LV[b] ? +b : 0;
     try {
       if (!a) V.home(el); else if (a === 'cap') V.levels(el); else if (a === 'phat-am') V.sounds(el); else if (a === 'tra') await V.find(el); else if (a === 'on') V.review(el); else if (a === 'ngu-phap') { await ZH.npAll(); X.gramAll(el); }

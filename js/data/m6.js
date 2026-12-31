@@ -156,7 +156,7 @@ Mr Tam is a ___ man. He always looks after his family. (CARE)|caring
 @b
 They ___ (not watch) TV now. They are in the yard.|aren't watching
 What ___ you ___ (do) at the moment? Viết hai từ.|are doing
-My friend often ___ (help) me, and she ___ (help) me now.|helps is helping
+My friend often ___ (help) me, and she ___ (help) me now. Viết hai chỗ trống theo thứ tự.|helps is helping
 Listen! Someone ___ (sing).|is singing
 She [have] a round face and big eyes.|has
 I [am write] an email to my pen friend now.|am writing
@@ -292,7 +292,7 @@ I don't have [some] sun cream.|any
 She needs some [informations] about the cave.|information|=information không đếm được.
 @r
 Don't touch the plants here.|You ___ the plants here.|mustn't touch~must not touch
-It is necessary to bring a map.|You ___ a map.|must bring
+It is necessary to bring a map.|You ___ a map.|must bring~need to bring~have to bring
 We don't have much food left.|There is only a ___ food left.|little
 No parking here.|You ___ here.|mustn't park~must not park
 There are a lot of caves in Quang Binh.|Quang Binh ___ caves.|has a lot of~has many~has lots of

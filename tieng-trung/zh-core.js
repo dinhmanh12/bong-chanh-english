@@ -29,9 +29,9 @@ const plainT = t => t.map(x => x.split('|')[0]).join('');
 
 /* ---------- Lưu tiến độ ---------- */
 const DB = (() => {
-  const K = 'namgiang.trung.v1', b = { xp: 0, sound: true, py: true, vi: true, stars: {}, box: {}, last: '', sets: {}, best: {} }; let s;
+  const K = 'namgiang.trung.v1', b = { xp: 0, sound: true, py: true, vi: true, stars: {}, box: {}, last: '', sets: {}, best: {}, wr: {} }; let s;
   try { s = { ...b, ...JSON.parse(localStorage.getItem(K) || '{}') }; } catch { s = b; }
-  for (const k of ['stars', 'box', 'sets', 'best']) if (!s[k] || typeof s[k] !== 'object') s[k] = {}; s.xp = +s.xp || 0;
+  for (const k of ['stars', 'box', 'sets', 'best', 'wr']) if (!s[k] || typeof s[k] !== 'object') s[k] = {}; s.xp = +s.xp || 0;
   let ok = true; return { s, save() { try { localStorage.setItem(K, JSON.stringify(s)); } catch { if (ok) toast('Trình duyệt không cho lưu tiến độ.'); ok = false; } } };
 })();
 const STEP = [0, 1, 3, 7, 14, 30, 60];

@@ -507,7 +507,7 @@ He lives in [the London].|London|=Tên thành phố không dùng mạo từ.
 She is [a] English teacher.|an|=English bắt đầu bằng nguyên âm.
 My brother studies in [Philippines].|the Philippines|=Tên nước dạng số nhiều dùng the.
 Washington, D.C. is the capital of the USA.|The capital ___ is Washington, D.C.|of the USA~of the US~of America
-No other city in Australia is as large as Sydney.|Sydney is ___ in Australia.|the largest city
+No other city in Australia is as large as Sydney.|Sydney is ___ in Australia.|the largest city~the largest
 People speak English and French in Canada.|English and French are the two ___ of Canada.|official languages~languages
 Penguins live there. You can see them on the beach.|You can ___ on the beach there.|see penguins
 @4 A diary from Wellington

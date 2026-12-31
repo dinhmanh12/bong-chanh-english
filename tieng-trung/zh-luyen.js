@@ -44,10 +44,10 @@ function makeExam(n, t) {
 }
 /* Làm bài có đồng hồ */
 function timed(box, qs, mins, onDone) {
-  box.className = ''; box.innerHTML = `<div class="row sp clockbar"><strong class="ck"></strong><button class="btn b2 sm" data-end>Nộp bài</button></div><div class="qz"></div>`; let left = mins * 60;
+  box.className = ''; box.innerHTML = `<div class="row sp clockbar"><strong class="ck"></strong><button class="btn b2 sm" data-end>Nộp bài</button></div><div class="qz"></div>`; let left = mins * 60; const stopAt = Date.now() + left * 1000;
   const ck = $('.ck', box), pt = () => { ck.textContent = `Còn ${left / 60 | 0}:${String(left % 60).padStart(2, '0')}`; ck.classList.toggle('hot', left < 60); }; pt(); let iv;
   const R = runQuiz($('.qz', box), qs, { exam: true, onDone: r => { clearInterval(iv); $('.clockbar', box).remove(); r.pc = Math.round(r.right / r.total * 100); r.secs = `<div class="secs">${uniq(r.log.map(x => x.sec)).filter(Boolean).map(s => { const a = r.log.filter(x => x.sec === s), k = a.filter(x => x.ok).length; return `<div><span>${esc(s)}</span><b>${k}/${a.length}</b><div class="meter"><i style="width:${k / a.length * 100}%"></i></div></div>`; }).join('')}</div>`; onDone(r); } });
-  iv = setInterval(() => { if (!box.isConnected) return clearInterval(iv); left--; pt(); if (left <= 0) { clearInterval(iv); toast('Hết giờ, bài đã được nộp.'); R.stop(); } }, 1000);
+  iv = setInterval(() => { if (!box.isConnected) return clearInterval(iv); left = Math.max(0, Math.ceil((stopAt - Date.now()) / 1000)); pt(); if (left <= 0) { clearInterval(iv); toast('Hết giờ, bài đã được nộp.'); R.stop(); } }, 1000);
   $('[data-end]', box).onclick = e => { const b = e.target; if (b.dataset.sure) return R.stop(); b.dataset.sure = 1; b.textContent = 'Bấm lần nữa để nộp'; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Nộp bài'; } }, 4000); }; App.leave = () => clearInterval(iv);
 }
 const scripts = qs => { const a = uniq(qs.map(q => q.lp).filter(Boolean)), b = uniq(qs.map(q => q.pass).filter(p => p?.v)); return { a, b }; };

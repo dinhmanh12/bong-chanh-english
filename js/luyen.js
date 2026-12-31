@@ -171,7 +171,7 @@ Student.exam = function (el, g, s, n) {
     $$('[data-nop]', el).forEach(b => b.onclick = () => { const m = E.c - Object.values(S.a).filter(x => x !== '').length; if (!m) return done(); modal(`<h3>Còn ${m} câu chưa làm</h3><p>Em muốn nộp luôn hay làm tiếp?</p><div class="row"><button class="btn" data-ok>Nộp bài</button><button class="btn b2" data-x>Làm tiếp</button></div>`, d => $('[data-ok]', d).onclick = () => { d.close(); done(); }); });
   };
   const done = () => {
-    clearInterval(T); window.speechSynthesis?.cancel(); $$('dialog').forEach(d => d.close()); const A = S.a, took = Math.min(E.m, Math.max(1, Math.round((Date.now() - S.t) / 6e4))); clr(); let right = 0; const per = E.P.map(p => { const k = p.qs.filter(q => { const v = A[q.i]; q.ok = q.k === 'mc' ? v !== undefined && +v === q.r : !!v && q.all.some(a => same(v, a)); return q.ok; }).length; right += k; return [p.t, k, p.qs.length]; });
+    clearInterval(T); window.speechSynthesis?.cancel(); $$('dialog').forEach(d => d.close()); const A = S.a, took = Math.min(E.m, Math.max(1, Math.round((Date.now() - S.t) / 6e4))); clr(); let right = 0; const per = E.P.map(p => { const k = p.qs.filter(q => { const v = A[q.i]; q.ok = q.k === 'mc' ? v !== undefined && +v === q.r : !!v && isRight(q, v); return q.ok; }).length; right += k; return [p.t, k, p.qs.length]; });
     const pt = Math.round(right / E.c * 100), st = pt >= 90 ? 3 : pt >= 70 ? 2 : pt >= 40 ? 1 : 0; saveBest(key, pt); DB.s.xp += right * 4; DB.save(); paintXP(); if (st) { Snd.win(); confetti(60 + st * 40); }
     const nx = n < E.n ? `#/de/${g}/${s}/${n + 1}` : `#/de/${g}`;
     el.innerHTML = `<div class="wrap lesson exam"><a class="crumb" href="#/de/${g}">${ic('left')} Đề luyện lớp ${g}</a><h1>${esc(E.name)}</h1><section class="quiz eres"><div class="done">${Art.bird('fly')}<p class="big10">${diem(pt)}<small>/10 điểm</small></p>${starRow(st)}<p style="font-size:19px">Đúng <strong>${right}/${E.c}</strong> câu, làm trong ${took} phút.</p></div><table class="gt"><tr><th>Phần</th><th>Đúng</th></tr>${per.map(p => `<tr><td>${p[0]}</td><td>${p[1]}/${p[2]}</td></tr>`).join('')}</table><div class="row"><a class="btn" href="${nx}">${n < E.n ? 'Đề tiếp theo' : 'Chọn đề khác'} ${ic('right')}</a><button class="btn b2" data-lai>${ic('undo')} Làm lại</button><button class="btn b2" data-ma>${ic('copy')} Lấy mã gửi thầy cô</button></div></section><h2>Lời giải</h2>${paper()}</div>`; hearing(); scrollTo(0, 0);
@@ -180,7 +180,8 @@ Student.exam = function (el, g, s, n) {
     $('[data-lai]', el).onclick = () => { S = { t: Date.now(), a: {} }; sv(); work(); };
     $('[data-ma]', el).onclick = () => modal(`<h3>Mã phiếu điểm</h3><form><label class="f">Họ và tên<input type="text" id="mn" required maxlength="80" value="${esc(DB.s.name)}"></label><label class="f">Lớp<input type="text" id="mc" required maxlength="40" value="${esc(DB.s.cls)}"></label><div class="row"><button class="btn">${ic('copy')} Sao chép mã</button><button type="button" class="btn b2" data-x>Đóng</button></div></form>`, d => $('form', d).onsubmit = e => { e.preventDefault(); DB.s.name = $('#mn', d).value.trim(); DB.s.cls = $('#mc', d).value.trim(); DB.save(); d.close(); copy(Code.result({ n: DB.s.name, c: DB.s.cls, a: '', t: `Lớp ${g}, ${E.name}`.slice(0, 80), s: right, m: E.c, d: today() })); });
   };
-  S?.a && Date.now() < S.t + E.m * 6e4 ? work() : intro();
+  /* Hết giờ trong lúc trang đang đóng: nộp phần đã làm */
+  if (!S?.a) intro(); else if (Date.now() < S.t + E.m * 6e4) work(); else if (Object.values(S.a).some(x => x !== '')) { toast('Hết giờ, bài đã được nộp.'); done(); } else { clr(); intro(); }
 };
 
 /* ---------- Bản in cho giáo viên ---------- */

@@ -14,8 +14,8 @@ const Acc = (() => {
   const user = () => get(KS);
 
   /* ---------- Phần tiến độ được đồng bộ ---------- */
-  const F = { en: { xp: 'sum', stars: 'max', best: 'max', wr: 'text', last: 'one', hist: 'max' }, zh: { xp: 'sum', stars: 'max', sets: 'max', best: 'max', box: 'set', last: 'one', py: 'one', vi: 'one', hist: 'max' } };
-  const blank = a => ({ en: { xp: 0, stars: {}, best: {}, wr: {}, last: '', hist: {} }, zh: { xp: 0, stars: {}, sets: {}, best: {}, box: {}, last: '', py: true, vi: true, hist: {} } })[a];
+  const F = { en: { xp: 'sum', stars: 'max', best: 'max', wr: 'text', last: 'one', hist: 'max' }, zh: { xp: 'sum', stars: 'max', sets: 'max', best: 'max', wr: 'text', box: 'set', last: 'one', py: 'one', vi: 'one', hist: 'max' } };
+  const blank = a => ({ en: { xp: 0, stars: {}, best: {}, wr: {}, last: '', hist: {} }, zh: { xp: 0, stars: {}, sets: {}, best: {}, wr: {}, box: {}, last: '', py: true, vi: true, hist: {} } })[a];
   const raw = DB.save, rawSet = DB.set;
   const read = a => { const s = a === APP ? DB.s : O(get(STORE[a])), o = blank(a); for (const k in o) if (k !== 'hist' && s[k] !== undefined) o[k] = s[k]; o.hist = O(O(get(KH))[a]); return cp(o); };
   const write = (a, d) => {
@@ -91,7 +91,7 @@ const Acc = (() => {
   }
   const soon = (ms = 3000) => { if (!user() || user().dead) return; clearTimeout(timer); timer = setTimeout(sync, ms); if (state === 'ok') { state = 'wait'; paintBtn(); } };
   function redraw() {
-    window.paintXP_?.(); if ($('.quiz') || $('dialog[open]') || /^#\/(gv|giao)/.test(location.hash) || document.activeElement?.matches('input,textarea,select')) return;
+    window.paintXP_?.(); if ($('.quiz,.stage,.exam') || $('dialog[open]') || /^#\/(gv|giao)/.test(location.hash) || document.activeElement?.matches('input,textarea,select')) return;
     const y = scrollY; dispatchEvent(new Event('hashchange')); requestAnimationFrame(() => scrollTo({ top: y, behavior: 'instant' }));
   }
   window.paintXP_ = () => { try { APP === 'zh' ? paint() : paintXP(); } catch { } };
